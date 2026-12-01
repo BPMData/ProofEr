@@ -17,16 +17,27 @@ exact, unsensational. Transitions must never feel flashy (cuts and slow fades fi
 Subject, questions, structure, copy and sources are the published page's. Copy is reused word for word; any new
 on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only what's there may appear).
 
-### Motion essay only (ASK, answer when the kit is ready)
-- Where it plays: classroom projector, online embed, MP4 (YouTube, slides)?
-- Plays by itself, presenter-driven, or both? Speaker notes?
-- Running time (the page is ~730 words: roughly 4–6 minutes at reading pace).
-- Sound: silence, a quiet bed, or music? Loudness target (LUFS, dBTP).
-- Interactive parts: all 22 countries, or a few that carry "what made the difference"? The ranked view once?
-- Opening: the square-by-square count, or the pre-war map?
-- Captions and languages.
-- Ending: sources and "About these numbers" as cards, or a link back to the page?
-- Narration: none for now (Bryan, Dec 1); pinned for later (Kokoro/Piper voices, as in OverHeard and AllHail).
+### Motion essay only (answered by Bryan, Dec 1)
+- **Where it plays:** people's own devices: laptops, tablets and phones. Type sizes and layout must work on a phone
+  in portrait as well as a laptop.
+- **Playback:** plays by itself, with a **pause button** so a viewer can stop and absorb a scene. No presenter mode
+  or speaker notes needed.
+- **Running time:** whatever the story needs (Bryan: "I don't care about this one"). Pacing comes from reading time.
+- **Sound:** near silence with a light ambient drone. Bryan: "music that sounds the way the Memorial to the Murdered
+  Jews of Europe in Berlin looks." Loudness target: **ASK / Claude's call at the sound stage** (quiet, for headphones
+  and phone speakers).
+- **Countries:** a specific handful that carries the story, chosen later. Candidates Bryan named: Poland, the
+  Netherlands, Denmark, Bulgaria, Italy, the USSR and Ukraine. **Optional at the end** (if cheap to make): the viewer
+  picks any other country and gets a short generated video from its rows in `figures.md`.
+- **Opening:** the square-by-square count (F01), "it's cool looking."
+- **Languages:** English first. All on-screen text lives in a **separate text track** (not baked into the picture)
+  so other languages can be added later; translations Claude drafts are marked **DRAFT**.
+- **Ending, in two parts:**
+  1. Sources as part of the film: what they are, links to them, and why these numbers can be trusted (two tables,
+     where they disagree, how disagreements are shown). A real chapter, not an add-on.
+  2. The very last thing on screen is a **takeaway from the data**, not the sources. Wording: **ASK** (any new line
+     is DRAFT until approved; the page's "What made the difference" is the obvious seed).
+- **Narration:** none for now; pinned for later (Kokoro/Piper voices, as in OverHeard and AllHail).
 
 | Chapter | Planned scene count | Scene | Time budget (including reading holds) | Performance limits on the target screen |
 |---|---|---|---|---|
@@ -39,3 +50,9 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
 - Dec 1: no narration. Bryan: "No narration right now ... Pinning this for later."
 - Dec 1: figures recorded from the published page, not re-researched. Bryan: "every figure was double checked to
   fuck i promise you, you can kind of skip double-checking that."
+- Dec 1: motion-essay answers (section above). In Bryan's words: plays on "people's own devices, laptops, tablets or
+  mobile phones"; "Plays itself ... maybe a pause button?"; "Near silence with maybe light ambient drone"; "Definitely
+  pick a specific handful to convey the story"; "Open on that count, it's cool looking"; "keep text as a separate
+  track if possible so we can easily add multilingual support"; sources "should be part of the video itself at the
+  ending, not just a thrown-together add-on. That said, the actual actual very ending should be some sort of takeaway
+  from the data, not 'here's our sources' itself."
