@@ -10,6 +10,7 @@ VENDOR_DIR = "vendor/eomd-kit"
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST_NAME = "KIT.json"
+KIT_LICENSE = "AGPL-3.0-only"  # SPDX id agreed with EOMD (EOMD TODO.md §0)
 
 
 def _unique_keys(pairs):
@@ -32,8 +33,8 @@ def read_manifest(kit_dir):
     version = manifest.get("version")
     if not isinstance(version, str) or not re.fullmatch(r"(0|[1-9][0-9]*)(\.(0|[1-9][0-9]*)){2}", version):
         raise ValueError("KIT.json version must be x.y.z")
-    if manifest.get("license") != "MIT":
-        raise ValueError("KIT.json must declare the MIT license")
+    if manifest.get("license") != KIT_LICENSE:
+        raise ValueError(f"KIT.json must declare the {KIT_LICENSE} license, as EOMD and ProofEr do")
     files = manifest.get("files")
     if not isinstance(files, dict):
         raise ValueError("KIT.json files must map paths to SHA-256 hashes")

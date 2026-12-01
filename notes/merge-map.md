@@ -23,8 +23,9 @@ trailing slash means a directory. Local caches, worktrees, and ignored build pro
   receipt at the project root and writes `.qa_checked.json` for its audio/render/player checks. Both keep
   `.review_receipts.jsonl` and `.inspected_pngs.json` at the project root. They hash their own published HTML.
   Preserve these distinctions when merging the hook implementations.
-- Both checked-in root licenses are AGPLv3. EOMD’s plan specifies a separately MIT-licensed kit. The kit is
-  the one-way code path from EOMD into ProofEr.
+- Both checked-in root licenses are AGPLv3. The EOMD kit is AGPLv3 too (`AGPL-3.0-only` in
+  `KIT.json`, same copyright holder), so no relicensing is needed. The kit is the one-way code path from EOMD into
+  ProofEr.
 - `tools/check_drift.py` compares the same-purpose rows and selected collisions with a shared implementation.
   File rows compare bytes and folder rows compare their tracked path inventories. The script pins known
   differences so later edits surface as drift. It reads the current EOMD working tree and produces warnings only.
@@ -75,7 +76,7 @@ trailing slash means a directory. Local caches, worktrees, and ignored build pro
 | `.prettierrc` | `.prettierrc` | same purpose, same name | Identical config. Both pin Prettier 3.3.3. |
 | `AGENTS.md` | `AGENTS.md` | same purpose, same name | Agent entry point, with repo-specific gates. |
 | `CLAUDE.md` | `CLAUDE.md` | same purpose, same name | Rules, stage order and routing. ProofEr has research, figures and offline publication rules. |
-| `LICENSE` | `LICENSE` | same purpose, same name | Identical AGPLv3 root license texts. The planned EOMD kit has a separate MIT grant. |
+| `LICENSE` | `LICENSE` | same purpose, same name | Identical AGPLv3 root license texts. The EOMD kit uses the same license (`AGPL-3.0-only`). |
 | `README.md` | `README.md` | same purpose, same name | Public overview for each repo and its output. |
 | `STATUS.md` | `STATUS.md` | same purpose, same name | Session-start index linking to individual status files. ProofEr uses bullets for pieces and EOMD uses a table. |
 | `brief/` | `brief/` | name collision with a different meaning | ProofEr’s claims, research and layout guidance versus EOMD’s screen motion, sound and storyboard guidance. |
@@ -856,6 +857,6 @@ trailing slash means a directory. Local caches, worktrees, and ignored build pro
 | `tools/check_vendor.py` | none | ProofEr-only | ProofEr-side kit integrity check. |
 | `tools/embed_fonts.py` | none | ProofEr-only | Inline fonts into the standalone essay HTML. |
 | `tools/eval_new_piece.py` | `tools/eval_new_piece.py` | same purpose, same name | Same interview eval. Prompt, budget and expected reads follow each workflow. |
-| `tools/sync_eomd_kit.py` | none | ProofEr-only | One-way install of the released MIT kit. |
+| `tools/sync_eomd_kit.py` | none | ProofEr-only | One-way install of a pinned EOMD kit release. |
 | `vendor/` | none | ProofEr-only | Reserved for vendored dependencies. |
-| `vendor/eomd-kit/` | none | ProofEr-only | Reserved for future MIT kit imports from kit/ once EOMD publishes it. |
+| `vendor/eomd-kit/` | none | ProofEr-only | Pinned copy of EOMD's `kit/`, verified against its `KIT.json`. |

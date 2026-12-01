@@ -3,10 +3,11 @@
 > **Visitors:** this is the project's working log. For what ProofEr is and how to use it, start with
 > [README.md](README.md).
 
-_Last updated: Nov 28, 2026._
+_Last updated: Dec 1, 2026._
 
 ## Pieces
 - **holocaust-by-country**, **nazi-victims-all-groups**: Bryan's pre-ProofEr pages, published in `pieces/`.
+  holocaust-by-country is also the first motion essay: `proj/holocaust-by-country/`.
 - **terezin-vedem** (Terezín/Theresienstadt, *I Never Saw Another Butterfly*, and *Vedem*; for HS students and online): **published** to `pieces/terezin-vedem.html` (`index.html` updated; dark-slate mode matching companion pieces' `:root[data-theme="dark"]`; full offline fonts + 7 licensed PD / CC BY-SA archival images inlined; `check_offline.py` passed; desktop, phone, interactive `dialog#sheet`, and `@media print` Chromium QA verified with 0 errors and 0 overflow; 0 restricted reads before gate). `proj/terezin-vedem/STATUS.md`.
 - **pomewawa** (Pomeranians, Chihuahuas and the mix; for family and online): **published** to `pieces/pomewawa.html`; live once merged to main. `proj/pomewawa/STATUS.md`.
 - **knife-country** (Yangjiang and the "City of Knives" title; a long scrolling piece for knife nerds online): **published** to `pieces/knife-country.html`; live once merged. Built in EOMD by mistake, then moved here; Bryan accepted its single-source figures as shown. `proj/knife-country/STATUS.md`.
@@ -25,8 +26,7 @@ _Last updated: Nov 28, 2026._
 - **Sister repos:** EOMD makes motion pieces for screens and maintains the motion-and-sound engine and its kit.
   ProofEr makes infographics, scrolling data essays and motion essays. If a piece's claims need sources, it's
   ProofEr, however much it moves. The repos stay separate for now. See [the merge map](notes/merge-map.md).
-- **Motion essays:** will use the EOMD kit once it exists. The format is documented and the sync and integrity
-  checks are ready. The kit and the first essay are pending.
+- **Motion essays:** EOMD kit v0.1.0 is in `vendor/eomd-kit/`; essays wait on v0.2.0 (player, scenes).
 - **License:** AGPLv3 (Oct 26); pieces people make are theirs.
 - **Toolbox:** small: `tools/embed_fonts.py` (tested on two of Bryan's example pages: the same fonts load with the
   network blocked), `tools/check_offline.py`, the choice panel. Until it holds earlier work, every piece is made from
@@ -53,5 +53,5 @@ _Last updated: Nov 28, 2026._
 
 1. **First piece (Pomewawa) done.** Lessons: the network policy blocked opening papers (allow nature.com, PMC, akc.org); the stage-read log needs a commit after every turn; the interview took an aside (the Cane Corso joke) as a main point, so asides now stay side notes until the client says otherwise (`INTERVIEW.md`, T13).
 2. **First-question eval run by hand (Oct 27):** repo share 9,428 of 12,000 tokens, $0.09 (budget $0.35); it asked before designing and opened only the skill, `brief/INTERVIEW.md` and `STATUS.md`. Its FAIL was a path bug in the script (macOS `/private/var`), now fixed; one rerun should show PASS.
-3. **Bryan's two Holocaust pages** are published in `pieces/` (fonts embedded, companion links made local). Made just before ProofEr with the same method and fact-checking; their figures tables aren't in the repo yet (`proj/` folders for them would be the next step).
+3. **Bryan's two Holocaust pages** are published in `pieces/` (fonts embedded, companion links made local). Made just before ProofEr with the same method and fact-checking; nazi-victims-all-groups has no `proj/` figures table yet.
 4. **GitHub Pages** is on (deploy from `main`, root); add the first card to `index.html` when a piece is published.
