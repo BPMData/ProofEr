@@ -65,5 +65,6 @@ changed version, or run one as a website or online service, you must share its s
 Pieces you make with this (their words, data, pictures and music) are yours to license however you like.
 The ProofEr code inside stays AGPLv3.
 
-When the EOMD kit ships, `vendor/eomd-kit/` will contain MIT-licensed code from EOMD included in this AGPLv3
-project. The kit keeps its upstream copyright and license notices. Code moves one way, from EOMD into ProofEr.
+`vendor/eomd-kit/` holds code copied from EOMD's kit. Like ProofEr, it is AGPLv3 (`AGPL-3.0-only`) with the same
+copyright holder, and each file keeps its upstream copyright and license header. Code moves one way, from EOMD into
+ProofEr.

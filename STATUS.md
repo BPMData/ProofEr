@@ -3,7 +3,7 @@
 > **Visitors:** this is the project's working log. For what ProofEr is and how to use it, start with
 > [README.md](README.md).
 
-_Last updated: Nov 28, 2026._
+_Last updated: Dec 1, 2026._
 
 ## Pieces
 - **holocaust-by-country**, **nazi-victims-all-groups**: Bryan's pre-ProofEr pages, published in `pieces/`.
@@ -25,8 +25,11 @@ _Last updated: Nov 28, 2026._
 - **Sister repos:** EOMD makes motion pieces for screens and maintains the motion-and-sound engine and its kit.
   ProofEr makes infographics, scrolling data essays and motion essays. If a piece's claims need sources, it's
   ProofEr, however much it moves. The repos stay separate for now. See [the merge map](notes/merge-map.md).
-- **Motion essays:** will use the EOMD kit once it exists. The format is documented and the sync and integrity
-  checks are ready. The kit and the first essay are pending.
+- **Motion essays:** EOMD kit v0.1.0 (lens + sound DSP, `AGPL-3.0-only`) is synced into `vendor/eomd-kit/`
+  (Dec 1). It can't build an essay yet: the player shell, beat model, GPU scenes, transitions and type are still to
+  come in EOMD (its `TODO.md` §1–§6). First essay (Bryan, Dec 1): a conversion of **holocaust-by-country**; if it
+  works, **nazi-victims-all-groups** follows. No narration for now; pinned for later (the Kokoro/Piper voices from
+  OverHeard and AllHail are good enough to try).
 - **License:** AGPLv3 (Oct 26); pieces people make are theirs.
 - **Toolbox:** small: `tools/embed_fonts.py` (tested on two of Bryan's example pages: the same fonts load with the
   network blocked), `tools/check_offline.py`, the choice panel. Until it holds earlier work, every piece is made from
