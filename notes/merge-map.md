@@ -29,6 +29,10 @@ trailing slash means a directory. Local caches, worktrees, and ignored build pro
 - `tools/check_drift.py` compares the same-purpose rows and selected collisions with a shared implementation.
   File rows compare bytes and folder rows compare their tracked path inventories. The script pins known
   differences so later edits surface as drift. It reads the current EOMD working tree and produces warnings only.
+- **Merge or stay separate (Dec 1):** still separate, per EOMD `TODO.md` §0 (Nov 28) and its merge triggers. The
+  first motion essay (holocaust-by-country) is the test. If building it keeps fixes shuttling between the repos
+  every day (Dec 1 alone: a licence mismatch, a kit sync, the `stage_log` fix made twice, a drift pin, three rounds
+  of hand-carried prompts), merge after it ships. If kit syncs settle into occasional releases, keep the split.
 
 ## Path inventory
 
