@@ -56,3 +56,6 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
   track if possible so we can easily add multilingual support"; sources "should be part of the video itself at the
   ending, not just a thrown-together add-on. That said, the actual actual very ending should be some sort of takeaway
   from the data, not 'here's our sources' itself."
+- Dec 1: drone too quiet on real devices (kit v0.3.0 default, -36 LUFS, nearly all below 200 Hz). Bryan: "that drone
+  is completely inaudible on phone speakers or laptop speakers, you can ONLY hear it on headphones which isn't
+  desirable." Fix asked of EOMD: body in ~250 Hz–2 kHz, about -28 LUFS, a small-speaker check (house T24).
