@@ -2,6 +2,8 @@
 #   offline      tools/check_offline.py: every published piece in pieces/ must load nothing from the internet.
 #   prettier     npx prettier --check . (config in .prettierrc / .prettierignore).
 #   vendor       tools/check_vendor.py: verify the vendored EOMD kit against KIT.json.
+#   status-size  tools/status_budget.py: always-loaded docs (CLAUDE.md, AGENTS.md, STATUS.md) vs a 14,000-byte
+#                soft limit, run in the hook-gates job. Warnings only, never a failure.
 #   stage-reads  tools/check_stage_reads.py: reads of restricted paths made by a new piece's session before its
 #                toolbox gate (from proj/*/access.jsonl). Warnings only, never a failure.
 name: CI
@@ -64,3 +66,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 .agents/hooks/test_stage_gate.py -v
+      - run: python3 tools/status_budget.py

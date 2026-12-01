@@ -377,11 +377,7 @@ class StageGateTests(unittest.TestCase):
         for ln in t_lines:
             self.assertRegex(ln, r"^T\d+ · (strong|soft) · ")
 
-        # 4. Always-loaded session docs stay lean for eval_new_piece.py context budget
-        always_bytes = sum(
-            (REPO_ROOT / f).stat().st_size for f in ("CLAUDE.md", "AGENTS.md", "STATUS.md")
-        )
-        self.assertLess(always_bytes, 14000)
+        # 4. The size of the always-loaded docs is a soft limit: tools/status_budget.py warns in CI (Bryan, Dec 1).
 
     def test_budget_model_caps_and_light_overflow_gate(self):
         # 1. Claude Code & Codex block fable and >high effort, while allowing opus medium & sonnet
