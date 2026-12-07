@@ -37,6 +37,29 @@ copy of the book is checked. Its Hilberg page numbers are unchecked.
 - Hungary's Arrow Cross "~4% in 1939": to check (memory says far higher); not used.
 Usable only as leads, chiefly the census shares (Jewish % of population), each to be re-sourced.
 
+## Gemini follow-up (citation audit), Dec 7
+
+Gemini re-checked its own citations and admitted the misattributions. Results, with Claude's own checks where the
+shell could open the page:
+
+| Claim | Status | Source |
+|---|---|---|
+| Bulgaria's Jewish population about 50,000 before and after the war (not "48,000") | Verified by Claude | USHMM "Bulgaria": "roughly 50,000"; "In 1945 ... still about 50,000, its prewar level." |
+| Pešev's resolution of March 19, 1943; "an intervention from the Metropolitan of the Bulgarian Orthodox Church"; deportations cancelled May 1943 | Verified by Claude (Metropolitan quote); Pešev quote per Gemini | USHMM "Bulgaria" |
+| Pešev's March 17 letter signed by **42** parliamentarians (the page says 43 incl. Pešev: F70) | Gemini quote; yadvashem.org not reachable here | Yad Vashem, "Dimitar Peshev" (righteous/stories/peshev.html) |
+| 48,000 not deported; Metropolitans Stephan of Sofia and Kiril of Plovdiv initiated the rescue | One source (a quote in journalism) | JTA, June 2, 2023, quoting Menachem Rosensaft |
+| Italy: RSI police order No. 5, 30 Nov 1943, ordered all Jews arrested and interned | Gemini quote, text of the order printed | Fondazione CDEC, "Le circolari" (cites De Felice 1988, p. 447) |
+| Italy: "more than half of the arrests of Jews after 1943 were conducted by Italian rather than German authorities" (Picciotto's estimate) | Gemini quote; host not reachable here | Quest (CDEC journal), review by Stanislao Pugliese |
+| Denmark: 7,200 Jews and **680** non-Jewish family members to Sweden; 470 deported, "all but 51 survived" | Verified by Claude | USHMM "Rescue in Denmark" (USHMM "Denmark" says 700) |
+| Denmark: 472 deported to Theresienstadt | Gemini quote | Lex (Danmarks Nationalleksikon), "Theresienstadt" |
+| Denmark: 21 refugees expelled 1940–43; 686 relatives | **Unverified** | only Wikipedia / unreachable pages |
+| Finland: about 500 Jewish refugees, about 160 moved to Sweden on Mannerheim's orders | **Wikipedia only** (dead footnote) | needs a scholarly source |
+| Finland: four Jewish civilians handed over besides "the eight" | Search snippet only | Holocaust and Genocide Studies 37(2), OUP |
+| Fein's per-country figures | **Withdrawn by Gemini**: from search-engine AI summaries, not her tables | wait for the book |
+
+Lesson recorded: a deep-research report can cite an institution's page for claims the page doesn't make; open the
+page before a number reaches figures.md.
+
 ## What this means for the takeaway (layer two)
 
 Best-supported so far: governments with a choice **protected those they counted as their own, and gave up or killed
