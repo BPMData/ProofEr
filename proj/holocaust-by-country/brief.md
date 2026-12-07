@@ -24,8 +24,8 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
   or speaker notes needed.
 - **Running time:** whatever the story needs (Bryan: "I don't care about this one"). Pacing comes from reading time.
 - **Sound:** near silence with a light ambient drone. Bryan: "music that sounds the way the Memorial to the Murdered
-  Jews of Europe in Berlin looks." Loudness target: **ASK / Claude's call at the sound stage** (quiet, for headphones
-  and phone speakers).
+  Jews of Europe in Berlin looks." Loudness target: **Claude's call** (Dec 7): start from the kit's default bed
+  (−28 LUFS, small-speaker check) and adjust after Bryan hears it; it must be at least clearly audible on his devices.
 - **Countries:** a specific handful that carries the story, chosen later. Candidates Bryan named: Poland, the
   Netherlands, Denmark, Bulgaria, Italy, the USSR and Ukraine. **Optional at the end** (if cheap to make): the viewer
   picks any other country and gets a short generated video from its rows in `figures.md`.
@@ -59,3 +59,5 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
 - Dec 7: kit v0.4.0 synced into `vendor/eomd-kit/`; stage moved from figures to concepts (outline and storyboard
   next). Bryan, on syncing the kit and moving on: "okay". The three open questions (which countries, the closing
   takeaway's wording, loudness target) are to be talked over: "I'm not 100% sure what the answers should be".
+- Dec 7: loudness. Bryan: "we can always just make it (make sure it's at least barely audible to me unlike the first
+  drone, which was completely inaudible) and then adjust later basically." Which countries depends on the takeaway.
