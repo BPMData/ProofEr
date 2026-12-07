@@ -26,7 +26,7 @@ _Last updated: Dec 7, 2026._
 - **Sister repos:** EOMD makes motion pieces for screens and maintains the motion-and-sound engine and its kit.
   ProofEr makes infographics, scrolling data essays and motion essays. If a piece's claims need sources, it's
   ProofEr, however much it moves. The repos stay separate for now. See [the merge map](notes/merge-map.md).
-- **Motion essays:** EOMD kit v0.4.0 is in `vendor/eomd-kit/` (Dec 7): the essay engine is ready to use.
+- **Motion essays:** EOMD kit v0.5.0 is in `vendor/eomd-kit/` (Dec 7): the essay engine is ready to use.
 - **License:** AGPLv3 (Oct 26); pieces people make are theirs.
 - **Toolbox:** small: `tools/embed_fonts.py` (tested on two of Bryan's example pages: the same fonts load with the
   network blocked), `tools/check_offline.py`, the choice panel. Until it holds earlier work, every piece is made from

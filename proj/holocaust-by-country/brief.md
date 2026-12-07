@@ -7,7 +7,7 @@ Usage: research = one light spot-check worker (Dec 1)
 Convert the published scrolling page `pieces/holocaust-by-country.html` into a **motion essay** (plays like a film)
 built with the EOMD kit. Same content, figures, copy and voice; the page is approved and stays as it is. If it works,
 `nazi-victims-all-groups.html` follows. Waits on the EOMD kit (player shell, beat model, scenes, transitions;
-v0.1.0 has only the lens and sound DSP). Kit v0.4.0 is in `vendor/eomd-kit/` since Dec 7.
+v0.1.0 has only the lens and sound DSP). Kit v0.5.0 is in `vendor/eomd-kit/` since Dec 7.
 
 ## 2. Purpose and tone
 As the published page: a teaching resource, "in memory of those whose names are behind every number here." Sober,
@@ -56,8 +56,14 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
   track if possible so we can easily add multilingual support"; sources "should be part of the video itself at the
   ending, not just a thrown-together add-on. That said, the actual actual very ending should be some sort of takeaway
   from the data, not 'here's our sources' itself."
-- Dec 7: kit v0.4.0 synced into `vendor/eomd-kit/`; stage moved from figures to concepts (outline and storyboard
+- Dec 7: kit v0.4.0, then v0.5.0 (same day), synced into `vendor/eomd-kit/`; stage moved from figures to concepts (outline and storyboard
   next). Bryan, on syncing the kit and moving on: "okay". The three open questions (which countries, the closing
   takeaway's wording, loudness target) are to be talked over: "I'm not 100% sure what the answers should be".
 - Dec 7: loudness. Bryan: "we can always just make it (make sure it's at least barely audible to me unlike the first
   drone, which was completely inaudible) and then adjust later basically." Which countries depends on the takeaway.
+- Dec 7: takeaway discussion. The Vatican question is out of scope. Bryan: "ignore the vatican question for the film,
+  it's not something the film is going to resolve, that would be a whole different film." No majority-religion labels
+  ("like you said it barely mattered"). On "the outcome depended on choices": "I like that ... IF there were choices to
+  be made. Poland certainly didn't get to make any choices when they got conquered instantly ... it's more 'the
+  outcome depended on FACTORS' isn't it? which isn't exactly a super-interesting argument unless we specify the
+  factors." Takeaway and country set still open.
