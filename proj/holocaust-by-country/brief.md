@@ -1,13 +1,13 @@
 # Brief: The Holocaust, 1939–1945: the fate of 22 Jewish communities, motion essay (`holocaust-by-country`)
 
-Status: DRAFT · Stage: figures · Mode: conversion of a published piece · Budget: light · Client: Bryan Murphy · Sign-off: Bryan Murphy
+Status: DRAFT · Stage: concepts · Mode: conversion of a published piece · Budget: light · Client: Bryan Murphy · Sign-off: Bryan Murphy
 Usage: research = one light spot-check worker (Dec 1)
 
 ## 1. The ask
 Convert the published scrolling page `pieces/holocaust-by-country.html` into a **motion essay** (plays like a film)
 built with the EOMD kit. Same content, figures, copy and voice; the page is approved and stays as it is. If it works,
 `nazi-victims-all-groups.html` follows. Waits on the EOMD kit (player shell, beat model, scenes, transitions;
-v0.1.0 has only the lens and sound DSP).
+v0.1.0 has only the lens and sound DSP). Kit v0.4.0 is in `vendor/eomd-kit/` since Dec 7.
 
 ## 2. Purpose and tone
 As the published page: a teaching resource, "in memory of those whose names are behind every number here." Sober,
@@ -56,3 +56,6 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
   track if possible so we can easily add multilingual support"; sources "should be part of the video itself at the
   ending, not just a thrown-together add-on. That said, the actual actual very ending should be some sort of takeaway
   from the data, not 'here's our sources' itself."
+- Dec 7: kit v0.4.0 synced into `vendor/eomd-kit/`; stage moved from figures to concepts (outline and storyboard
+  next). Bryan, on syncing the kit and moving on: "okay". The three open questions (which countries, the closing
+  takeaway's wording, loudness target) are to be talked over: "I'm not 100% sure what the answers should be".

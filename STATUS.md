@@ -3,11 +3,11 @@
 > **Visitors:** this is the project's working log. For what ProofEr is and how to use it, start with
 > [README.md](README.md).
 
-_Last updated: Dec 1, 2026._
+_Last updated: Dec 7, 2026._
 
 ## Pieces
 - **holocaust-by-country**, **nazi-victims-all-groups**: Bryan's pre-ProofEr pages, published in `pieces/`.
-  holocaust-by-country is also the first motion essay: `proj/holocaust-by-country/`.
+  holocaust-by-country is also the first motion essay (stage concepts, Dec 7): `proj/holocaust-by-country/`.
 - **terezin-vedem** (Terezín/Theresienstadt, *I Never Saw Another Butterfly*, and *Vedem*; for HS students and online): **published** to `pieces/terezin-vedem.html` (`index.html` updated; dark-slate mode matching companion pieces' `:root[data-theme="dark"]`; full offline fonts + 7 licensed PD / CC BY-SA archival images inlined; `check_offline.py` passed; desktop, phone, interactive `dialog#sheet`, and `@media print` Chromium QA verified with 0 errors and 0 overflow; 0 restricted reads before gate). `proj/terezin-vedem/STATUS.md`.
 - **pomewawa** (Pomeranians, Chihuahuas and the mix; for family and online): **published** to `pieces/pomewawa.html`; live once merged to main. `proj/pomewawa/STATUS.md`.
 - **knife-country** (Yangjiang and the "City of Knives" title; a long scrolling piece for knife nerds online): **published** to `pieces/knife-country.html`; live once merged. Built in EOMD by mistake, then moved here; Bryan accepted its single-source figures as shown. `proj/knife-country/STATUS.md`.
@@ -26,7 +26,7 @@ _Last updated: Dec 1, 2026._
 - **Sister repos:** EOMD makes motion pieces for screens and maintains the motion-and-sound engine and its kit.
   ProofEr makes infographics, scrolling data essays and motion essays. If a piece's claims need sources, it's
   ProofEr, however much it moves. The repos stay separate for now. See [the merge map](notes/merge-map.md).
-- **Motion essays:** EOMD kit v0.1.0 is in `vendor/eomd-kit/`; essays wait on v0.2.0 (player, scenes).
+- **Motion essays:** EOMD kit v0.4.0 is in `vendor/eomd-kit/` (Dec 7): the essay engine is ready to use.
 - **License:** AGPLv3 (Oct 26); pieces people make are theirs.
 - **Toolbox:** small: `tools/embed_fonts.py` (tested on two of Bryan's example pages: the same fonts load with the
   network blocked), `tools/check_offline.py`, the choice panel. Until it holds earlier work, every piece is made from

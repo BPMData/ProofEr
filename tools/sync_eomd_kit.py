@@ -8,7 +8,7 @@ from check_vendor import MANIFEST_NAME, VENDOR_DIR, kit_file, read_manifest, ver
 
 # SETTINGS (paths are relative to the ProofEr repository)
 EOMD_DIR = "../EOMD"
-KIT_VERSION = "0.1.0"  # The exact x.y.z version of the EOMD kit release to install.
+KIT_VERSION = "0.4.0"  # The exact x.y.z version of the EOMD kit release to install.
 
 ROOT = Path(__file__).resolve().parents[1]
 
