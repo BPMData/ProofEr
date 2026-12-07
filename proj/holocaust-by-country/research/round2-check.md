@@ -15,6 +15,7 @@ yadvashem.org refuses automated requests). Nothing here is on screen until it is
 | Italy: Germans deported 8,564 Jews (Italy, Italian-held France, Aegean islands); Italian military "generally refused" to permit deportations | USHMM, "Italy" | |
 | Denmark: about 7,200 Jews and 700 non-Jewish relatives to Sweden; about 470 sent to Theresienstadt | USHMM, "Denmark" | Matches F72/F73 (page says "roughly 480"). |
 | France: about 13,000 seized in the Vel d'Hiv roundup, July 16–17, 1942 | USHMM, "France" | Matches F37. |
+| France: about 350,000 Jews in 1940, "less than half of them were French citizens," many refugees from the Third Reich; the 1930s Third Republic restricted immigration and opened camps for refugees (Gurs, Rivesaltes); Vichy surrendered foreign and stateless Jews "in a vain attempt to spare France's indigenous Jewish population"; "one third of these victims were French citizens"; "the vast majority of Jews with French citizenship" survived; Bousquet negotiated the deportation of some 10,000 foreign Jews from the unoccupied zone (July 1942) | USHMM, "France" | Second source needed (Klarsfeld's citizen/foreigner split of the 75,721 deportees; Marrus & Paxton). Derived, not quotable yet: with F06's 77,320 victims, about 1 in 7 citizens vs roughly 1 in 3 non-citizens died. |
 
 ## Citation problems (a red flag on the report, per `brief/RESEARCH.md`)
 
