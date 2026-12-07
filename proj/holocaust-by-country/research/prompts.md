@@ -66,4 +66,4 @@ The prompt is in `gemini-prompt.md`; save the report as `gemini-why-they-chose.m
 
 ### Round 3 (Dec 7): "our" Jews vs everyone else (Gemini follow-up, Bryan runs it)
 For the side-by-side beat (France, Bulgaria, Romania, Finland): each country's two groups, their sizes and deaths,
-two sources each. The prompt is in `gemini-followup.md`; save the answer as `gemini-our-jews.md`.
+two sources each. Part A is in `gemini-followup.md`; Part B as a stand-alone prompt in `gemini-our-jews-prompt.md`; save the answer as `gemini-our-jews.md`.
