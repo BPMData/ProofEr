@@ -71,3 +71,22 @@ its own (Italy and Bulgaria passed anti-Jewish laws and still refused deportatio
 
 Open: Fein's own variables and table (Bryan's copy); Finland beyond "the eight" (Silvennoinen 2013); a second source
 for each Bulgaria and Italy motive; census shares re-sourced.
+
+## "Our Jews vs everyone else" (Gemini answer #2, checked Dec 7)
+
+| Country | Group | Size | Killed / handed over | Checked |
+|---|---|---|---|---|
+| Romania | Regat + southern Transylvania ("ours") | 292,149 (May 1942 census), "at least 292,000 ... survived the war" | ~15,000 (Iași 13,266–14,850) + 2,216 deported to Transnistria in 1942 | **Wiesel Final Report**, opened: 292,149; 2,216; Iași counts |
+| Romania | Bessarabia + Northern Bukovina (retaken 1941) | present in summer 1941: ~195,000–210,000 (**derived**: 147,712 deported + 45,000–60,000 killed locally) | 45,000–60,000 killed in 1941 + 105,000–120,000 deportees died in Transnistria = **150,000–180,000** | **Wiesel Final Report**, opened (147,712 from the governors' reports; both ranges). Pre-invasion ~300,000 and evacuee counts (Ancel, Ioanid) unverified |
+| Romania | Ukrainian Jews of Transnistria (separate) | 331,000 in the 1939 Soviet census | 115,000–180,000 | **Wiesel Final Report**, opened |
+| Bulgaria | pre-1941 Bulgaria ("ours") | 48,398 (1934 census, Chary; unverified) / "roughly 50,000" | 0 deported; "about 50,000" in 1945 | USHMM "Bulgaria", opened |
+| Bulgaria | occupied Thrace, Macedonia, Pirot | "about 13,000" (German-Bulgarian planners' estimate) | 11,343 deported to Treblinka (Macedonia "7,000", Thrace "about 4,000") | USHMM "Bulgaria", opened |
+| France | French citizens ("ours") | "less than half" of ~350,000 | "one third" of the victims (~25,600 of ~77,000); Klarsfeld 22,193 deportees (unverified) | USHMM "France", opened |
+| France | foreign and stateless | more than half of ~350,000 | about two thirds of victims (~51,000); ≥3,000 died in French camps | USHMM "France", opened |
+| Finland | citizens ("ours") | ~1,800–2,000 | 0 handed over | not yet opened (Simon 2019) |
+| Finland | refugees | ~500 arrived, ~350 moved on | 12 handed over (8 in Nov 1942 + 4) | Silvennoinen, HGS 37(2) 2023, doi 10.1093/hgs/dcad034: not reachable here |
+| Finland | Soviet Jewish POWs (separate) | ~400–500 (unverified) | 47–49 of 520 POWs handed to Einsatzkommando Finnland | Lindstedt 2004; Silvennoinen 2023: not reachable here |
+
+Rough shares killed (Claude's arithmetic from the rows above; not for the screen until each input is checked):
+Romania ~5% vs ~75–90%; Bulgaria 0% vs nearly all; France ~15–17% vs ~30–34% (using an even citizen/foreign split,
+Marrus & Paxton); Finland 0% vs ~2% of refugees (plus the POWs).
