@@ -64,7 +64,7 @@ INTENDED_DIFFERENCES = {
     "package.json": "6e9bb4268b346b4f",
     "pieces/": "450445c531ce69a0",
     "tools/CLAUDE.md": "c0c9ea61141a993a",
-    "tools/check_stage_reads.py": "675da4f6f581cc9d",
+    "tools/check_stage_reads.py": "1c4db89854566d77",
     "tools/eval_new_piece.py": "3b0718aa3f0d4b73",
 }
 

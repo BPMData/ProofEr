@@ -1,8 +1,8 @@
 # The EOMD kit
 
 EOMD's engine parts, packaged for other projects. ProofEr copies a pinned version into `vendor/eomd-kit/` with its
-sync script. Every file runs in a browser with no libraries. Each one needs only the shared `DHS` namespace
-(`globalThis.DHS`), which it creates if it isn't there.
+sync script. Every file except `tools/essay-qa.js` (a Node + Playwright check) runs in a browser with no libraries.
+Each one needs only the shared `DHS` namespace (`globalThis.DHS`), which it creates if it isn't there.
 
 **Don't edit these copies.** Each JavaScript file is generated from an engine source named in its header. Change the
 source in EOMD, then run `tools/build_kit.py`. CI fails if a copy and its source differ, or if `KIT.json` doesn't
@@ -14,11 +14,95 @@ match the files.
 |---|---|---|
 | `fx/lens.js` | `DHS.lens`: a WebGL2 finish over any 2D canvas. Glow, halation, streak, colour fringe, tone curve (none, ACES, AgX) and grade, vignette, grain, anti-banding dither. A pure function of the frame and `t`. Without WebGL2 it reports `ok: false` and the caller shows the plain canvas. | `engine/src/fx/lens.js` |
 | `audio/dsp.js` | `DHS.dsp`: sample-by-sample synthesis and mixing on circular buffers (oscillators, filters, envelopes, reverb, delay), BS.1770 loudness, true peak, a true-peak limiter, and WAV-ready buses. `P.steps.*` are the same steps as generators; `P.runAsync` runs a generator in ~8 ms slices, so a page making sound on its main thread keeps drawing. | `engine/src/audio/dsp.js` |
+| `essay/beats.js` | `DHS.beats`: the essay's time model. Scenes as lists of beats (`delay`, `dur`, `hold`), reading-time holds, eases, a fixed-step clock and a seeded random generator. Everything is a pure function of the playhead. | `engine/src/essay/beats.js` |
+| `essay/track.js` | `DHS.essayTrack`: the words as per-language JSON tracks keyed by scene and beat; expands data-row sequences and the sources chapter; picks the language. | `engine/src/essay/track.js` |
+| `essay/player.js` | `DHS.essay.start(essay)`: the player shell (start screen with sound or silently, a pause button that stays on screen, keys, swipe, progress bar with chapter gaps, `#scene-beat` links, language menu, help card, no-WebGL2 path) and the test hooks on `window.EOMD_ESSAY`. | `engine/src/essay/player.js` |
+| `audio/bed.js` | `DHS.bed`: one quiet generative drone bed on the DSP, a seamless loop normalised to a loudness target and true-peak limited; the player's sound hook. | `engine/src/audio/bed.js` |
+| `essay/text.js` | `DHS.essayText`: HTML words over the picture, at named positions with a soft dark patch, arriving word by word; data labels; the WCAG contrast check. | `engine/src/essay/text.js` |
+| `gl/gl.js` | `DHS.gl`: plain WebGL2 helpers and the shared GLSL preamble (noise, distance fields, studio light). | `engine/src/gl/gl.js` |
+| `gl/scenes.js` | Shader scenes: `field`, `bars`, `tally`, `areas`, `nested`, `plain`; each lays out again for portrait. | `engine/src/gl/scenes.js` |
+| `gl/transitions.js` | Transitions: `cut`, `crossfade`, `dip`, `wipe`, `dissolve`, `push`. | `engine/src/gl/transitions.js` |
+| `gl/host.js` | `DHS.gl.host`: draws scenes into buffers, runs the transition, then the lens on the GPU texture. | `engine/src/gl/host.js` |
+| `tools/essay-qa.js` | Node + Playwright (not for the page): stills of every beat and transition; flash, contrast, layout (overlaps, cut off), sound and speed report. | `engine/tools/essay-qa.js` |
+| `tools/render-bed.js` | Node (not for the page): the drone bed to a WAV, to check its loudness with ffmpeg. | `engine/tools/render-bed.js` |
 
 ## Using it
 
 Inline the files into the page, as every EOMD player is a single offline HTML file. Load `audio/dsp.js` before any
 code that uses `DHS.dsp`; `fx/lens.js` stands alone.
+
+### A motion essay
+
+Inline in this order: `essay/beats.js`, `essay/track.js`, `audio/dsp.js`, `audio/bed.js` (for sound),
+`fx/lens.js`, `gl/gl.js`, `gl/transitions.js`, `gl/scenes.js`, `gl/host.js`, `essay/text.js`,
+`essay/player.js`. Put each language's words in the page as a track, then start:
+
+```html
+<script type="application/json" data-eo-track="en">{ "lang": "en", "title": "...", "text": { ... } }</script>
+<script>DHS.essay.start(ESSAY, { root: document.body });</script>
+```
+
+The essay holds the structure, the data and the timing; the tracks hold every word:
+
+```js
+const ESSAY = {
+  lang: 'en',                                                  // used when no track matches the viewer
+  lens: { bloom: 0.12, streak: 0, vignette: 0.28 },            // or null for no lens
+  sound: { bed: { lufs: -28 } },                               // or null: no sound, the start screen says "Begin"
+  templates: {
+    country: { steps: [
+      { scene: 'bars', fields: ['population', 'murdered', 'survived'], data: { grow: 1 }, beats: [{ dur: 1.2 }, { dur: 3 }] },
+      { scene: 'nested', fields: ['population', 'murdered'], transition: 'dissolve', beats: [{ dur: 3 }] },
+    ] },
+  },
+  scenes: [
+    { id: 'opening', chapter: 'opening', scene: 'field', transition: { type: 'dip', dur: 2 }, beats: [{ dur: 2.4 }] },
+    { sequence: 'country', rows: ROWS, scale: 'all' },          // one short run of scenes per data row
+    { id: 'sources', chapter: 'sources', type: 'sources', perPage: 3 },
+    { id: 'takeaway', chapter: 'close', scene: 'field', beats: [{ dur: 2.4 }] },
+  ],
+};
+```
+
+```json
+{ "lang": "en", "title": "...", "subtitle": "...",
+  "chapters": { "opening": "Opening", "sources": "Sources" },
+  "fields": { "population": "Population", "murdered": "Murdered", "survived": "Survived" },
+  "text": {
+    "opening":   { "1": [{ "pos": "chapter", "kind": "chapter", "text": "..." }] },
+    "country":   { "chapter": "{name}" },
+    "country#1": { "1": [{ "pos": "top-left", "kind": "headline", "text": "{name}" }], "note": "Source: ..." },
+    "sources":   { "1": [{ "kind": "headline", "text": "Sources" }] },
+    "takeaway":  { "1": [{ "pos": "center", "kind": "takeaway", "text": "..." }] } },
+  "sources": [{ "title": "...", "url": "https://...", "note": "..." }],
+  "ui": { "begin": "..." } }
+```
+
+- A beat: `dur` (seconds to arrive), `delay`, `hold` (default: reading time from the active language's words),
+  `ease`, and for data scenes `focus`. Its words are the track's `text[sceneId][beatNumber]`, shown exactly as
+  written; `{field}` in a template step's words is filled from the row (numbers formatted for the language).
+- A row's missing value (`null`) is drawn as nothing and labelled with `ui.noData`, never as zero. `scale: 'all'`
+  puts every row on one scale.
+- Text positions: `center`, `chapter`, `quote` (these share the middle), `lower-third`, `top-left`, `top-right`,
+  `bottom-left`, `bottom-right` (full width on portrait screens; a left column on very wide ones, aspect 1.9 and up). Kinds: `body`, `headline`, `chapter`, `quote`,
+  `source`, `number`, `note`, `takeaway`. Restyle with CSS variables on `.eo-root`: `--eo-ink`, `--eo-bg`,
+  `--eo-font`, `--eo-display`, `--eo-serif`, `--eo-accent`.
+- `?lang=es` picks a track; with several tracks a language menu appears. A track marked `"draft": true` shows as
+  "(draft)" in the menu and is reported in the console.
+- A new scene is a cartridge in `DHS.gl.scenes` (`frag`, `layout(data, aspect)`, `labels`, `marks`); lay it out for
+  every shape (`DHS.gl.band(aspect)` is the shared data area: landscape, portrait, side) and report its data with
+  `marks` so the check can see text covering it. A new transition is a shader in
+  `DHS.gl.transitions`. The comments at the top of `gl/scenes.js` and `gl/transitions.js` give the contract.
+- Before review, at both shapes: `node tools/essay-qa.js essay.html out-wide/ 1920 1080` and
+  `node tools/essay-qa.js essay.html out-phone/ 390 844` (add `lang=es` as a fifth argument for another track).
+  Each writes the stills and a pass/fail report: flashes, WCAG contrast, overlaps and cut-off words, the sound bed
+  starting and its small-speaker check, text covering data marks, page errors. The bed's loudness:
+  `node tools/render-bed.js bed.wav` (prints the full-band and above-300-Hz loudness; within 6 dB passes), then
+  `ffmpeg -nostats -i bed.wav -filter_complex ebur128=peak=true:framelog=quiet -f null -`.
+- EOMD's demo essay (`engine/essay-demo/`, built by `tools/build_essay_demo.py` into `players/essay-demo.html`) shows
+  every part with placeholder words and made-up numbers, in English and a draft Spanish track.
+
+### The lens and the DSP
 
 ```js
 // Lens over a 2D canvas: knobs from DHS.lens.DEFAULTS; null when it's off or can't start
@@ -27,6 +111,9 @@ function frame(t) {
   drawScene(ctx, t);
   if (L && L.ok) L.draw(canvas, t);
 }
+// Lens on a GPU texture in your own WebGL2 context (linear light, no upload)
+const L2 = DHS.lens.create({ bloom: 0.2 }, { gl });
+L2.drawTexture(texture, width, height, t);
 
 // Sound made on the main thread without freezing the page: write the render as a generator of P.steps
 const P = DHS.dsp;

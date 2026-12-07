@@ -125,7 +125,7 @@ and ★ which files (web page, printable PDF, an image for social media) and whe
 ## After the interview
 The brief's status line carries `Stage:` (interview → brief → research → figures → concepts → layout → build), so any
 session knows where the piece is and what it may open. Update it at each gate and commit. While the stage is before
-`build`, a hook logs every read to `proj/<name>/access.jsonl` (it never blocks anything); commit that log with each
+`build`, a hook logs every read of a restricted path to `proj/<name>/access.jsonl` (it never blocks anything); commit that log with each
 stage commit.
 
 1. **Reflect back** the whole piece in one paragraph, plus the open questions. Name the side notes separately

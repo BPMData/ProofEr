@@ -28,7 +28,7 @@ new piece's own. Open during design: `CLAUDE.md`, `STATUS.md`, `brief/`, `.claud
 `proj/<name>/`, files the client supplied, and the web (for checking sources).
 
 ## Checks
-- **Stage-read log:** a non-blocking hook (`.claude/settings.json`) records reads during design stages to
+- **Stage-read log:** a non-blocking hook (`.claude/settings.json`) records restricted reads during design stages to
   `proj/<name>/access.jsonl`; `tools/check_stage_reads.py` (CI) reports restricted reads as warnings. Decision rule
   (from EOMD): if peeks show up in 2 of 3 new pieces, or once in a way that shaped a design, make the hook blocking.
 - **Offline check:** `tools/check_offline.py` (CI) fails if a published piece loads anything from the internet.
