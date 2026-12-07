@@ -1,7 +1,7 @@
 # Brief: The Holocaust, 1939–1945: the fate of 22 Jewish communities, motion essay (`holocaust-by-country`)
 
-Status: DRAFT · Stage: concepts · Mode: conversion of a published piece · Budget: light · Client: Bryan Murphy · Sign-off: Bryan Murphy
-Usage: research = one light spot-check worker (Dec 1)
+Status: DRAFT · Stage: research · Mode: conversion of a published piece · Budget: standard · Budget-Override: approved · Client: Bryan Murphy · Sign-off: Bryan Murphy
+Usage: research = one light spot-check worker (Dec 1); layer-2 research: 4 sonnet workers + 1 ChatGPT deep research (Dec 7)
 
 ## 1. The ask
 Convert the published scrolling page `pieces/holocaust-by-country.html` into a **motion essay** (plays like a film)
@@ -67,3 +67,9 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
   be made. Poland certainly didn't get to make any choices when they got conquered instantly ... it's more 'the
   outcome depended on FACTORS' isn't it? which isn't exactly a super-interesting argument unless we specify the
   factors." Takeaway and country set still open.
+- Dec 7: stage back to research for the takeaway's second layer (why governments that could choose chose so
+  differently). Budget raised. Bryan: "This is way beyond a "light budget" piece at this point, so use the workers you
+  think you need. If you want to write one deep research prompt I'll run through ChatGPT I can do that to save you one
+  worker, but the rest should mostly be you using either opus medium or sonnet medium for the sub workers." Bryan is
+  looking for Fein, *Accounting for Genocide* (1979); he supplied the 1992 guidebook *Teaching about Genocide*
+  (Freedman-Apsel & Fein, eds.), which confirms the citation but doesn't summarize the book's findings.
