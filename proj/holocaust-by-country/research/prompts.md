@@ -63,3 +63,7 @@ every LOW CONFIDENCE claim: P2A (Romania, Slovakia, Hungary, timing) and P2B (re
 
 ### Gemini Deep Research (Bryan runs it): why governments chose differently
 The prompt is in `gemini-prompt.md`; save the report as `gemini-why-they-chose.md`.
+
+### Round 3 (Dec 7): "our" Jews vs everyone else (Gemini follow-up, Bryan runs it)
+For the side-by-side beat (France, Bulgaria, Romania, Finland): each country's two groups, their sizes and deaths,
+two sources each. The prompt is in `gemini-followup.md`; save the answer as `gemini-our-jews.md`.

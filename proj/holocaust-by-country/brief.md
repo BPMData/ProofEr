@@ -73,3 +73,7 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
   worker, but the rest should mostly be you using either opus medium or sonnet medium for the sub workers." Bryan is
   looking for Fein, *Accounting for Genocide* (1979); he supplied the 1992 guidebook *Teaching about Genocide*
   (Freedman-Apsel & Fein, eds.), which confirms the citation but doesn't summarize the book's findings.
+- Dec 7: a beat comparing "our" Jews with everyone else. Bryan, on France's bar splitting into citizens vs refugees:
+  "This is a great beat, and we should probably repeat it for more than just france. If possible ideally we could have
+  bulgaria, romania, finland and france all on-screen at once and show the big differences between the two categories
+  (refugees vs "our" Jews)". Needs a sourced group size and death count for each side, per country (research).
