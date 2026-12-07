@@ -1,0 +1,49 @@
+# Round 2 check (Dec 7): what the outside reports got right
+
+Claude opened the cited sources from the session shell (Wikipedia, ushmm.org and encyclopedia.ushmm.org load there;
+yadvashem.org refuses automated requests). Nothing here is on screen until it is a row in `../figures.md`.
+
+## Verified against a primary or institutional source
+
+| Claim | Source opened | Notes |
+|---|---|---|
+| Romania: Jews killed in territories under Romanian administration, 280,000–380,000 | Wiesel Commission, *Final Report* (2004), history chapters, ushmm.org/m/pdfs/20080226-romania-commission-holocaust-history.pdf, p. ~81 (summary after Deletant 220–270k, Ioanid ≥250k, Carp 264,900, Hilberg 270k, Ancel 310k + 100k) | Matches F94. The report itself lists the scholars' different totals: a range, not a number. |
+| Iași pogrom, June 1941: 13,266 (Romanian SSI) vs 14,850 (Jewish community census) | Wiesel Commission, same PDF | Disagreement explained by who counted. |
+| Romania stopped deportations at the Council of Ministers of **13 October 1942** | Wiesel Commission, same PDF, pp. 79–80, citing the government stenogram and a 4 Nov 1942 note (Ancel, *Documents* 10, no. 96) | Stopped transports to Transnistria and the planned deportation to Belzec. |
+| **Why** Romania stopped: "not from some latent humanity but from the realization that German and Romanian interests no longer coincided": the army's position at Stalingrad, and Hitler would never return Northern Transylvania; "Romania ... had given everything and received nothing, while Hungary had given little, had not yet renounced its Jews, but had retained Transylvania." | Wiesel Commission, same PDF, p. 80 | Strong, quotable, primary (an official international commission). Supports the "hedging / territorial rivalry" reading (Ancel; Case). |
+| Bulgaria: 11,343 Jews "residing in the Bulgarian-occupied territories" deported, March 1943 | USHMM, "Bulgaria" (encyclopedia) | Matches F69. |
+| Italy: Germans deported 8,564 Jews (Italy, Italian-held France, Aegean islands); Italian military "generally refused" to permit deportations | USHMM, "Italy" | |
+| Denmark: about 7,200 Jews and 700 non-Jewish relatives to Sweden; about 470 sent to Theresienstadt | USHMM, "Denmark" | Matches F72/F73 (page says "roughly 480"). |
+| France: about 13,000 seized in the Vel d'Hiv roundup, July 16–17, 1942 | USHMM, "France" | Matches F37. |
+
+## Citation problems (a red flag on the report, per `brief/RESEARCH.md`)
+
+**Gemini report** (`gemini-why-they-chose.md`): well organized and mostly plausible, but several claims are cited to
+USHMM pages that do not contain them. Checked and **not on the cited page**: Romania's August 1940 Gigurtu laws, the
+Belzec plan and 280,000–380,000 (they *are* in the Wiesel report); Bulgaria's Peshev, the Metropolitans Stefan and
+Kiril, "~48,000" survivors; Italy's Police Order No. 5; Denmark's 686 relatives, 472 and the 21 expelled refugees.
+Some may be on other USHMM pages; until opened, treat them as unverified. Its Fein section gives per-country
+survival figures "in Fein's framework" and admits the exact table values were not seen: **do not use** until Bryan's
+copy of the book is checked. Its Hilberg page numbers are unchecked.
+
+**ChatGPT report** (`chatgpt-prewar-antisemitism.md`): few links; most rows cite "Histories" or "Census". Errors found:
+- Norway, Nasjonal Samling 1936: report says 6.9% and 14 seats; Wikipedia's results table (from Statistics Norway)
+  gives 26,577 votes and **0 seats** (about 2%).
+- Norway equal rights "1919": Jews were admitted to Norway in 1851 (repeal of the constitution's "Jewish clause");
+  to verify.
+- Slovakia's Jewish Code dated 1940; it was September 1941 (USHMM, Gemini, W2).
+- Repeated "Fein's index scored X" claims with no page or table: unverified, likely invented.
+- Hungary's Arrow Cross "~4% in 1939": to check (memory says far higher); not used.
+Usable only as leads, chiefly the census shares (Jewish % of population), each to be re-sourced.
+
+## What this means for the takeaway (layer two)
+
+Best-supported so far: governments with a choice **protected those they counted as their own, and gave up or killed
+the rest**: Bulgaria (citizens kept, 11,343 in occupied land handed over), Romania (core spared, Bessarabia, Bukovina
+and Transnistria destroyed), Vichy (foreign Jews first), Finland (citizens kept, refugees and Soviet POWs handed
+over). Where they changed course, the primary record points to **self-interest as the war turned**, not
+conscience: Romania's own commission says so in plain words. Prewar antisemitism mattered but does not predict on
+its own (Italy and Bulgaria passed anti-Jewish laws and still refused deportation at key points).
+
+Open: Fein's own variables and table (Bryan's copy); Finland beyond "the eight" (Silvennoinen 2013); a second source
+for each Bulgaria and Italy motive; census shares re-sourced.
