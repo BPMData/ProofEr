@@ -54,3 +54,12 @@ how the war's turn in 1942–43 changed deportation policy, with dates and sourc
 
 ### ChatGPT deep research (Bryan runs it): what shaped prewar antisemitism
 The prompt is in `chatgpt-prompt.md`.
+
+### Pass 2 (Dec 7)
+Pass 1 workers were blocked from most sources. After the network was widened (Wikipedia, JTA, ushmm.org, JVL,
+Britannica, valtioneuvosto.fi; Yad Vashem's own server still refuses automated requests), two gap-fill workers check
+every LOW CONFIDENCE claim: P2A (Romania, Slovakia, Hungary, timing) and P2B (refusers, comparative). Reports in
+`workers/pass2/`.
+
+### Gemini Deep Research (Bryan runs it): why governments chose differently
+The prompt is in `gemini-prompt.md`; save the report as `gemini-why-they-chose.md`.
