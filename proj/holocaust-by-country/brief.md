@@ -77,3 +77,8 @@ on-screen line is **DRAFT** until Bryan approves it. Figures: `figures.md` (only
   "This is a great beat, and we should probably repeat it for more than just france. If possible ideally we could have
   bulgaria, romania, finland and france all on-screen at once and show the big differences between the two categories
   (refugees vs "our" Jews)". Needs a sourced group size and death count for each side, per country (research).
+- Dec 7: Finland must be in. Bryan: "i think the one beat that should definitely be included in this one is finland
+  so we basically avoid the 'clean finland' myth that finns themselves like to espouse these days after they kept
+  their hands entirely clean in WW2 and single handedly beat both sides when the reality is more they collaborated
+  with both sides whenever they could while retaining autonomy". Needs sourced Finnish handovers (Jewish refugees,
+  Soviet POWs) and Finland's dealings with both Germany and the USSR (research, Finland prompt).
