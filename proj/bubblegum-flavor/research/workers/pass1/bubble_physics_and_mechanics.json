@@ -1,0 +1,152 @@
+{
+  "angle": "Polymer physics, oral mass-transfer kinetics, and nonlinear extensional rheology of chewing gum and bubble inflation, grounded in peer-reviewed rheology/food-engineering studies, FDA standards, and Guinness World Records.",
+  "bibliography": [
+    "21 CFR § 172.615 (U.S. Food and Drug Administration, Chewing gum base).",
+    "Martinetti, L., Mannion, A. M., Voje, W. E., Xie, R., Ewoldt, R. H., Morgret, L. D., Bates, F. S., & Macosko, C. W. (2014). A critical gel fluid with high extensibility: The rheology of chewing gum. Journal of Rheology, 58(4), 821–838. DOI: 10.1122/1.4874322.",
+    "Martinetti, L., Macosko, C. W., Ewoldt, R. H., & Morgret, L. D. (2014). Nonlinear rheology of chewing gum and gum base. US Patent Application US20140154353A1 (Wm. Wrigley Jr. Company).",
+    "Morgret, L. D. (2008). Science-Based Design of High-Performance Bubblegum (Ph.D. dissertation, Northwestern University).",
+    "Dawes, C., & Macpherson, L. M. D. (1992). Effects of nine different chewing-gums and lozenges on salivary flow rate and pH. Caries Research, 26(3), 176–182.",
+    "Dawes, C., & Macpherson, L. M. D. (1993). The distribution of saliva and sucrose around the mouth during the use of chewing gum and the implications for the site-specificity of caries and calculus deposition. Journal of Dental Research, 72(5), 852–857.",
+    "Rosenhek, M., Macpherson, L. M. D., & Dawes, C. (1993). The effects of chewing-gum stick size and duration of chewing on salivary flow rate and sucrose and bicarbonate concentrations. Archives of Oral Biology, 38(10), 885–891.",
+    "Davidson, J. M., Linforth, R. S. T., Hollowood, T. A., & Taylor, A. J. (1999). Effect of sucrose on the perceived flavor intensity of chewing gum. Journal of Agricultural and Food Chemistry, 47(10), 4336–4340.",
+    "Potineni, R. V., & Peterson, D. G. (2008). Mechanisms of flavor release in chewing gum: Cinnamaldehyde. Journal of Agricultural and Food Chemistry, 56(9), 3260–3267.",
+    "Raithore, S., & Peterson, D. G. (2016). Delivery of taste and aroma components in sugar-free chewing gum: Mass balance analysis. Chemosensory Perception, 9, 182–192; Raithore, S., & Peterson, D. G. (2018), Food Chemistry.",
+    "Hinderink, E. B. A., Avison, S., Boom, R., & Bodnár, I. (2019). Dynamic flavor release from chewing gum: Mechanisms of release. Food Research International, 116, 1195–1202.",
+    "Konar, N., Palabiyik, I., Toker, O. S., & Sagdic, O. (2016–2018). Chewing gum formulation, rheology, and Korsmeyer-Peppas active release studies (PMC / Journal of Texture Studies / Trends in Food Science & Technology).",
+    "Mayo Clinic & Cleveland Clinic / Duke Health clinical advisories on swallowed chewing gum transit and indigestibility.",
+    "Guinness World Records: Largest bubblegum bubble blown (Chad Fell, 2004; Susan Montgomery Williams, 1994)."
+  ],
+  "findings": [
+    {
+      "claim": "Hydrophobic gum base share of total chewing gum and compositional insolubility in saliva",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Gum base accounts for ~20–30% w/w of standard sugar-containing gum and up to 50–60% w/w of sugar-free formulations; water-soluble sweeteners/polyols/flavors make up the remaining ~70–80% (or ~40–50% in sugar-free). Base polymers (high-MW elastomers like polyisobutylene MW >= 37,000 and PVAc MW >= 2,000 under 21 CFR 172.615) lack ionizable or water-solvating groups, so they do not dissolve in ~99% aqueous saliva.",
+      "sources": [
+        "21 CFR § 172.615 (FDA)",
+        "Konar et al. / Palabiyik et al. (PMC)",
+        "Hinderink et al. (2019), Food Research International 116:1195-1202"
+      ],
+      "unit": "% w/w of total gum",
+      "value_or_range": "20–30 (sugar gum); up to 50–60 (sugar-free)"
+    },
+    {
+      "claim": "Polymer and filler composition of the water-insoluble gum base matrix",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Commercial formulas are proprietary; ranges vary substantially between standard chewing gum and bubble gum (specialized bubble gums can contain up to ~55% PVAc). Typical breakdown: PVAc/resins 15–45%, elastomers (PIB, butyl rubber, SBR, chicle) 10–30%, waxes/softeners 0.5–30%, mineral fillers (CaCO3, talc) 0–40% (commonly 10–30%), elastomer solvents 2–18%, emulsifiers 0.5–10%.",
+      "sources": [
+        "21 CFR § 172.615 (FDA)",
+        "Patent & food-science formulation literature (Palabiyik/Konar, Wrigley/EPO)"
+      ],
+      "unit": "% w/w of gum base",
+      "value_or_range": "15–45 PVAc; 10–30 elastomers; 0.5–30 waxes/softeners; 0–40 fillers"
+    },
+    {
+      "claim": "Salivary flow rate surge and decay over minutes 0–20 of gum chewing",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Peak occurs in minute 1 driven by gustatory + mechanical stimulation (10–12x unstimulated resting rate), then decays to a steady mechanically driven plateau around 1.25 mL/min by minute 20.",
+      "sources": [
+        "Dawes & Macpherson (1992), Caries Research 26:176-182",
+        "Dawes & Macpherson (1993), J. Dent. Res. 72:852-857"
+      ],
+      "unit": "mL/min (and fold-change over resting)",
+      "value_or_range": "5.1 (min 1 peak; 10–12x resting) to ~1.25 (min 20)"
+    },
+    {
+      "claim": "Sucrose and soluble sweetener dissolution kinetics over minutes 0–20",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Salivary sucrose concentration peaks in minute 2 (reported means ~384–425 mmol/L; individual range 201–666 mmol/L), drops sharply through minutes 5–10 as most accessible sugar washes out (standard sugar gum loses ~60–75% total initial mass within 10 min), and declines to trace levels (~12.6–14 mmol/L) by minutes 15–20 when nearly all sucrose is depleted. Exact % vs time depends on stick vs coated pellet format and polyol particle size.",
+      "sources": [
+        "Dawes & Macpherson (1993), J. Dent. Res. 72:852-857",
+        "Rosenhek, Macpherson, & Dawes (1993), Arch. Oral Biol. 38:885-891"
+      ],
+      "unit": "mmol/L in saliva (and % total mass lost)",
+      "value_or_range": "Peak 384–425 (range 201–666) at min 2; ~12.6–14 at min 15–20; 60–75% mass loss by ~10 min"
+    },
+    {
+      "claim": "Hydrophilic vs. lipophilic flavor release kinetics and perceptual coupling to sugar",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "During minutes 0–5, release correlates with gum-base-to-water partition coefficient (log P): hydrophilic/lower-log-P compounds and droplets in the polyol phase burst in minutes 0–3, whereas lipophilic volatiles (menthone, carvone, menthol, limonene) partition into the hydrophobic base and release slowly over 10–40+ min via diffusion and mastication surface renewal. Anomalies occur when aldehydes (e.g., cinnamaldehyde) form transient polar hemiacetals with sorbitol, accelerating release. Perceived mint intensity tracks salivary sucrose release more closely than nasal menthone concentration.",
+      "sources": [
+        "Hinderink, Avison, Boom, & Bodnar (2019), Food Research International 116:1195-1202",
+        "Davidson, Linforth, Hollowood, & Taylor (1999), J. Agric. Food Chem. 47:4336-4340",
+        "Potineni & Peterson (2008), J. Agric. Food Chem. 56:3260-3267",
+        "Raithore & Peterson (2016/2018), Chemosensory Perception / Food Chemistry"
+      ],
+      "unit": "minutes (release regime transition)",
+      "value_or_range": "0–3 burst (hydrophilic); 0–5 partition-controlled; >5–40+ diffusion & surface-renewal controlled (lipophilic)"
+    },
+    {
+      "claim": "Saliva uptake and hydration of insoluble gum base during prolonged mastication",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "While unchewed commercial gum has ~2–6% baseline moisture and loses net mass from sugar leaching, isolated gum base physically incorporates saliva during prolonged chewing (up to 45 min), increasing bolus weight up to 122% (+22%) of its original dry weight and reducing hardness. Single primary quantitative measurement (Rosenhek et al. 1993).",
+      "sources": [
+        "Rosenhek, Macpherson, & Dawes (1993), Arch. Oral Biol. 38:885-891",
+        "Dawes & Macpherson (1992), Caries Research 26:176-182"
+      ],
+      "unit": "% of original dry gum-base weight",
+      "value_or_range": "100 to 122 (+22% saliva uptake)"
+    },
+    {
+      "claim": "Glass transition temperature (Tg) of gum base polymers and water plasticization near 37 C",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Elastomer polyisobutylene (PIB) has Tg well below ambient (-73 to -60 C, commonly cited -70 to -68 C), remaining rubbery throughout. Dry poly(vinyl acetate) (PVAc) has Tg = 28–45 C (commonly ~32–38 C depending on MW); gum base composites often target Tg ~25–37 C so gum stays firm in packaging. Inside the ~37 C mouth, thermal energy plus water/saliva plasticization (increasing free volume and disrupting acetate dipole interactions) depresses effective Tg well below 37 C, softening the matrix into a stretchy rubbery state. Exact hydrated Tg depression depends on PVAc MW and filler/wax ratio.",
+      "sources": [
+        "Polymer / DSC literature on PVAc & PIB (PMC / Polysciences / Netzsch)",
+        "Patents & DSC thermal analyses of chewing gum bases (Athenaeum / SurViva-Gumlink)"
+      ],
+      "unit": "degrees Celsius (C)",
+      "value_or_range": "PIB Tg: -73 to -60; dry PVAc Tg: 28–45; oral softening temp: ~37"
+    },
+    {
+      "claim": "Linear critical-gel viscoelasticity and nonlinear strain hardening in bubble inflation",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Both chewing and bubble gums behave linearly as power-law critical gels (G', G'' proportional to omega^n, e.g. n ~ 0.42) with linear strain limits <1% due to filler/wax networks. Bubble inflation imposes unsteady equibiaxial extension. At Hencky strain rates >= 0.25 s^-1 (vs. sagging <= 0.10 s^-1), bubble gums show strong strain hardening (transient extensional viscosity reaching ~10^5–10^6 Pa*s), resisting localized thinning and stabilizing bubble growth. Exact biaxial vs uniaxial numerical magnitudes differ slightly by deformation mode and formulation.",
+      "sources": [
+        "Martinetti et al. (2014), Journal of Rheology 58(4):821-838",
+        "Morgret (2008), Northwestern University Ph.D. dissertation"
+      ],
+      "unit": "dimensionless exponent n; s^-1 strain rate; Pa*s extensional viscosity",
+      "value_or_range": "n ~ 0.42; strain-hardening rate >= 0.25 s^-1; viscosity ~10^5–10^6 Pa*s"
+    },
+    {
+      "claim": "Hencky strain at break and extensional stress plateau of commercial gums",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "In start-up uniaxial extension (Martinetti/Macosko/Ewoldt/Morgret patent & paper framework), commercial gums show Hencky strain at break of 1–12 (preferred 3.5–9.5, corresponding to extreme linear stretch ratios) and stress plateaus of 3,000–300,000 Pa (preferred 6,000–30,000 Pa). Single patent family paired with peer-reviewed Martinetti et al. (2014) dataset.",
+      "sources": [
+        "US Patent Application US20140154353A1 (Martinetti, Macosko, Ewoldt, Morgret)",
+        "Martinetti et al. (2014), Journal of Rheology 58(4):821-838"
+      ],
+      "unit": "Hencky strain (dimensionless); Pa (stress plateau)",
+      "value_or_range": "Hencky strain at break: 1–12 (preferred 3.5–9.5); stress plateau: 3,000–300,000 (preferred 6,000–30,000)"
+    },
+    {
+      "claim": "LOW CONFIDENCE: Bubble gum film thickness in micrometers before rupture",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "Morgret (2008) reports high-performance bubble gum films stretch down to ~1–3 micrometers just prior to bursting, while broader rheological/optical interference estimates span ~1–100 micrometers (commonly 10–50 micrometers depending on gum mass and final bubble diameter). Rupture often nucleates when membrane thickness approaches mineral filler (e.g., talc) particle/agglomerate sizes. Tagged LOW CONFIDENCE because direct peer-reviewed experimental interferometry/micrometry across commercial brands is sparse and primary 1–3 um claim derives from a single PhD dissertation.",
+      "sources": [
+        "Morgret (2008), Science-Based Design of High-Performance Bubblegum (Northwestern Ph.D. dissertation)",
+        "APS / thin-film interference physics comparisons (secondary corroboration only)"
+      ],
+      "unit": "micrometers (um)",
+      "value_or_range": "1–3 (high-performance limit); 1–100 broader range before rupture"
+    },
+    {
+      "claim": "Guinness World Record largest bubblegum bubble diameter (hands-free vs. hands-assisted)",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Two distinct official Guinness categories exist: (1) Hands-free (unassisted): Chad Fell blew 20 inches (50.8 cm) on April 24, 2004 at Double Springs High School, Alabama, using three pieces of Dubble Bubble gum chewed ~15 min. (2) Hands-assisted: Susan Montgomery Williams blew 23 inches (58.4 cm) on July 19, 1994 at ABC-TV studios in New York City, shaping the gum with her hands.",
+      "sources": [
+        "Guinness World Records (Chad Fell, 2004; Susan Montgomery Williams, 1994)",
+        "Encyclopedic/news archives (Susan Montgomery Williams & Double Springs records)"
+      ],
+      "unit": "inches (cm)",
+      "value_or_range": "20 in (50.8 cm) hands-free; 23 in (58.4 cm) hands-assisted"
+    }
+  ],
+  "id": "bubble_physics_and_mechanics",
+  "myths_checked": [
+    "Myth: Swallowed chewing gum stays in the stomach/body for 7 years. Fact: While the hydrophobic polymer gum base is indigestible by human enzymes and insoluble in saliva/gastric fluid, peristalsis moves an occasional swallowed piece intact through the GI tract in ~24–72 hours (a few days), per Mayo Clinic, Cleveland Clinic, and Duke Health; only chronic/large-volume ingestion poses a rare bezoar obstruction risk.",
+    "Myth: Fresh, sugary bubble gum blows bigger bubbles right away. Fact: Sugar crystals (~70–80% of fresh gum) act as non-deformable inclusions/stress concentrators that rupture thin biaxially stretched films; competitive bubble-blowers (like Chad Fell) chew gum ~10–15 minutes to dissolve out soluble sugars and hydrate/plasticize the continuous PVAc/elastomer network for maximum strain hardening.",
+    "Myth: Chad Fell's 20-inch bubble is the largest ever blown regardless of method. Fact: Guinness separates hands-free (Chad Fell, 20 in / 50.8 cm, 2004) from hands-assisted (Susan Montgomery Williams, 23 in / 58.4 cm, 1994).",
+    "Myth: Flavor lasts only as long as sweetness. Fact: Hydrophilic sweeteners and polar flavors burst in 0–3 minutes and wash out largely by 10 minutes, whereas lipophilic volatiles (menthone, carvone, menthol, limonene) partition into the hydrophobic gum base and release over 10–40+ minutes—though Davidson et al. (1999) proved perceived mint intensity drops alongside sucrose depletion due to taste-aroma perceptual interaction."
+  ]
+}

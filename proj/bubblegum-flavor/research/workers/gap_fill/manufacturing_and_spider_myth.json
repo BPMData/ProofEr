@@ -1,0 +1,124 @@
+{
+  "angle": "Primary and authoritative verification of (1) 1920s-1930s chewing/bubble gum cut-and-wrap machine speeds and modern US chewing vs. bubble/regular gum market size/share, and (2) contemporary 1977 primary evidence for the Life Savers Bubble Yum spider-eggs newspaper rebuttal campaign.",
+  "bibliography": [
+    "Baker Perkins Historical Society (bphs.net) - History of the Forgrove Machinery Company Ltd., Baker-Martin-Harris Twist Wrapper, Type 22B, Type 42 / Super42, Forsella (1937), and Plaswrap (1949)",
+    "Package Machinery Co. (packagemachinery.com) - Corporate history of the 1908/1913 Model K cut-and-wrap machine and 1920s-1930s overwrappers",
+    "Made-in-Chicago Museum (madeinchicagomuseum.com) - F. B. Redington Co. & Package Machinery Co. 1897 stick-gum wrapper output records",
+    "U.S. Patent 1,133,668A (F. B. Redington & M. J. Milmoe, assigned to Package Machinery Co., filed 1913, granted 1915) and U.S. Patent 6,860,089B2 (patents.google.com)",
+    "Union Confectionery Machinery (unionmachinery.com), American Plant & Equipment (americanplantandequipment.com), WOTOL (wotol.com), UG Machinery (ugmachinery.com) - Reconditioned equipment specifications for Package Machinery Model K, Forgrove 22B, and Forgrove 42B/42C",
+    "Snack Food & Wholesale Bakery / Circana (snackandbakery.com) - State of the Industry 2024 (52 weeks ending June 16, 2024), 2025 (52 weeks ending May 18, 2025), and 2026 (52 weeks ending June 14, 2026) U.S. gum category reports",
+    "National Confectioners Association (candyusa.com) - State of Treating U.S. gum and mint sales and 2030 projections",
+    "NewspaperArchive (newspaperarchive.com) - 1977 regional U.S. newspaper archives (including Charleston Daily Mail and March-April 1977 Bubble Yum coverage)",
+    "Snopes (snopes.com) - Fact-check on the 1977 Bubble Yum spider-eggs urban legend and Life Savers rebuttal campaign",
+    "Koenig, Frederick (1985). Rumor in the Marketplace: The Social Psychology of Commercial Hearsay (cited via Wake Forest University thesis, wfu.edu, and ResearchGate)",
+    "Brunvand, Jan Harold (1999). Too Good to Be True: The Colossal Book of Urban Legends (cited via Wikipedia and Indiana University Folklore records, iu.edu)",
+    "TIME Magazine Archive (time.com) and The New York Times Archive (nytimes.com) - Direct site search verification checks"
+  ],
+  "findings": [
+    {
+      "claim": "Package Machinery Model K (\"K machine\" / \"Kiss-Twist\") origin and cut-and-wrap operating speed",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "Package Machinery Co. (packagemachinery.com) confirms the K machine originated c. 1908 (incorporated 1913) for cut-and-wrap confectionery (e.g., taffy/kisses), and Baker Perkins Historical Society (bphs.net) confirms \"The Package Company's 'Kiss-Twist' had been first in this field\" prior to 1930. However, no 1920s-1930s factory manual or patent was retrieved stating Model K's exact rated ppm; the 110-220 ppm range comes from reconditioned machinery dealers (unionmachinery.com) and commercial taffy operators. Separately, Made-in-Chicago Museum documents F. B. Redington's 1897 stick-gum wrapper (US Patent 1,133,668A assigned to Package Machinery Co. in 1915) at 140,000 sticks/day (~233-290/min over an 8-10 hr shift) vs. 10,000/day by hand.",
+      "sources": [
+        "packagemachinery.com",
+        "bphs.net",
+        "unionmachinery.com",
+        "madeinchicagomuseum.com",
+        "patents.google.com (US1133668A)"
+      ],
+      "unit": "pieces per minute (ppm)",
+      "value_or_range": "110-220 (baseline ~110-120; rebuilt/adjusted up to 220)"
+    },
+    {
+      "claim": "Forgrove Type 22B Universal Twist Wrapping Machine origin (1931) and operating speed",
+      "confidence": "MEDIUM (origin HIGH; numeric ppm LOW CONFIDENCE for 1930s original factory spec)",
+      "disagreements_or_caveats": "Baker Perkins Historical Society (bphs.net) confirms development of the 22B began in 1931 led by Alec Russell and H. E. Gregory and describes it as a slower-speed, gentle-action universal twist wrapper for fragile sweets and multiple sizes. Exact numerical speed ranges (120-230 ppm, with older/hand-fed setups ~120 ppm and disk-fed/rebuilt specs 170-230 ppm) come from secondary industrial machinery dealers/manuals rather than a 1930s BPHS spec sheet.",
+      "sources": [
+        "bphs.net",
+        "americanplantandequipment.com",
+        "exapro.com",
+        "unionmachinery.com"
+      ],
+      "unit": "pieces per minute (ppm)",
+      "value_or_range": "120-230 (standard factory/rebuilt specs 170-230)"
+    },
+    {
+      "claim": "Forgrove Type 42 / Martin-Baker-Harris high-speed cut-and-wrap machine speeds (1930-1949)",
+      "confidence": "HIGH for BPHS historical milestones (240 and up to 600 ppm); MEDIUM for 42B/42C dealer range (340-500+ ppm)",
+      "disagreements_or_caveats": "BPHS (bphs.net) documents that the Baker-Martin-Harris Twist Wrapper ran at ~240 ppm when transferred to Forgrove (Leeds) in 1930; by the mid-1930s, Forgrove's development of the Martin-Baker-Harris machine (including a fold-wrapping version) achieved speeds up to 600 ppm. In 1937, Forgrove + Hansella introduced the Forsella (combining a Hansella die with a 42-type high-speed twist-wrapper), and in 1949 the Plaswrap (42-type wrapper, later paired with Baker Perkins Candymaker) reached 650 sweets/min. Reconditioned machinery dealers (wotol.com, unionmachinery.com, ugmachinery.com) rate Forgrove 42B/42C cut-and-wrap machines—including Bazooka end-fold bubble gum wrappers—at 340-500+ ppm (typically 450-500 ppm; later 420T up to 700 ppm).",
+      "sources": [
+        "bphs.net",
+        "wotol.com",
+        "unionmachinery.com",
+        "ugmachinery.com"
+      ],
+      "unit": "pieces per minute (ppm)",
+      "value_or_range": "240 (1930 Baker-Martin-Harris) up to 600 (mid-1930s Forgrove development); 450-500 typical for Forgrove 42B/42C (up to 650 on 1949 Plaswrap line)"
+    },
+    {
+      "claim": "Modern U.S. retail gum sales: total vs. sugarless vs. regular (including bubble gum) dollar share",
+      "confidence": "HIGH for Circana/NCA Sugarless vs. Regular totals; LOW CONFIDENCE for an isolated bubble-gum-only U.S. share",
+      "disagreements_or_caveats": "Circana (52 weeks ending June 14, 2026, via Snack Food & Wholesale Bakery) reports $4.1B total U.S. gum sales (+7.3% YoY), $3.7B sugarless (+8.2%), and $476.8M regular gum (+1.0%; note source article printed a typo \"$476.8 billion\" where category total is $4.1B, consistent with ~11.4% of summed dollars / ~11.6% of $4.1B). Prior Circana periods (52 wks ending June 16, 2024 and May 18, 2025) were $3.4B total / $3.0B sugarless (~88.2% sugarless, ~11.8% regular); NCA State of Treating reported $3.7B total / $3.2B sugarless (~86.5% sugarless) and projects $6.7B for U.S. gum & mints combined by 2030. Circana/NCA do not break out \"bubble gum\" as a separate top-level scanner segment from \"regular gum\"; major bubble gum makers sit primarily within the $476.8M Regular Gum segment (Concord Confections/Dubble Bubble $86.3M, Hershey/Bubble Yum $54.1M, Mars Wrigley regular $266.9M).",
+      "sources": [
+        "snackandbakery.com (Circana 2024, 2025, 2026 State of the Industry)",
+        "candyusa.com (National Confectioners Association State of Treating)"
+      ],
+      "unit": "USD billions and % of category dollar sales",
+      "value_or_range": "Total U.S. gum: $3.4B (2024-2025) to $4.1B (2026); Sugarless: ~86.5%-90.2% ($3.0B-$3.7B); Regular (includes traditional bubble gum): ~11.4%-11.8% ($476.8M in 2026)"
+    },
+    {
+      "claim": "1977 The New York Times primary verification (March 29, 1977 date, headline, byline, and ad presence)",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "Direct search of site:nytimes.com returned no publicly indexed articles matching \"Bubble Yum\" or \"spider eggs\" (1977 TimesMachine PDFs/ads are not full-text indexed in standard web search). Secondary/archival summaries (e.g., Wikipedia, Snopes, and NewspaperArchive summaries) consistently report Life Savers ran full-page ads in The New York Times in late March 1977, and retrospective accounts cite a March 29, 1977 NYT article beginning \"The Great Spider Egg Mystery remains unsolved but it may yet have several happy endings.\" However, the exact NYT headline, page number, and reporter byline could not be directly verified in NYTimes.com or a bibliographic index.",
+      "sources": [
+        "nytimes.com (negative/unindexed search check)",
+        "newspaperarchive.com",
+        "snopes.com"
+      ],
+      "unit": "publication date and bibliographic verification status",
+      "value_or_range": "Reported as March 29, 1977 in secondary/archival summaries, but unverified directly on nytimes.com"
+    },
+    {
+      "claim": "Verbatim headline of Life Savers' 1977 Bubble Yum newspaper rebuttal advertisement",
+      "confidence": "LOW CONFIDENCE (exact wording disputed across two documented variants)",
+      "disagreements_or_caveats": "Two distinct verbatim variants appear across source tiers and could not be reconciled against an original 1977 NYT page scan: (1) NewspaperArchive (indexing 1977 regional U.S. newspapers) quotes: \"Someone is telling your kids very bad lies about a very good gum.\" (frequently paraphrased without \"a\" as \"...about very good gum.\"); (2) Snopes, Jan Harold Brunvand (Too Good to Be True, 1999), and academic summaries citing Frederick Koenig (Rumor in the Marketplace, 1985) quote: \"Somebody is telling very bad lies about a very good product.\"",
+      "sources": [
+        "newspaperarchive.com",
+        "snopes.com",
+        "wfu.edu (citing Koenig 1985)"
+      ],
+      "unit": "verbatim headline text",
+      "value_or_range": "Variant A: \"Someone is telling your kids very bad lies about [a] very good gum.\" vs. Variant B: \"Somebody is telling very bad lies about a very good product.\""
+    },
+    {
+      "claim": "Contemporary 1977 Time, Newsweek, People, and Associated Press coverage of the Bubble Yum spider-eggs panic",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "Direct site:time.com search returned NO 1977 Time article on Bubble Yum spider eggs (earliest indexed time.com mention found was a 1979 Diane Lane profile). No specific 1977 Newsweek issue date/title or AP wire dispatch with verbatim text was directly verified in accessible primary archives. NewspaperArchive confirms 1977 regional newspaper coverage (e.g., Charleston Daily Mail, and tri-state NY/NJ/CT papers). Secondary/archival accounts attribute the quote \"Fighting the rumor was like punching air\" to Life Savers president William Mack Morris in People magazine (1977), though the original 1977 People article was not directly indexed via site:people.com.",
+      "sources": [
+        "time.com (negative check for 1977)",
+        "people.com (negative direct index check)",
+        "newspaperarchive.com"
+      ],
+      "unit": "contemporary 1977 press verification status",
+      "value_or_range": "Regional 1977 newspapers verified via NewspaperArchive; 1977 Time, Newsweek, AP, and People primary citations unverified directly"
+    },
+    {
+      "claim": "Verified source status of the \"$100,000 across 30-50 newspapers\" ad-spend claim for the 1977 Life Savers campaign",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "No contemporary 1977 primary source (such as a verified 1977 NYT article, Advertising Age report, or Life Savers corporate release) was directly retrieved confirming the exact spend or newspaper count. Later folklore/fact-check sources disagree or give ranges: Snopes cites \"over $100,000\" and \"about 50 major newspapers\"; secondary summaries of Koenig (Rumor in the Marketplace, 1985) cite \"$50,000 to $100,000\"; NewspaperArchive summaries cite \"roughly 30 newspapers\" (focused on the NY/NJ/CT tri-state area) and ~$100,000. Preserve as an unverified secondary range rather than a confirmed 1977 primary figure.",
+      "sources": [
+        "snopes.com",
+        "newspaperarchive.com",
+        "wfu.edu / researchgate.net (Koenig 1985 secondary citations)"
+      ],
+      "unit": "USD and newspaper count",
+      "value_or_range": "$50,000-$100,000+ across ~30-50 newspapers (secondary/folklore range; no contemporary 1977 primary source verified)"
+    }
+  ],
+  "id": "manufacturing_and_spider_myth",
+  "myths_checked": [
+    "Did Package Machinery Model K, Forgrove 22B, and Forgrove 42 all run at the same 1920s-1930s speeds? No: BPHS archives show a clear generational jump from early Kiss-Twist / slower 22B machines (110-230 ppm per dealer specs; 22B begun 1931) to the 1930 Baker-Martin-Harris (~240 ppm) and mid-1930s Forgrove 42-type development (up to 600 ppm; 1949 Plaswrap 650 ppm).",
+    "Does Bubble Gum represent a large share of modern U.S. gum sales? No: Circana (2024-2026) and NCA data show Sugarless Gum dominates U.S. retail sales at ~86.5%-90.2% ($3.0B-$3.7B), while all Regular (sugar-containing) gum—which houses major traditional bubble gum brands like Dubble Bubble and Bubble Yum—is ~11.4%-11.8% ($476.8M out of $4.1B in 2026).",
+    "Are the March 29, 1977 NYT headline, verbatim ad wording, Time/Newsweek/AP coverage, and \"$100,000 across 30-50 newspapers\" figure cleanly verified in accessible 1977 primary sources? No: NYT (1977) and Time (1977) are not verified in direct site searches; the verbatim ad headline has two competing versions across NewspaperArchive vs. Snopes/Brunvand/Koenig; and the $50k-$100k / 30-50 newspaper counts remain unverified by a directly retrieved 1977 primary source (LOW CONFIDENCE)."
+  ]
+}

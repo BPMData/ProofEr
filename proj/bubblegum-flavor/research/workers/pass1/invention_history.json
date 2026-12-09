@@ -1,0 +1,140 @@
+{
+  "angle": "Verified corporate, chemical, patent, and journalistic history of bubblegum from Frank H. Fleer's failed 1906 'Blibber-Blubber' through Walter E. Diemer's 1928 invention of Dubble Bubble in Philadelphia, the accidental pink dye origin, and post-1928 milestones (Topps Bazooka 1947, Wrigley Hubba Bubba 1979).",
+  "bibliography": [
+    "Goodnough, Abby. \"W.E. Diemer, Bubble Gum Inventor, Dies at 93.\" The New York Times, January 12, 1998, Section B, p. 7. (https://www.nytimes.com/1998/01/12/us/we-diemer-bubble-gum-inventor-dies-at-93.html)",
+    "Los Angeles Times. \"Walter E. Diemer; Invented Bubble Gum.\" January 13, 1998. (latimes.com)",
+    "Associated Press. Obituary/retrospective on Walter E. Diemer, January 1998. (apnews.com)",
+    "Encyclopaedia Britannica. \"Walter E. Diemer\" / Bubble gum history entries. (britannica.com)",
+    "International Directory of Company Histories (St. James Press / Gale): \"Fleer Corporation\", \"The Topps Company, Inc.\", and \"Wm. Wrigley Jr. Company\" profiles via FundingUniverse (fundinguniverse.com) and Encyclopedia.com (encyclopedia.com).",
+    "American Chemical Society (ACS) / American Association of Chemistry Teachers (AACT), ChemMatters (teachchemistry.org), and Chicago Section ACS, \"ChemShorts for Kids\" (chicagoacs.org).",
+    "Olver, Lynne. The Food Timeline (foodtimeline.org), citing Robert Hendrickson, The Great American Chewing Gum Book (Chilton Book Co., 1976; held in Smithsonian Libraries and Archives, si.edu).",
+    "Maule, Bradley. \"Dubble Bubble & Baseball Cards: Philadelphia's Fleer Legacy.\" Hidden City Philadelphia, February 22, 2016. (hiddencityphila.org)",
+    "Smithsonian Institution (si.edu) and Smithsonian Magazine (smithsonianmag.com) archival catalog and Red Dye No. 3 reporting.",
+    "Hagley Museum and Library (hagley.org), digital exhibitions referencing Topps Chewing Gum / Bazooka promotional items.",
+    "\"Wrigley's Answer To Bubble-Yum: New Hubba Bubba.\" The Harvard Crimson, April 17, 1979. (thecrimson.com)",
+    "USPTO / Google Patents database (patents.google.com): absence of 1906 Blibber-Blubber or 1928 Dubble Bubble patents; US3262784A (assigned to Frank H. Fleer Corp.); US752894 (Reginald Fessenden, 1904, unrelated to gum).",
+    "Jewish Telegraphic Agency (jta.org), historical coverage of the Shorin family and Topps Chewing Gum, Inc."
+  ],
+  "findings": [
+    {
+      "claim": "Frank H. Fleer created the first bubble gum formulation, 'Blibber-Blubber', at the Fleer company in Philadelphia, but it failed commercially because it was overly brittle, lacked cohesion, and stuck fiercely to skin on popping (requiring a solvent to remove) and was never sold to the public.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Corporate founding/reorganization dates vary across histories: Frank H. Fleer founded his Philadelphia candy/gum firm in 1885, sold the chicle business (which joined American Chicle Co.) in 1909, and re-entered as Frank H. Fleer Corp. in 1913 (some secondary timelines cite 1919 reorganization). No U.S. patent exists for 1906 'Blibber-Blubber'.",
+      "sources": [
+        "International Directory of Company Histories / FundingUniverse (Fleer Corporation)",
+        "American Chemical Society / AACT ChemMatters (teachchemistry.org)",
+        "The Food Timeline (foodtimeline.org)",
+        "USPTO / Google Patents (patents.google.com)"
+      ],
+      "unit": "year",
+      "value_or_range": "1906"
+    },
+    {
+      "claim": "Walter E. Diemer (born January 8, 1905 in Philadelphia, PA; died January 8, 1998 in Lancaster, PA at age 93) was a 23-year-old accountant (cost accountant) with no formal chemistry training at the Frank H. Fleer Corporation in Philadelphia when he accidentally formulated the first commercially viable bubble gum, 'Dubble Bubble'.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "A few secondary biographical directories misprint Diemer's birth year as 1904 or death date as January 9, 1998, whereas NYT (Jan. 12, 1998), LA Times (Jan. 13, 1998), and AP (Jan. 1998) confirm he died on his 93rd birthday, January 8, 1998. Diemer later rose to Senior Vice President of Fleer before retiring in 1970.",
+      "sources": [
+        "The New York Times (Abby Goodnough, Jan. 12, 1998)",
+        "Los Angeles Times (Jan. 13, 1998)",
+        "Associated Press (Jan. 1998)",
+        "Encyclopaedia Britannica (britannica.com)",
+        "International Directory of Company Histories / FundingUniverse (Fleer Corporation)"
+      ],
+      "unit": "year (age)",
+      "value_or_range": "1928 (age 23)"
+    },
+    {
+      "claim": "Month and date of Dubble Bubble's formulation breakthrough and first retail test-market sale in Philadelphia: formula cracked in August 1928 after more than a year of trial-and-error; first retail test sale placed on December 26, 1928.",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Contemporaneous 1928 metropolitan newspapers (NYT, LA Times, Philadelphia Inquirer) did not report the invention or store test at the time. Retrospective company histories (FundingUniverse) and The Food Timeline place the formula discovery in August 1928 and the store rollout on December 26, 1928; exact day-level dates rest on later corporate/oral histories rather than 1928 primary receipts.",
+      "sources": [
+        "International Directory of Company Histories / FundingUniverse (Fleer Corporation)",
+        "The Food Timeline (foodtimeline.org)",
+        "The New York Times (Jan. 12, 1998)"
+      ],
+      "unit": "month/date in 1928",
+      "value_or_range": "August 1928 (formula) / December 26, 1928 (first store test)"
+    },
+    {
+      "claim": "Initial batch size and first-day sellout test in a local Philadelphia grocery/candy store: wrapped via a saltwater taffy machine and sold out in a single afternoon at 1 cent per piece.",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Sources disagree on initial batch weight: several newspaper retrospectives and local Philadelphia accounts cite a 5-pound test batch (or 100 individually wrapped pieces), whereas the International Directory of Company Histories (FundingUniverse) states Diemer mixed a 300-pound batch after refining/recreating the formula. Both traditions agree the 1-cent store test (100 pieces in several accounts) sold out in one afternoon.",
+      "sources": [
+        "International Directory of Company Histories / FundingUniverse (Fleer Corporation)",
+        "Los Angeles Times (Jan. 13, 1998)",
+        "Associated Press (Jan. 1998)",
+        "Hidden City Philadelphia (Brad Maule, Feb. 22, 2016)"
+      ],
+      "unit": "pounds / pieces / USD price",
+      "value_or_range": "5 lb to 300 lb batch; 100 pieces wrapped; $0.01 per piece; 1-afternoon sellout"
+    },
+    {
+      "claim": "First-year sales of Dubble Bubble are widely reported as surpassing $1.5 million (roughly 150 million penny pieces).",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "No audited 1929 Fleer corporate ledger or primary financial statement was found in accessible archival records to independently verify the exact $1.5 million figure; major 1998 obituaries (NYT, LA Times) and Encyclopaedia Britannica do not independently corroborate the $1.5M first-year number, though LA Times (Jan. 13, 1998) reports 1990s industry sales exceeding $1.2 billion/year and 1991 U.S. daily consumption at 150,000 pounds.",
+      "sources": [
+        "Associated Press / retrospective press accounts",
+        "Los Angeles Times (Jan. 13, 1998, for 1990s $1.2B / 150,000 lb/day benchmark)"
+      ],
+      "unit": "USD (first-year sales)",
+      "value_or_range": "> $1,500,000 (unverified by primary 1929 ledger)"
+    },
+    {
+      "claim": "Dubble Bubble's iconic pink color originated solely because pink (or red dye diluted to pink) was the only food coloring available in the Fleer factory when Diemer made his first successful batch.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Diemer is directly quoted in the Los Angeles Times (Jan. 13, 1998): 'Pink food coloring was the only thing I had on hand,' and similarly in Associated Press (Jan. 1998), NYT (Jan. 12, 1998), and Encyclopaedia Britannica. Secondary popular summaries occasionally describe it as red dye diluted into pink or add that pink was Diemer's favorite color, which lacks primary corroboration. Smithsonian Magazine notes Dubble Bubble later used Red Dye No. 3 (erythrosine).",
+      "sources": [
+        "Los Angeles Times (Jan. 13, 1998)",
+        "The New York Times (Jan. 12, 1998)",
+        "Associated Press (Jan. 1998)",
+        "Encyclopaedia Britannica (britannica.com)",
+        "Smithsonian Magazine (smithsonianmag.com)"
+      ],
+      "unit": "qualitative / dye identity",
+      "value_or_range": "Pink food coloring (later Red Dye No. 3 / erythrosine in commercial Dubble Bubble)"
+    },
+    {
+      "claim": "Walter Diemer and Fleer Corp. never patented the 1928 Dubble Bubble formula, protecting it instead as a trade secret; chemically, the breakthrough relied on incorporating rubber/latex elastomers with resins, waxes, and plasticizers to form a cohesive thin film that stretched without sticking to skin.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "While Fleer Corp. later held unrelated gum-processing patents (e.g., US3262784A by Robert C. Bucher), USPTO/Google Patents confirm no patent was issued to Diemer for Dubble Bubble.",
+      "sources": [
+        "USPTO / Google Patents (patents.google.com)",
+        "International Directory of Company Histories / FundingUniverse (Fleer Corporation)",
+        "American Chemical Society / AACT ChemMatters (teachchemistry.org) & Chicago Section ACS (chicagoacs.org)"
+      ],
+      "unit": "patents / polymer mechanism",
+      "value_or_range": "0 patents on 1928 formula; elastomer/latex polymer base"
+    },
+    {
+      "claim": "Post-1928 milestone — Topps Bazooka (1947): Topps Chewing Gum, Inc. (incorporated 1947 by the Shorin brothers in Brooklyn, NY) launched Bazooka bubble gum in 1947 following WWII, named after the WWII rocket launcher (itself named after Bob Burns's musical instrument) and wrapped in red, white, and blue; 'Bazooka Joe' wrapper comics were added later in 1953.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Early 1947–1949 Bazooka releases used short-lived inserts/characters (e.g., 'Bazooka the Atom Bubble Boy') and varied pricing (nickel multi-packs alongside 1-cent pieces) before standardizing on the 1-cent Bazooka Joe comic wrapper in 1953 (illustrated by Wesley Morse; character modeled after Joseph E. Shorin). Topps closed its Duryea, PA gum plant in 1997 and contracted Bazooka production to Hershey.",
+      "sources": [
+        "International Directory of Company Histories / FundingUniverse (The Topps Company, Inc.)",
+        "Hagley Museum and Library (hagley.org)",
+        "Jewish Telegraphic Agency (jta.org)"
+      ],
+      "unit": "year",
+      "value_or_range": "1947 (launch); 1953 (Bazooka Joe comics)"
+    },
+    {
+      "claim": "Post-1928 milestone — Wrigley Hubba Bubba (1979): Wm. Wrigley Jr. Company entered the bubble gum market in mid-May 1979 with Hubba Bubba, backed by a $10 million advertising campaign as a direct response to Life Savers' Bubble Yum (1975) and marketed as less sticky ('Big bubbles, no troubles') for producing large bubbles.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Under William Wrigley (succeeding Philip Wrigley after his 1977 death), Hubba Bubba targeted teens/young adults; facing fierce ad competition from Bubble Yum and Bubblicious, Wrigley later shifted the brand to its subsidiary Amurol. Development codename 'Stagecoach' at Wrigley's Santa Cruz, CA plant and WWII 'Hubba Hubba' slang origin appear in secondary corporate profiles (single/secondary provenance for codename).",
+      "sources": [
+        "The Harvard Crimson (April 17, 1979)",
+        "International Directory of Company Histories / FundingUniverse (Wm. Wrigley Jr. Company)"
+      ],
+      "unit": "year / USD ad budget",
+      "value_or_range": "1979 ($10,000,000 launch ad campaign)"
+    }
+  ],
+  "id": "invention_history",
+  "myths_checked": [
+    "Myth: Frank H. Fleer patented 'Blibber-Blubber' in 1906 (sometimes misattributed to U.S. Patent 752,894). Result: FALSE — no U.S. patent exists for Blibber-Blubber; U.S. Patent 752,894 (Feb. 23, 1904) was issued to Reginald Fessenden for selective wireless signaling, while Fleer's 1904 milestone was for candy-coated Chiclets.",
+    "Myth: Walter Diemer patented Dubble Bubble in 1928. Result: FALSE — Diemer never patented the 1928 formula; Fleer protected it as a trade secret.",
+    "Myth: Pink bubble gum was a deliberate marketing study or Diemer's favorite color rather than factory expediency. Result: LARGELY FALSE / UNCORROBORATED — Diemer directly told reporters (quoted in LA Times, Jan. 13, 1998, and confirmed by NYT, AP, and Britannica) that pink food coloring was simply the only coloring he had on hand in the factory; the 'favorite color' embellishment is uncorroborated in primary obituaries.",
+    "Myth: Bazooka Joe comics debuted in 1947 alongside Bazooka bubble gum. Result: FALSE — Bazooka gum launched in 1947, while the eyepatch-wearing Bazooka Joe character and comic strips debuted in 1953.",
+    "Myth: A single verified batch size and audited $1.5M first-year sales figure exist for Dubble Bubble in 1928. Result: DISPUTED / UNVERIFIED — accounts diverge between a 5-pound initial test batch (100 pieces) and a 300-pound factory batch, and the $1.5M first-year sales claim lacks corroboration from a primary 1929 Fleer financial ledger or the 1998 NYT/LA Times obituaries."
+  ]
+}

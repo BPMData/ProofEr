@@ -1,0 +1,159 @@
+{
+  "id": "W03_italy_pre_tomato",
+  "angle": "italy_before_and_after",
+  "findings": [
+    {
+      "claim": "Medieval Italian pasta and flavor profile before tomatoes relied on fermented/boiled pasta sheets layered with grated cheese and Eastern spices, with no red sauce",
+      "value_or_range": "c. 1304-1314",
+      "unit": "year (compilation of Liber de Coquina, Kingdom of Naples)",
+      "sources": [
+        "Liber de Coquina (Angevin court of Naples, c. 1304-1314; BnF MS Lat. 7131), 'De lasanis'",
+        "Alberto Capatti and Massimo Montanari, Italian Cuisine: A Cultural History (Columbia University Press, 2003)"
+      ],
+      "disagreements_or_caveats": "Dating of Liber de Coquina is cited broadly as late 13th to early 14th century (c. 1300-1314). Unlike modern durum-semolina pasta, 'De lasanis' used yeast-fermented dough cut into three-finger squares, boiled in salted water, layered with grated cheese and powdered spices, and eaten with a wooden skewer (punctorio ligneo).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "15th-century Renaissance pasta was dressed with butter, aged cheese, sugar, and cinnamon, alongside green herb and white garlic-almond/walnut sauces",
+      "value_or_range": "c. 1464-1465",
+      "unit": "year (Maestro Martino, Libro de arte coquinaria)",
+      "sources": [
+        "Maestro Martino da Como, Libro de arte coquinaria (c. 1464-1465)",
+        "Gillian Riley, The Oxford Companion to Italian Food (Oxford University Press, 2007)",
+        "Alberto Capatti and Massimo Montanari, Italian Cuisine: A Cultural History (Columbia University Press, 2003)"
+      ],
+      "disagreements_or_caveats": "Bartolomeo Sacchi (Platina) popularized Martino's recipes in Latin in De honesta voluptate et valetudine (c. 1470/1475). Martino's key non-tomato sauces included salsa verde (parsley, wild thyme, chard, pepper, ginger, vinegar), sapore bianco (blanched almonds, breadcrumbs soaked in verjuice/agresto, white ginger, citrus), and agliata (mortar-pounded garlic, soaked bread, and walnuts).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "16th-century high Renaissance sauces combined agrodolce (sweet-and-sour), agresto (verjuice), bitter orange/lemon juice, Eastern spices, butter, lardo, aged cheeses, and garlic-nut emulsions",
+      "value_or_range": "1570",
+      "unit": "year (Bartolomeo Scappi, Opera dell'arte del cucinare, Venice)",
+      "sources": [
+        "Bartolomeo Scappi, Opera dell'arte del cucinare (Venice, 1570; e.g., Book II Recipes 257 and 270)",
+        "Gillian Riley, The Oxford Companion to Italian Food (Oxford University Press, 2007)",
+        "Alberto Capatti and Massimo Montanari, Italian Cuisine: A Cultural History (Columbia University Press, 2003)"
+      ],
+      "disagreements_or_caveats": "Scappi documented garlic sauce with fresh walnuts and almonds (Book II, Recipe 257: 'Per far salza d'aglio con noci fresche, & mandole') thickened with broth-soaked bread and ginger, as well as sour orange and lemon juice ('sugo di melangole, & limoncelli', Recipe 270) and agresto. Pasta dishes continued to use butter, cheese, broth, sugar, and cinnamon.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Early Neapolitan pizzas before tomato dominance were white pies dressed with lard, sheep's milk cheese, black pepper, basil (mastunicola), or oil, garlic, oregano, and small fish/anchovies",
+      "value_or_range": "16th-19th centuries",
+      "unit": "historical period (pre-1889 documented Neapolitan street pizza)",
+      "sources": [
+        "Emmanuele Rocco, 'Il pizzajolo' in Francesco De Bourcard (ed.), Usi e costumi di Napoli e contorni descritti e dipinti (Naples, 1853-1866)",
+        "Carol Helstosky, Pizza: A Global History (Reaktion Books, 2008)",
+        "Antonio Mattozzi, Inventing the Pizzeria: A History of Pizza Making in Naples (trans. Zachary Nowak, Bloomsbury, 2015)"
+      ],
+      "disagreements_or_caveats": "Pizza mastunicola (lard/strutto, sheep's cheese, black pepper, and basil/'vasinicola') is widely cited as the oldest documented Neapolitan pizza style (dating back to the 16th-17th centuries in oral/culinary tradition, formally cataloged in print in the mid-19th century by Rocco/De Bourcard). While EU TSG regulations (2010) and popular lore date tomato-topped pizza marinara to 1734, archival historians (Mattozzi, Nowak) note 1734 lacks contemporary archival verification and treat early marinara-style pies (oil, garlic, oregano, sometimes small fish/pesce minuto, with tomato added later) as evolving gradually among Naples' working poor.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Earliest printed botanical description of the tomato in Italy and introduction of 'pomi d'oro' / 'mala aurea'",
+      "value_or_range": "1544 (first description) / 1554 (Latin & vernacular naming)",
+      "unit": "years (Pietro Andrea Mattioli herbal editions, Venice)",
+      "sources": [
+        "Pietro Andrea Mattioli, Di Pedacio Dioscoride Anazarbeo libri cinque (Venice, 1544) & Commentarii in libros sex Pedacii Dioscoridis (Venice, 1554)",
+        "David Gentilcore, Pomodoro! A History of the Tomato in Italy (Columbia University Press, 2010)"
+      ],
+      "disagreements_or_caveats": "In the 1544 Italian edition, Mattioli described the tomato without a separate heading inside his Mandragora chapter (immediately after melanzane/eggplants), noting flattened, segmented fruits turning from green to golden when ripe and eaten fried in oil with salt and pepper like eggplants. In the 1554 Latin Commentarii, he introduced the Latin 'mala aurea' alongside the Italian vernacular 'pomi d'oro' and noted both golden and red varieties.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Earliest archival/garden record of tomatoes in Italy using the name 'pomidoro' at the Medici court",
+      "value_or_range": "1548-10-31",
+      "unit": "exact date (Medici court correspondence, Pisa/Florence)",
+      "sources": [
+        "Medici Archive correspondence to secretary Pier Francesco Riccio (October 31, 1548, Pisa; shipment from Torre del Gallo)",
+        "David Gentilcore, Pomodoro! A History of the Tomato in Italy (Columbia University Press, 2010)"
+      ],
+      "disagreements_or_caveats": "A basket of 'pomidoro' grown at Grand Duke Cosimo I de' Medici's estate at Torre del Gallo (near Florence) was presented to Cosimo I and his household in Pisa; the steward's letter recorded that the court opened the basket and looked at the fruit 'con grande considerazione' (with great thoughtfulness), treating it as an exotic botanical curiosity rather than everyday food.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Duration and causes of Italian culinary resistance to the tomato before widespread adoption",
+      "value_or_range": "150-250",
+      "unit": "years (mid-16th century arrival to late-18th/19th-century staple adoption)",
+      "sources": [
+        "David Gentilcore, Pomodoro! A History of the Tomato in Italy (Columbia University Press, 2010)",
+        "Alberto Capatti and Massimo Montanari, Italian Cuisine: A Cultural History (Columbia University Press, 2003)",
+        "Gillian Riley, The Oxford Companion to Italian Food (Oxford University Press, 2007)"
+      ],
+      "disagreements_or_caveats": "Gentilcore emphasizes that Italians did not universally treat tomatoes as lethal poison (Mattioli already noted people eating them fried in 1544); rather, resistance stemmed from (1) botanical classification within toxic/narcotic Solanaceae alongside mandrake and belladonna, (2) Galenic humoral medicine viewing tomatoes as 'cold and watery' and needing hot/dry correction (cooking, oil, salt, pepper, vinegar), (3) aristocratic framing as an ornamental garden curiosity, and (4) lack of an immediate culinary niche in a cuisine structured around agresto, agrodolce, spices, nuts, and cheeses.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "First printed recipe for tomato sauce in Europe",
+      "value_or_range": "1692 (Vol. 1) / 1694 (Vol. 2)",
+      "unit": "years (Antonio Latini, Lo Scalco alla Moderna, Naples)",
+      "sources": [
+        "Antonio Latini, Lo Scalco alla Moderna (Naples, Vol. 1: 1692, p. 444; Vol. 2: 1694)",
+        "David Gentilcore, Pomodoro! A History of the Tomato in Italy (Columbia University Press, 2010)",
+        "Gillian Riley, The Oxford Companion to Italian Food (Oxford University Press, 2007)"
+      ],
+      "disagreements_or_caveats": "Latini's 'Salsa di pomadoro alla spagnuola' (1692, Vol. 1, p. 444) called for ember-roasted, peeled tomatoes minced with onion, chili pepper (peparolo), thyme, salt, oil, and vinegar. It was a chunky condiment for boiled meats and fish, not a pasta sauce.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "18th-century elevation of the tomato as a versatile 'universal sauce' in Neapolitan aristocratic cookbooks",
+      "value_or_range": "1773 (1st ed.) / 1778 (2nd ed.) / 1786 (3rd ed.)",
+      "unit": "years (Vincenzo Corrado, Il Cuoco Galante, Naples)",
+      "sources": [
+        "Vincenzo Corrado, Il Cuoco Galante (Naples: Stamperia Raimondiana, 1773; expanded editions 1778, 1786; Del cibo pitagorico, 1781)",
+        "David Gentilcore, Pomodoro! A History of the Tomato in Italy (Columbia University Press, 2010)",
+        "Gillian Riley, The Oxford Companion to Italian Food (Oxford University Press, 2007)"
+      ],
+      "disagreements_or_caveats": "Corrado praised 'pomidoro' as 'salsa universale' for meats, fish, eggs, vegetables, and soups across editions of Il Cuoco Galante, though he did not yet codify red tomato sauce on pasta. (Note: 1781 is the publication year of Corrado's vegetarian treatise Del cibo pitagorico, not the 1st edition of Il Cuoco Galante; Roman chef Francesco Leonardi's L'Apicio moderno [Rome, 1790] later included 'sugo di pomidoro' and early menu references pairing tomato sauce with fine pasta/maccheroni.)",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "First widely recognized printed recipe for pasta dressed with tomato sauce",
+      "value_or_range": "1837 (1st ed.) / 1839 (2nd ed. with Cusina casarinola)",
+      "unit": "years (Ippolito Cavalcanti, Cucina teorico-pratica, Naples)",
+      "sources": [
+        "Ippolito Cavalcanti, Cucina teorico-pratica (Naples, 1st ed. 1837; 2nd ed. 1839 with Neapolitan appendix Cusina casarinola co la lengua napolitana)",
+        "David Gentilcore, Pomodoro! A History of the Tomato in Italy (Columbia University Press, 2010)",
+        "Gillian Riley, The Oxford Companion to Italian Food (Oxford University Press, 2007)"
+      ],
+      "disagreements_or_caveats": "Scholarly references split slightly on whether to anchor the milestone at the 1837 first edition or specifically the 1839 second edition, which added the Neapolitan-dialect appendix 'Cusina casarinola co la lengua napolitana' containing the explicit recipe 'Vermicielli co le pommadore' (reduced tomato puree with pork lard/sugna, salt, and pepper tossed with al dente vermicelli). Francesco Leonardi (1790) also serves as an earlier courtly precursor.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Industrialization of tomato canning in Italy via Cirio and emergence of the San Marzano plum tomato",
+      "value_or_range": "1856 (Turin founding) / 1875 (Turin industrial plant) / 1900 (San Giovanni a Teduccio HQ) / 1996 (San Marzano PDO)",
+      "unit": "years (company & agricultural milestones)",
+      "sources": [
+        "Luigi Agnello, 'CIRIO, Francesco', Dizionario Biografico degli Italiani, Vol. 25 (Istituto della Enciclopedia Italiana Treccani, 1981)",
+        "David Gentilcore, Pomodoro! A History of the Tomato in Italy (Columbia University Press, 2010)",
+        "Alberto Capatti and Massimo Montanari, Italian Cuisine: A Cultural History (Columbia University Press, 2003)"
+      ],
+      "disagreements_or_caveats": "Francesco Cirio began appertized vegetable canning in Turin in 1856 (initially peas) and built a major industrial plant there in 1875 (F. Cirio e C.), before expanding into Campania's tomato belt; popular summaries often date his Naples tomato-canning push to 1875, whereas Treccani notes the formal corporate headquarters of the Società generale delle conserve alimentari Cirio centralized in San Giovanni a Teduccio (Naples) in 1900 after his death. Likewise, local lore claims San Marzano seeds arrived in 1770 as a gift from the Viceroy of Peru to King Ferdinand IV, which Gentilcore and agricultural historians treat as unverified oral tradition; the elongated San Marzano ecotype developed in the Agro Sarnese-Nocerino in the late 19th to early 20th century alongside industrial canning and received EU PDO/DOP status in 1996.",
+      "confidence": "HIGH"
+    }
+  ],
+  "myths_checked": [
+    "MYTH DEBUNKED — Pewter plates and aristocratic lead poisoning: Popular accounts (e.g., Smithsonian Magazine) claim Europeans feared tomatoes for 200+ years because tomato acidity leached fatal lead from aristocrats' pewter plates. Historians David Gentilcore (Pomodoro!, 2010) and Andrew F. Smith (The Tomato in America) and food scientists reject this as a modern urban legend: tomatoes are not acidic enough to leach acute lethal lead doses in a single meal; lead toxicity is chronic and cumulative rather than acutely linked to one dish; high-grade aristocratic pewter was predominantly tin-based and guild-regulated; and genuine early aversion stemmed from Solanaceae toxicity parallels (mandrake, belladonna), Galenic humoral skepticism ('cold and watery'), and Northern European herbalist warnings (e.g., John Gerard, 1597).",
+    "MYTH DEBUNKED — 1889 Pizza Margherita / Raffaele Esposito royal origin story: Popular folklore credits Neapolitan pizzaiolo Raffaele Esposito (Pizzeria Brandi) with inventing Pizza Margherita in June 1889 for Queen Margherita of Savoy to symbolize the Italian tricolor flag. Archival research by Zachary Nowak ('Folklore, Fakelore, History: Invented Tradition and the Origins of the Pizza Margherita', Food, Culture & Society, 2014/2015) and pizza historians Antonio Mattozzi and David Gentilcore identifies this as an 'invented tradition': (1) the framed royal thank-you letter from Camillo Galli at Brandi exhibits handwriting, phrasing, and seal inconsistencies relative to authentic State Archive documents and addresses 'Raffaele Esposito Brandi' (anachronistically using his wife's surname), indicating a 20th-century fabrication; (2) contemporary Naples newspapers and royal dispatches contain zero mention of Esposito baking for the Queen; and (3) flatbreads topped with tomato, mozzarella, and basil already existed in Naples decades earlier (documented by Emmanuele Rocco in De Bourcard's Usi e costumi di Napoli, 1853-1866).",
+    "MYTH FLAGGED — 1770 Peruvian seed gift for San Marzano & 1734 Pizza Marinara dating: Both dates circulate widely in popular food writing and promotional/EU regulatory lore, but historians David Gentilcore, Antonio Mattozzi, and Zachary Nowak treat them as retrospective oral traditions lacking contemporary archival proof."
+  ],
+  "bibliography": [
+    "Gentilcore, David. Pomodoro! A History of the Tomato in Italy. New York: Columbia University Press, 2010.",
+    "Capatti, Alberto, and Massimo Montanari. Italian Cuisine: A Cultural History (La cucina italiana: Storia di una cultura). Translated by Aine O'Healy. New York: Columbia University Press, 2003.",
+    "Riley, Gillian. The Oxford Companion to Italian Food. Oxford: Oxford University Press, 2007.",
+    "Nowak, Zachary. 'Folklore, Fakelore, History: Invented Tradition and the Origins of the Pizza Margherita.' Food, Culture & Society 17, no. 1 (2014/2015): 103-124.",
+    "Mattozzi, Antonio. Inventing the Pizzeria: A History of Pizza Making in Naples. Translated by Zachary Nowak. London: Bloomsbury Academic, 2015.",
+    "Helstosky, Carol. Pizza: A Global History. London: Reaktion Books, 2008.",
+    "Agnello, Luigi. 'CIRIO, Francesco.' Dizionario Biografico degli Italiani, Vol. 25. Rome: Istituto della Enciclopedia Italiana (Treccani), 1981.",
+    "Smith, Andrew F. The Tomato in America: Early History, Culture, and Cookery. Columbia: University of South Carolina Press, 1994.",
+    "Liber de Coquina (c. 1304-1314). Bibliotheque nationale de France, MS Lat. 7131.",
+    "Maestro Martino da Como. Libro de arte coquinaria (c. 1464-1465).",
+    "Mattioli, Pietro Andrea. Di Pedacio Dioscoride Anazarbeo libri cinque (Venice, 1544) & Commentarii in libros sex Pedacii Dioscoridis (Venice, 1554).",
+    "Scappi, Bartolomeo. Opera dell'arte del cucinare. Venice, 1570.",
+    "Latini, Antonio. Lo Scalco alla Moderna. Naples, Vol. 1 (1692) & Vol. 2 (1694).",
+    "Corrado, Vincenzo. Il Cuoco Galante. Naples: Stamperia Raimondiana, 1773 (2nd ed. 1778, 3rd ed. 1786).",
+    "Leonardi, Francesco. L'Apicio moderno. Rome, 1790.",
+    "Cavalcanti, Ippolito. Cucina teorico-pratica. Naples, 1837 (2nd ed. 1839 with Cusina casarinola co la lengua napolitana).",
+    "Rocco, Emmanuele. 'Il pizzajolo.' In Usi e costumi di Napoli e contorni descritti e dipinti, edited by Francesco De Bourcard. Naples, 1853-1866."
+  ]
+}

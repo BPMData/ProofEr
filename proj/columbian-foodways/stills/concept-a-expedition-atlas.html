@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Option A — Expedition Atlas (Columbian Exchange Foodways)</title>
+<style>
+  :root {
+    --paper: #F5EFE2;
+    --paper-deep: #EAE0CC;
+    --sea: #D8E4E6;
+    --land: #EFE7D4;
+    --ink: #162328;
+    --ink-muted: #3A484E;
+    --vermilion: #A62921;
+    --brass: #7A5200;
+    --brass-fill: #D49B1A;
+    --rule: #C8BCA4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1280px;
+    height: 860px;
+    overflow: hidden;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    padding: 20px 44px 14px;
+    border-bottom: 2px solid var(--ink);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    background: var(--paper);
+  }
+  .kicker {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--vermilion);
+  }
+  .badge {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--paper);
+    background: var(--ink);
+    padding: 5px 10px;
+  }
+  .hero-top {
+    padding: 22px 44px 16px;
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 28px;
+    align-items: end;
+    border-bottom: 1px solid var(--rule);
+  }
+  h1 {
+    font-size: 46px;
+    line-height: 1.05;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+  h1 em { font-style: italic; color: var(--vermilion); }
+  .subhead {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.48;
+    color: var(--ink-muted);
+  }
+  .route-tabs {
+    padding: 10px 44px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background: var(--paper-deep);
+    border-bottom: 1px solid var(--rule);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .tabs-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-right: 6px;
+  }
+  .tab {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 13px;
+    border: 1px solid var(--rule);
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .tab.active {
+    background: var(--vermilion);
+    border-color: var(--vermilion);
+    color: #FFFFFF;
+  }
+  .map-stage {
+    position: relative;
+    flex: 1;
+    margin: 18px 44px 16px;
+    background: var(--sea);
+    border: 2px solid var(--ink);
+    overflow: hidden;
+  }
+  .map-stage svg { width: 100%; height: 100%; display: block; }
+  .route-card {
+    position: absolute;
+    left: 20px;
+    bottom: 18px;
+    width: 390px;
+    background: rgba(245, 239, 226, 0.96);
+    border: 1.5px solid var(--ink);
+    border-left: 5px solid var(--vermilion);
+    padding: 13px 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .route-card-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--vermilion);
+    margin-bottom: 4px;
+  }
+  .route-card p { font-size: 13.5px; line-height: 1.42; color: var(--ink); }
+  .legend-strip {
+    position: absolute;
+    right: 18px;
+    top: 16px;
+    background: rgba(245, 239, 226, 0.96);
+    border: 1px solid var(--ink);
+    padding: 8px 13px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ink); }
+  footer {
+    padding: 10px 44px 14px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    color: var(--ink-muted);
+  }
+</style>
+</head>
+<body>
+  <header>
+    <span class="kicker">Option A · Expedition Atlas (Recommended Hero)</span>
+    <span class="badge">Old World Before 1492</span>
+  </header>
+
+  <section class="hero-top">
+    <h1>Nothing on the menu was <em>always</em> there.</h1>
+    <p class="subhead">
+      Before 1492, Ireland lived on oats and dairy, Italy cooked pasta with cinnamon and butter, and Thailand burned with peppercorns and galangal—until Iberian trade routes rewired the planet’s kitchens.
+    </p>
+  </section>
+
+  <div class="route-tabs">
+    <span class="tabs-label">Fly-Over Route:</span>
+    <span class="tab">1 · Potato → Ireland</span>
+    <span class="tab">2 · Tomato → Italy</span>
+    <span class="tab">3 · Maize &amp; Cassava → West Africa</span>
+    <span class="tab active">4 · Chili Pepper → Goa &amp; Thailand</span>
+  </div>
+
+  <main class="map-stage">
+    <svg viewBox="0 0 1192 500" role="img" aria-label="Animated fly-over route map of chili peppers from the Americas via Lisbon, Africa, Goa, and Malacca to Thailand">
+      <defs>
+        <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#BACBD0" stroke-width="0.7" />
+        </pattern>
+      </defs>
+      <rect width="1192" height="500" fill="#D8E4E6" />
+      <rect width="1192" height="500" fill="url(#grid)" />
+      <line x1="0" y1="268" x2="1192" y2="268" stroke="#7A949C" stroke-width="1" stroke-dasharray="6 4" />
+      <text x="16" y="262" fill="#2F3E44" font-family="sans-serif" font-size="11" font-weight="700">EQUATOR</text>
+
+      <!-- Continents -->
+      <path d="M 85,55 L 260,42 L 315,78 L 285,128 L 235,155 L 222,190 L 258,218 L 272,248 L 245,256 L 205,222 L 165,198 L 130,155 L 92,115 Z"
+            fill="#EFE7D4" stroke="#9E9279" stroke-width="1.4" />
+      <path d="M 272,248 L 325,252 L 385,295 L 368,355 L 328,425 L 298,472 L 278,448 L 266,365 L 252,292 Z"
+            fill="#EFE7D4" stroke="#9E9279" stroke-width="1.4" />
+      <path d="M 480,122 L 502,95 L 555,64 L 635,52 L 668,78 L 652,126 L 605,134 L 580,148 L 548,136 L 520,146 L 484,144 Z"
+            fill="#EFE7D4" stroke="#9E9279" stroke-width="1.4" />
+      <path d="M 468,78 L 482,72 L 486,92 L 470,96 Z" fill="#EFE7D4" stroke="#9E9279" stroke-width="1.2" />
+      <path d="M 488,64 L 505,58 L 508,94 L 490,94 Z" fill="#EFE7D4" stroke="#9E9279" stroke-width="1.2" />
+      <path d="M 484,158 L 570,155 L 622,175 L 658,238 L 642,300 L 598,382 L 562,390 L 542,332 L 525,274 L 478,244 L 464,202 Z"
+            fill="#EFE7D4" stroke="#9E9279" stroke-width="1.4" />
+      <path d="M 622,155 L 705,120 L 820,62 L 995,62 L 1065,112 L 1030,175 L 985,212 L 948,255 L 918,292 L 892,250 L 835,232 L 792,282 L 758,232 L 702,196 L 646,195 Z"
+            fill="#EFE7D4" stroke="#9E9279" stroke-width="1.4" />
+      <path d="M 885,295 L 928,325 L 972,332 L 966,346 L 912,335 L 878,306 Z" fill="#EFE7D4" stroke="#9E9279" stroke-width="1.2" />
+
+      <!-- Secondary Brazil branch (explicitly in legend) -->
+      <path d="M 378,305 Q 430,275 498,238" fill="none" stroke="#7A5200" stroke-width="2.2" stroke-dasharray="5 4" />
+      <!-- Primary Route Arc -->
+      <path d="M 218,210 Q 350,115 486,138 Q 452,208 498,238 Q 492,340 562,390 Q 680,355 776,246 Q 845,270 905,294 L 914,250"
+            fill="none" stroke="#A62921" stroke-width="3.6" stroke-linecap="round" />
+      <path d="M 218,210 Q 350,115 486,138 Q 452,208 498,238 Q 492,340 562,390 Q 680,355 776,246 Q 845,270 905,294 L 914,250"
+            fill="none" stroke="#FFF4D8" stroke-width="1.5" stroke-dasharray="8 8" />
+
+      <!-- Pin 1: Square Origin Pin -->
+      <rect x="211" y="203" width="14" height="14" fill="#162328" stroke="#FFF4D8" stroke-width="2" />
+      <rect x="92" y="222" width="184" height="36" fill="#162328" />
+      <text x="100" y="238" fill="#FFF4D8" font-family="sans-serif" font-size="11" font-weight="700">ORIGIN · MESOAMERICA</text>
+      <text x="100" y="252" fill="#E6D9BE" font-family="sans-serif" font-size="10.5">Domesticated ~6,000–8,000 BP</text>
+
+      <!-- Junction Pins: Diamonds -->
+      <polygon points="486,130 494,138 486,146 478,138" fill="#D49B1A" stroke="#162328" stroke-width="1.8" />
+      <rect x="404" y="98" width="128" height="26" fill="#F5EFE2" stroke="#162328" stroke-width="1" />
+      <text x="411" y="115" fill="#162328" font-family="sans-serif" font-size="11" font-weight="700">Lisbon · c. 1493–1500s</text>
+
+      <polygon points="498,230 506,238 498,246 490,238" fill="#D49B1A" stroke="#162328" stroke-width="1.8" />
+      <rect x="348" y="225" width="136" height="26" fill="#F5EFE2" stroke="#162328" stroke-width="1" />
+      <text x="356" y="242" fill="#162328" font-family="sans-serif" font-size="11" font-weight="700">Elmina / Guinea · 1500s</text>
+
+      <polygon points="562,382 570,390 562,398 554,390" fill="#D49B1A" stroke="#162328" stroke-width="1.8" />
+      <rect x="494" y="402" width="142" height="24" fill="#F5EFE2" stroke="#162328" stroke-width="1" />
+      <text x="502" y="418" fill="#162328" font-family="sans-serif" font-size="11" font-weight="700">Cape of Good Hope</text>
+
+      <polygon points="776,238 784,246 776,254 768,246" fill="#D49B1A" stroke="#162328" stroke-width="1.8" />
+      <rect x="708" y="204" width="132" height="26" fill="#F5EFE2" stroke="#162328" stroke-width="1" />
+      <text x="716" y="221" fill="#162328" font-family="sans-serif" font-size="11" font-weight="700">Goa · 1510* / 1580s</text>
+
+      <polygon points="905,286 913,294 905,302 897,294" fill="#D49B1A" stroke="#162328" stroke-width="1.8" />
+      <rect x="840" y="305" width="118" height="24" fill="#F5EFE2" stroke="#162328" stroke-width="1" />
+      <text x="848" y="321" fill="#162328" font-family="sans-serif" font-size="11" font-weight="700">Malacca · 1511*</text>
+
+      <!-- Destination Pin: Double-Ring Target -->
+      <circle cx="914" cy="250" r="11" fill="none" stroke="#A62921" stroke-width="2.2" />
+      <circle cx="914" cy="250" r="6" fill="#A62921" stroke="#FFF4D8" stroke-width="1.8" />
+      <rect x="932" y="218" width="230" height="44" fill="#A62921" />
+      <text x="942" y="236" fill="#FFFFFF" font-family="sans-serif" font-size="11.5" font-weight="700">DESTINATION · AYUTTHAYA (SIAM)</text>
+      <text x="942" y="252" fill="#FDE8E5" font-family="sans-serif" font-size="10.5">Portuguese treaty 1511–16* · Nam phrik 1854</text>
+    </svg>
+
+    <div class="legend-strip">
+      <span class="leg-item">
+        <svg width="12" height="12" viewBox="0 0 12 12"><rect x="1" y="1" width="10" height="10" fill="#162328" /></svg>
+        Origin
+      </span>
+      <span class="leg-item">
+        <svg width="12" height="12" viewBox="0 0 12 12"><polygon points="6,0 12,6 6,12 0,6" fill="#D49B1A" stroke="#162328" stroke-width="1" /></svg>
+        Port Junction
+      </span>
+      <span class="leg-item">
+        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="#A62921" stroke-width="1.6" /><circle cx="7" cy="7" r="3.5" fill="#A62921" /></svg>
+        Destination
+      </span>
+      <span class="leg-item">
+        <svg width="22" height="8" viewBox="0 0 22 8"><line x1="0" y1="4" x2="22" y2="4" stroke="#7A5200" stroke-width="2" stroke-dasharray="4 3" /></svg>
+        Brazil branch
+      </span>
+    </div>
+
+    <div class="route-card">
+      <div class="route-card-title">Route 4 · The Carreira da Índia Chili Run</div>
+      <p>
+        Portuguese networks opened Goa (1510*) and Malacca (1511*) and signed treaties with Ayutthaya by 1516*. By the 19th century, New World <em>Capsicum</em> had become so central to Siamese kitchens that it stole the word <em>phrik</em> from native black pepper.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <span>*1510–1516 mark Portuguese maritime network openings; earliest explicit Siam chili-paste documentation is Pallegoix (1854).</span>
+    <span>Interactive scroll essay · 5 Old World kitchens before &amp; after 1492</span>
+  </footer>
+</body>
+</html>

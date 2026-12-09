@@ -1,0 +1,237 @@
+{
+  "id": "W01_exchange_routes",
+  "angle": "global_routes_and_framing",
+  "findings": [
+    {
+      "claim": "Primary Iberian, Atlantic, Indian Ocean, Pacific, and Mediterranean/Ottoman maritime-overland corridors diffused New World crops globally between the 1490s and 18th century.",
+      "value_or_range": "1493-1815 (Spanish Carrera de Indias via Seville/Cadiz; Portuguese Carreira da India via Lisbon, Azores/Canaries, Elmina/Sao Tome/Luanda, Cape of Good Hope, Goa [1510], Malacca [1511], Macau [c. 1557]; Spanish Acapulco-Manila Galleon [1565-1815]; Venetian/Ottoman Mediterranean-Levantine-Balkan corridors)",
+      "unit": "historical years and maritime/overland corridors",
+      "sources": [
+        "Crosby, Alfred W. (1972). The Columbian Exchange: Biological and Cultural Consequences of 1492.",
+        "Mann, Charles C. (2011). 1493: Uncovering the New World Columbus Created.",
+        "Kiple, Kenneth F. (2007). A Movable Feast: Ten Millennia of Food Globalization."
+      ],
+      "disagreements_or_caveats": "While Seville (Spanish monopoly port) and Lisbon (Portuguese clearinghouse) appear clearly in archival logs, many crops bypassed European metropoles directly via Brazil-to-West-Africa slave-provisioning voyages or Acapulco-to-Manila Pacific crossings, leaving sparse early customs documentation.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Potato (Solanum tuberosum): botanical origin, domestication, and Old World arrival/adoption timeline",
+      "value_or_range": "Origin: High Andes (Peru/Bolivia/Chile), domesticated ~7,000-10,000 BP. Europe: Canary Islands c. 1562-1567 (first documented export Las Palmas to Antwerp Nov 28, 1567), Seville 1573, Clusius/Antwerp 1588 (published 1601); widespread N. European staple adoption 17th-18th c. Asia: Goa/west coast India c. 1600-1615 (garden novelty until 18th-19th c.); China c. 1650 (Fujian/Guangdong gazetteers). Africa: Cape of Good Hope provisioning 17th-18th c., broader colonial interior spread 18th-19th c.",
+      "unit": "years BP / calendar years CE",
+      "sources": [
+        "Spooner, David M. et al. (2005). PNAS (single/Andean origin of Solanum tuberosum section Petota).",
+        "Nunn, Nathan & Qian, Nancy (2011). 'The Potato's Contribution to Population and Urbanization,' QJE 126(2): 593-650.",
+        "Earle, Rebecca (2020). Feeding the People: The Politics of the Potato."
+      ],
+      "disagreements_or_caveats": "Early 16th-century European texts frequently conflated Solanum tuberosum (white potato) with Ipomoea batatas (sweet potato, Taino 'batata'). Photoperiod sensitivity initially confined Andean tubers to intermediate-daylight regions like the Canary Islands before day-neutral European varieties emerged.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Tomato (Solanum lycopersicum): botanical origin, two-stage domestication, and Old World arrival/adoption",
+      "value_or_range": "Origin: Wild S. pimpinellifolium in coastal/Andean Peru & Ecuador; full domestication of large-fruited S. lycopersicum completed in Mesoamerica. Europe: Seville/Naples early 16th c.; first botanical description by Pietro Andrea Mattioli (1544, 'pomi d'oro'); first printed tomato sauce recipe by Antonio Latini in Naples (1692, 'Salsa di pomodoro alla spagnuola'). Africa & Asia: 16th-17th c. via Portuguese/Spanish maritime hubs, with major South Asian culinary integration in 18th-19th c.",
+      "unit": "calendar years CE",
+      "sources": [
+        "Blanca, Jose et al. (2015 / Horticulture Research studies on two-step Andean-to-Mesoamerican tomato domestication).",
+        "Kiple, Kenneth F. & Ornelas, Kriemhild Conee, eds. (2000). The Cambridge World History of Food.",
+        "Gentilcore, David (2010). Pomodoro! A History of the Tomato in Italy (citing Mattioli 1544 and Latini 1692)."
+      ],
+      "disagreements_or_caveats": "While Mattioli (1544) confirms mid-16th-century Italian cultivation, widespread European culinary adoption lagged by 150-250 years outside Spain and southern Italy due to Solanaceae toxicity fears (compounded by pewter plate lead leaching in northern Europe/North America).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Chili pepper (Capsicum annuum, C. baccatum, C. chinense, C. frutescens): botanical origins and rapid global dispersal",
+      "value_or_range": "Origin: Multiple independent Neotropical domestications ~6,000-8,000 BP (C. annuum in Mesoamerica; C. baccatum & C. chinense in lowland/Andean South America). Europe: Spain 1493; Leonhart Fuchs 'De historia stirpium' (1542). West Africa & India: Portuguese routes via Elmina/Cape of Good Hope to Goa early 1500s-1540s (documented by Garcia de Orta, 1560s). Ottoman/Central Europe: Balkans/Hungary by c. 1569-1570s ('Turkish pepper'). China: earliest textual record 1591 (Gao Lian, 'Zunsheng Bajian', as ornamental/medicinal 'fanjiao').",
+      "unit": "years BP / calendar years CE",
+      "sources": [
+        "Perry, Linda et al. (2007). Science (starch fossil evidence of Capsicum domestication ~6,000 BP) & Kraft, Kraig H. et al. (2014). PNAS.",
+        "Fuchs, Leonhart (1542). De historia stirpium; Gao Lian (1591). Zunsheng Bajian.",
+        "Kiple, Kenneth F. (2007). A Movable Feast; Andrews, Jean (1995). Peppers: The Domesticated Capsicums."
+      ],
+      "disagreements_or_caveats": "Chili peppers spread faster into West African and South/Southeast Asian cuisines than into Europe or inland China (where culinary adoption in Sichuan/Hunan accelerated only in the 17th-18th c. after initial 1591 ornamental/medicinal use). Early European sources sometimes confused American Capsicum with West African Aframomum melegueta (grains of paradise).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Maize (Zea mays ssp. mays): botanical origin and global Old World arrival timeline",
+      "value_or_range": "Origin: Balsas River Valley, southwestern Mexico (from wild teosinte Zea mays ssp. parviglumis, ~9,000 BP). Europe: Seville 1494; depicted in Villa Farnesina frescoes Rome (1515-1518); Venice & Ottoman Egypt/Levant by c. 1517-1540s. Africa: West Africa via Portuguese posts (Cape Verde c. 1502, Sao Tome, Elmina) early-to-mid 16th c.; Cape of Good Hope 1658 (Dutch VOC records). Asia: China mid-16th c. (Ming Jiajing-era gazetteers c. 1555-1573) via both maritime (Fujian/Macau/Manila) and overland (India-Burma-Yunnan / Central Asia) routes.",
+      "unit": "years BP / calendar years CE",
+      "sources": [
+        "Matsuoka, Yoshihiro et al. (2002). PNAS; Piperno, Dolores R. et al. (2009). PNAS.",
+        "McCann, James C. (2005). Maize and Grace: Africa's Encounter with a New World Crop, 1500-2000; Miracle, Marvin P. (1966). Maize in Tropical Africa.",
+        "Ho, Ping-ti (1955). 'The Introduction of American Food Plants into China,' American Anthropologist 57(2): 191-201; Janick, Jules & Paris, Harry S. (2006)."
+      ],
+      "disagreements_or_caveats": "Early European herbals (e.g., Fuchs 1542) and vernacular names ('granoturco', 'ble de Turquie') mistakenly implied an Ottoman/Asian origin, reflecting rapid Ottoman diffusion into eastern Mediterranean and Central European trade networks rather than botanical origin. Exact pre-1550 West African arrival dates (1502 Cape Verde vs. 1540s-1550s mainland) rely on sparse Portuguese logbooks.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Cassava / Manioc (Manihot esculenta): botanical origin and tropical Old World diffusion",
+      "value_or_range": "Origin: Southern/southwestern Amazon basin lowlands (from wild M. esculenta ssp. flabellifolia, ~8,000-10,000 BP). Africa: Transferred directly from Brazil by Portuguese slave-provisioning networks to Kongo/Angola (Luanda) and West African coast (Elmina/Sao Tome) around 1558 onward; became a dominant African staple 17th-19th c. Asia: Goa/coastal India and Malacca/Maluku/Java 17th-18th c. via Portuguese, Spanish (Manila), and Dutch VOC networks, with major Javanese famine-reserve expansion in the 19th c.",
+      "unit": "years BP / calendar years CE",
+      "sources": [
+        "Olsen, Kenneth M. & Schaal, Barbara A. (1999). PNAS (Amazonian domestication of Manihot esculenta).",
+        "Crosby, Alfred W. (1972). The Columbian Exchange; Kiple, Kenneth F., ed. (2000). The Cambridge World History of Food.",
+        "Boomgaard, Peter (2003) / Southeast Asian Studies (cassava diffusion in Java and Maritime Southeast Asia)."
+      ],
+      "disagreements_or_caveats": "Adoption in interior Africa and Southeast Asia was delayed relative to maize because bitter cassava varieties contain cyanogenic glycosides requiring Indigenous Brazilian processing knowledge (grating, pressing, roasting into farinha/gari) that had to be transmitted alongside the cuttings.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Sweet potato (Ipomoea batatas): botanical origin, pre-Columbian Polynesian link, and Old World arrival",
+      "value_or_range": "Origin: Tropical Central/South America (domesticated >=5,000 BP). Europe: Spain early 16th c. (c. 1500-1514); England by 1565 (John Hawkins). Africa: West/Central Africa 16th c. via Portuguese routes. Asia: Dual Iberian maritime streams—Portuguese ('batata' line via Goa/Malacca/Moluccas) and Spanish ('camote' line via Acapulco-Manila Galleon); China: Yunnan gazetteers 1563/1574-1576 (disputed) vs. verified maritime Fujian introduction from Luzon/Manila by Chen Zhenlong in 1593-1594; Okinawa 1605 (Noguni Soukan).",
+      "unit": "years BP / calendar years CE",
+      "sources": [
+        "Roullier, Caroline et al. (2013). PNAS ('Historical collections reveal patterns of diffusion of sweet potato in Oceania...'); Munoz-Rodriguez, Pablo et al. (2018). Current Biology / Nature Plants.",
+        "Ho, Ping-ti (1955). American Anthropologist; Mazumdar, Sucheta (1999) in Food in Global History (ed. Raymond Grew).",
+        "Crosby, Alfred W. (1972). The Columbian Exchange; Kiple, Kenneth F. (2007)."
+      ],
+      "disagreements_or_caveats": "Pre-Columbian dispersal into Polynesia (~1000-1200 CE) is supported by archaeological/genetic evidence (Roullier et al. 2013). In China, whether the 1563 Dali (Yunnan) gazetteer 'fanshu'/'shanyu' refers to American Ipomoea batatas (via Burma overland) or native Dioscorea yams remains debated; Chen Zhenlong's 1593-1594 Luzon-to-Fujian introduction is the undisputed anchor of mass coastal adoption.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Peanut / Groundnut (Arachis hypogaea): botanical origin and Old World arrival",
+      "value_or_range": "Origin: South-central South America (Andean foothills of Bolivia/NW Argentina, allopolyploid hybridization of A. duranensis and A. ipaensis). Europe: 16th c. Spain/Portugal (first formal European description by Seville physician Nicolas Monardes in 1574 from Peru). Africa: West Africa 16th c. via Portuguese Luso-African trade networks (Senegambia, Gold Coast, Kongo). Asia: China earliest documented references 1538 (Suzhou/Wufeng Lu) and widespread Fujian/coastal records by 1608; coastal India via Portuguese/Spanish 16th c.",
+      "unit": "calendar years CE",
+      "sources": [
+        "Bertioli, David J. et al. (2016/2019). Nature Genetics (origin and polyploidization of Arachis hypogaea).",
+        "Brooks, George E. (1975). 'Peanuts and Colonialism: Consequences of the Commercialization of Peanuts in West Africa,' Journal of African History 16(1).",
+        "Ho, Ping-ti (1955). American Anthropologist; Monardes, Nicolas (1574)."
+      ],
+      "disagreements_or_caveats": "The 1538 Suzhou textual citation ('luohuasheng') is early enough relative to Manila's 1565 founding that it points to early Portuguese maritime contact (via Malacca/South China coast) or late-16th-c. retroactive dating debates; large-scale commercial peanut farming in West Africa and India expanded primarily in the 18th-19th centuries.",
+      "confidence": "MEDIUM"
+    },
+    {
+      "claim": "Cacao (Theobroma cacao): botanical origin and delayed African/Asian plantation expansion",
+      "value_or_range": "Origin: Upper Amazon basin (South America), with major secondary domestication and beverage culture in Mesoamerica (Olmec/Maya). Europe: Encountered by Columbus 1502; brought to Spain from Mexico after 1519; first documented commercial shipment to Spain c. 1580. Asia: Introduced to the Philippines via Acapulco-Manila Galleon by c. 1670 (and Dutch/Spanish Maluku/Indonesia 16th-18th c.). Africa: Late plantation transfer—Brazil to Sao Tome & Principe in 1822, Fernando Po 1854, Gold Coast (Ghana) 1879 (Tetteh Quarshie).",
+      "unit": "calendar years CE",
+      "sources": [
+        "Zarrillo, Sonia et al. (2018). Nature Ecology & Evolution (5,300-year-old cacao domestication in Upper Amazon/Ecuador).",
+        "Coe, Sophie D. & Coe, Michael D. (2013). The True History of Chocolate.",
+        "Clarence-Smith, William Gervase (2000). Cocoa and Chocolate, 1765-1914."
+      ],
+      "disagreements_or_caveats": "Unlike maize, cassava, or chili peppers, cacao was NOT an early 16th-century African or Asian smallholder crop; its transformation into a major West African export occurred only in the 19th century (nearly 300 years after Spanish contact).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Common bean (Phaseolus vulgaris): dual botanical origin and 16th-century Old World spread",
+      "value_or_range": "Origin: Dual independent domestications in Mesoamerica and the southern Andes (~8,000 BP). Europe: Early 16th c. (depicted in Rome's Villa Farnesina frescoes 1515-1518; European botanical herbals 1530s-1540s). Africa: Early-to-mid 16th c. via Portuguese coastal stations (Elmina, Sofala, Mozambique, Mombasa), rapidly reaching East/Central African Great Lakes highlands. Ottoman/Middle East & Asia: Mid-to-late 16th c. via Mediterranean/Ottoman trade and Portuguese Goa/Macau networks.",
+      "unit": "years BP / calendar years CE",
+      "sources": [
+        "Bitocchi, Elena et al. (2012/2013). PNAS / New Phytologist (Mesoamerican & Andean gene pools of Phaseolus vulgaris).",
+        "Janick, Jules & Paris, Harry S. (2006). Annals of Botany (Villa Farnesina 1515-1518).",
+        "Kiple, Kenneth F. & Ornelas, Kriemhild Conee, eds. (2000). The Cambridge World History of Food."
+      ],
+      "disagreements_or_caveats": "Old World observers frequently conflated New World Phaseolus vulgaris with Old World Vigna unguiculata (cowpea/black-eyed pea) and Lablab purpureus, making exact non-illustrated 16th-century archival dates for Africa and South Asia approximate.",
+      "confidence": "MEDIUM"
+    },
+    {
+      "claim": "Squash and pumpkins (Cucurbita spp.): botanical origins and 16th-century Old World diffusion",
+      "value_or_range": "Origin: Multiple independent domestications in Mesoamerica & North/South America >=10,000 BP (C. pepo, C. moschata, C. maxima, C. argyrosperma). Europe: Early 16th c.—earliest definitive European depictions in Villa Farnesina frescoes, Rome (1515-1518), and herbals by Fuchs (1542) & Dodoens (1550s-1560s). Ottoman/Middle East, Africa, and Asia: 16th c. via Portuguese/Mediterranean trade; C. moschata ('nangua') documented in China by Li Shizhen's 'Bencao Gangmu' (drafted 1578, published 1596).",
+      "unit": "years BP / calendar years CE",
+      "sources": [
+        "Smith, Bruce D. (1997). Science (early Cucurbita pepo domestication ~10,000 BP in Oaxaca); Piperno, Dolores R. & Stothert, Karen E. (2003). Science.",
+        "Janick, Jules & Paris, Harry S. (2006). 'The Cucurbit Images (1515-1518) of the Villa Farnesina, Rome,' Annals of Botany 97(2): 165-176.",
+        "Li, Shizhen (1578/1596). Bencao Gangmu; Crosby, Alfred W. (1972)."
+      ],
+      "disagreements_or_caveats": "Pre-1515 textual mentions in Europe and Asia frequently confuse American Cucurbita with Old World bottle gourds (Lagenaria siceraria) and melons, making visual iconography (1515-1518) and explicit botanical descriptions (1542, 1578) essential anchors.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Macro caloric yield and Old World demographic impact of the potato (1700-1900)",
+      "value_or_range": "Yield: ~3x more usable calories per acre than wheat, barley, or oats (Arthur Young 1771 English surveys cited in Nunn & Qian). Demographic impact: 25-26% of Old World population growth (12-25% across alternative baseline specifications) and 27-34% of urbanization growth between 1700 and 1900.",
+      "unit": "caloric yield multiplier / % of population and urbanization growth",
+      "sources": [
+        "Nunn, Nathan & Qian, Nancy (2011). 'The Potato's Contribution to Population and Urbanization: Evidence from a Historical Experiment,' Quarterly Journal of Economics 126(2): 593-650.",
+        "Earle, Rebecca (2020). Feeding the People: The Politics of the Potato; McNeill, William H. (1999). 'How the Potato Changed the World's History,' Social Research."
+      ],
+      "disagreements_or_caveats": "Key scholarly caveats: (1) Spatiotemporal confounding—potato-suitable Northern/Central Europe simultaneously underwent industrialization, state-capacity growth, and public health shifts; (2) Modern FAO GAEZ potential suitability imperfectly captures historical pest risk (e.g., 1840s Phytophthora infestans blight) or whether tubers were fed to livestock vs. humans; (3) Non-caloric mechanisms mattered—underground tubers survived wartime pillaging better than standing grain; (4) Cross-country statistical leverage comes disproportionately from Europe rather than Asia or Africa.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Macro demographic impact of maize in Qing China (1776-1910)",
+      "value_or_range": "14% to 19% increase in Chinese population (1776-1910) attributable to maize adoption, with no significant increase in per-capita income, real wages, or urbanization.",
+      "unit": "% population increase",
+      "sources": [
+        "Chen, Shuo & Kung, James Kai-sing (2016). 'Of maize and men: the effect of a New World crop on population and economic growth in China,' Journal of Economic Growth 21(1): 71-99.",
+        "Ho, Ping-ti (1959). Studies on the Population of China, 1368-1953."
+      ],
+      "disagreements_or_caveats": "Supports a Malthusian dynamic in upland Qing China (marginal hillside expansion feeding more people at subsistence rather than driving urbanization), contrasting with Nunn & Qian's European urbanization finding; exact share vs. sweet potato/early-ripening Champa rice varies by regional highland vs. lowland ecology.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Indigenous population of the Americas c. 1492 and post-contact demographic collapse ('Great Dying')",
+      "value_or_range": "1492 baseline: ~53.9 million (Denevan 1992 consensus) to 60.5 million (Koch et al. 2019 meta-analysis, IQR 44.8-78.2 million); wider scholarly bounds span ~8-15M (early 20th-c. low counters) to 90-112+M (Dobyns 1966 maximalist). Collapse over ~100-150 years: ~80% to 95% (Koch et al. median ~90%, IQR 87-92%).",
+      "unit": "millions of people / % population loss",
+      "sources": [
+        "Denevan, William M., ed. (1976 / rev. 1992). The Native Population of the Americas in 1492.",
+        "Koch, Alexander, Brierley, Chris, Maslin, Mark M., & Lewis, Simon L. (2019). 'Earth system impacts of the European arrival and Great Dying in the Americas after 1492,' Quaternary Science Reviews 207: 13-36.",
+        "Cook, Noble David (1998). Born to Die: Disease and New World Conquest, 1492-1650; Dobyns, Henry F. (1966). Current Anthropology."
+      ],
+      "disagreements_or_caveats": "Wide methodological divergence persists between middle-ground consensus (~54-60.5M) and maximalist estimates (90-112M, Dobyns). Historians (Cook, Crosby, Thornton) emphasize that virgin-soil epidemics (smallpox, measles, typhus, influenza) acted synergistically with colonial warfare, forced labor, displacement, and social disruption rather than as purely biological events. Koch et al. (2019) estimate ~56 million hectares of abandoned farmland regrew, drawing down 7-10 ppm atmospheric CO2 (~0.15°C cooling).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Scale and Middle Passage mortality of the transatlantic slave trade (~1501-1867)",
+      "value_or_range": "12,521,337 (~12.5 million) enslaved Africans embarked; 10,702,656 (~10.7 million) disembarked alive in the Americas; ~1.82 million (~14.5%) died during the Middle Passage (1501-1866/1867).",
+      "unit": "enslaved persons / % voyage mortality",
+      "sources": [
+        "SlaveVoyages: The Trans-Atlantic Slave Trade Database (slavevoyages.org, accessed estimates).",
+        "Eltis, David & Richardson, David (2010). Atlas of the Transatlantic Slave Trade. Yale University Press."
+      ],
+      "disagreements_or_caveats": "Database totals cover documented and imputed oceanic voyages (1501-1866/67) and exclude mortality during capture, overland marches to coastal barracoons, and post-arrival 'seasoning' deaths in the Americas, making total trade-induced mortality substantially higher than the ~1.82M Middle Passage toll.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Key Old World -> New World reverse-flow foodways transfers (5 major staples/commodities/livestock)",
+      "value_or_range": "1) Sugarcane: Hispaniola 1493 (commercial milling 1516), Brazil 1532 (Sao Vicente, Martim Afonso de Sousa); 2) Wheat: Hispaniola 1493, Mexico 1520s, Peru 1530s; 3) Cattle & Pigs: Hispaniola 1493 (Columbus 2nd voyage), rapid mainland spread Mexico 1521 / Peru 1530s; 4) Coffee: Suriname 1718, Martinique c. 1720-1723, Brazil 1727; 5) Rice (Oryza sativa & African O. glaberrima): Brazil 1530s-1550s, South Carolina plantation boom 1690s.",
+      "unit": "calendar years CE",
+      "sources": [
+        "Crosby, Alfred W. (1972). The Columbian Exchange: Biological and Cultural Consequences of 1492.",
+        "Mintz, Sidney W. (1985). Sweetness and Power: The Place of Sugar in Modern History.",
+        "Carney, Judith A. (2001). Black Rice: The African Origins of Rice Cultivation in the Americas."
+      ],
+      "disagreements_or_caveats": "Scholars debate the relative share of African Oryza glaberrima vs. Asian O. sativa varieties in early Carolina and Brazilian rice cultivation (Carney 2001 vs. Eltis, Morgan & Richardson 2007), though enslaved West Africans' hydraulic and milling expertise is widely recognized as pivotal.",
+      "confidence": "HIGH"
+    }
+  ],
+  "myths_checked": [
+    "MYTH: 'New World crops were adopted instantly across Europe upon arrival.' REFUTED: While maize, beans, and squash entered Mediterranean/Ottoman circuits rapidly in the early-to-mid 16th century, potatoes (arriving in Spain/Canaries c. 1562-1573) and tomatoes (documented 1544) faced roughly 150-250 years of cultural, botanical, and medical resistance in much of Europe due to Solanaceae toxicity fears, leprosy superstitions, and peasant reluctance, requiring 18th-century famines, state promotion (e.g., Frederick the Great in Prussia, Parmentier in France), and culinary adaptation (e.g., Naples 1692) before mass adoption.",
+    "MYTH: 'The sweet potato arrived in China strictly via the Spanish Manila-to-Fujian maritime route in 1593-1594.' NUANCED / CONTESTED: Chen Zhenlong's 1593 smuggling of sweet potato vines from Luzon (Manila) to Fujian—promoted by Governor Jin Xuezeng during the 1594 famine—is the best-documented catalyst for China's coastal diffusion. However, historian Ho Ping-ti (1955) cited southwestern Yunnan gazetteers (Dali 1563; Yunnan 1574/1576) to propose an earlier overland introduction via India and Burma, alongside Portuguese maritime channels via Goa/Malacca/Macau (genetic evidence in Roullier et al. 2013 also confirms distinct Portuguese 'batata' and Spanish 'camote' lineages in Asia). Later scholars debate whether the 1563 Yunnan term referred to Ipomoea batatas or native Dioscorea yams, so an exclusive single-route claim is inaccurate.",
+    "MYTH: 'Chili peppers are indigenous to India, Sichuan, or Hungary, and tomatoes were always foundational to Italian cuisine.' REFUTED: All Capsicum species originated in the Americas (~6,000-8,000 BP) and reached Goa (by 1540s via Portuguese), Ottoman Hungary (by 1569), and China (1591 Gao Lian) in the 16th century. Likewise, the tomato was first documented in Italy in 1544, the first printed Italian tomato sauce recipe appeared only in 1692 (Latini in Naples), and pasta with tomato sauce became widespread only in the late 18th-19th centuries."
+  ],
+  "bibliography": [
+    "Bitocchi, E. et al. (2012/2013). Mesoamerican origin and dual domestication of common bean (Phaseolus vulgaris). PNAS / New Phytologist.",
+    "Bertioli, D. J. et al. (2016/2019). The genome sequences of Arachis duranensis and Arachis ipaensis, the diploid ancestors of cultivated peanut. Nature Genetics.",
+    "Brooks, G. E. (1975). Peanuts and Colonialism: Consequences of the Commercialization of Peanuts in West Africa, 1830-70. Journal of African History, 16(1), 29-54.",
+    "Carney, J. A. (2001). Black Rice: The African Origins of Rice Cultivation in the Americas. Harvard University Press.",
+    "Chen, S., & Kung, J. K. (2016). Of maize and men: the effect of a New World crop on population and economic growth in China. Journal of Economic Growth, 21(1), 71-99.",
+    "Clarence-Smith, W. G. (2000). Cocoa and Chocolate, 1765-1914. Routledge.",
+    "Coe, S. D., & Coe, M. D. (2013). The True History of Chocolate (3rd ed.). Thames & Hudson.",
+    "Cook, N. D. (1998). Born to Die: Disease and New World Conquest, 1492-1650. Cambridge University Press.",
+    "Crosby, A. W. (1972). The Columbian Exchange: Biological and Cultural Consequences of 1492. Greenwood Press.",
+    "Denevan, W. M. (Ed.). (1992). The Native Population of the Americas in 1492 (2nd ed.). University of Wisconsin Press.",
+    "Dobyns, H. F. (1966). Estimating Aboriginal American Population: An Appraisal of Techniques with a New Hemispheric Estimate. Current Anthropology, 7(4), 395-416.",
+    "Earle, R. (2020). Feeding the People: The Politics of the Potato. Cambridge University Press.",
+    "Eltis, D., & Richardson, D. (2010). Atlas of the Transatlantic Slave Trade. Yale University Press. (And SlaveVoyages: Trans-Atlantic Slave Trade Database, slavevoyages.org).",
+    "Gentilcore, D. (2010). Pomodoro! A History of the Tomato in Italy. Columbia University Press.",
+    "Ho, P.-T. (1955). The Introduction of American Food Plants into China. American Anthropologist, 57(2), 191-201.",
+    "Janick, J., & Paris, H. S. (2006). The Cucurbit Images (1515-1518) of the Villa Farnesina, Rome. Annals of Botany, 97(2), 165-176.",
+    "Kiple, K. F. (2007). A Movable Feast: Ten Millennia of Food Globalization. Cambridge University Press.",
+    "Kiple, K. F., & Ornelas, K. C. (Eds.). (2000). The Cambridge World History of Food. Cambridge University Press.",
+    "Koch, A., Brierley, C., Maslin, M. M., & Lewis, S. L. (2019). Earth system impacts of the European arrival and Great Dying in the Americas after 1492. Quaternary Science Reviews, 207, 13-36.",
+    "Kraft, K. H. et al. (2014). Multiple lines of evidence for the origin of domesticated chili pepper, Capsicum annuum, in Mexico. PNAS.",
+    "Mann, C. C. (2011). 1493: Uncovering the New World Columbus Created. Knopf.",
+    "Matsuoka, Y. et al. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. PNAS, 99(9), 6080-6084.",
+    "Mazumdar, S. (1999). The Impact of New World Food Crops on the Diet and Economy of China and India, 1600-1900. In R. Grew (Ed.), Food in Global History (pp. 58-78). Westview Press.",
+    "McCann, J. C. (2005). Maize and Grace: Africa's Encounter with a New World Crop, 1500-2000. Harvard University Press.",
+    "McNeill, W. H. (1999). How the Potato Changed the World's History. Social Research, 66(1), 67-83.",
+    "Mintz, S. W. (1985). Sweetness and Power: The Place of Sugar in Modern History. Viking.",
+    "Miracle, M. P. (1966). Maize in Tropical Africa. University of Wisconsin Press.",
+    "Nunn, N., & Qian, N. (2011). The Potato's Contribution to Population and Urbanization: Evidence from a Historical Experiment. Quarterly Journal of Economics, 126(2), 593-650.",
+    "Olsen, K. M., & Schaal, B. A. (1999). Evidence on the origin of cassava: Phylogeography of Manihot esculenta. PNAS, 96(10), 5586-5591.",
+    "Perry, L. et al. (2007). Starch fossils and the domestication and dispersal of chili peppers (Capsicum spp. L.) in the Americas. Science, 315(5814), 986-988.",
+    "Roullier, C., Benoit, L., McKey, D. B., & Lebot, V. (2013). Historical collections reveal patterns of diffusion of sweet potato in Oceania obscured by modern plant movements and recombination. PNAS, 110(6), 2205-2210.",
+    "Smith, B. D. (1997). The Initial Domestication of Cucurbita pepo in the Americas 10,000 Years Ago. Science, 276(5314), 932-934.",
+    "Spooner, D. M. et al. (2005). A single domestication for potato based on multilocus amplified fragment length polymorphism genotyping. PNAS, 102(41), 14694-14699.",
+    "Thornton, R. (1987). American Indian Holocaust and Survival: A Population History Since 1492. University of Oklahoma Press.",
+    "Zarrillo, S. et al. (2018). The use and domestication of Theobroma cacao during the mid-Holocene in the upper Amazon. Nature Ecology & Evolution, 2, 1879-1888."
+  ]
+}

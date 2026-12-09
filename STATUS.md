@@ -3,9 +3,11 @@
 > **Visitors:** this is the project's working log. For what ProofEr is and how to use it, start with
 > [README.md](README.md).
 
-_Last updated: Dec 7, 2026._
+_Last updated: Dec 9, 2026._
 
 ## Pieces
+- **bubblegum-flavor** (What bubblegum flavor actually is, Walter Diemer's 1928 Dubble Bubble invention, oral sugar-washout & strain-hardening physics, rainforest chicle vs. 21 CFR 172.615 synthetic rubber & polyols, plus Watch / Story Mode playback): **published & QA-verified** at `pieces/bubblegum-flavor.html` (`1.16 MB`, `Fraunces` & `IBM Plex Sans` embedded, view counter added, `check_offline.py` passed, `index.html` updated, `0` desktop/phone/print overflow & `0` errors in Chromium, Watch Mode verified, fresh-eyes QA **PASS**, `0` restricted reads before gate). `proj/bubblegum-flavor/STATUS.md`.
+- **columbian-foodways** (How the Columbian Exchange remade Old World foodways—Europe/Africa/Asia sweep + pre-potato Ireland, pre-tomato Italy, West Africa, India, and pre-chili Thailand; tactile botanical folio + animated Natural Earth 1:10m fly-over map): **published & QA-verified** at `pieces/columbian-foodways.html` (`1.76 MB`, `EB Garamond` & `Source Sans 3` embedded, view counter added, `check_offline.py` passed, `index.html` updated, `0` desktop/phone overflow & `0` errors in Chromium, fresh-eyes QA **PASS**, `0` restricted reads before gate). `proj/columbian-foodways/STATUS.md`.
 - **holocaust-by-country**, **nazi-victims-all-groups**: Bryan's pre-ProofEr pages, published in `pieces/`.
   holocaust-by-country is also the first motion essay (stage concepts, Dec 7): `proj/holocaust-by-country/`.
 - **terezin-vedem** (Terezín/Theresienstadt, *I Never Saw Another Butterfly*, and *Vedem*; for HS students and online): **published** to `pieces/terezin-vedem.html` (`index.html` updated; dark-slate mode matching companion pieces' `:root[data-theme="dark"]`; full offline fonts + 7 licensed PD / CC BY-SA archival images inlined; `check_offline.py` passed; desktop, phone, interactive `dialog#sheet`, and `@media print` Chromium QA verified with 0 errors and 0 overflow; 0 restricted reads before gate). `proj/terezin-vedem/STATUS.md`.

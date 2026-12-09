@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Still 3 — Phone View: Then vs Now & Myth Checks</title>
+<style>
+  :root {
+    --paper: #f6efe2;
+    --paper-2: #ede2cf;
+    --ink: #1c1917;
+    --ink-muted: #4b443e;
+    --rule: #cabaa2;
+    --rose: #9e224c;
+    --rose-wash: #f5d8e2;
+    --teal: #175c4f;
+    --teal-wash: #d8ece7;
+    --amber: #8a4b0f;
+    --amber-wash: #f4e3cb;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.42; }
+  .phone {
+    width: 390px;
+    margin: 0 auto;
+    padding: 14px 16px 80px;
+    background-image: linear-gradient(to bottom, rgba(180,160,135,0.12) 1px, transparent 1px);
+    background-size: 100% 28px;
+  }
+  .kicker { font-family: var(--mono); font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--rose); margin: 0 0 4px; }
+  h2 { font-family: var(--serif); font-size: 24px; line-height: 1.12; margin: 0 0 8px; font-weight: 900; }
+  .lead { font-size: 13.5px; color: var(--ink); margin: 0 0 12px; }
+
+  .card {
+    border: 1.5px solid var(--ink);
+    background: #fbf7ef;
+    padding: 12px 12px;
+    margin-bottom: 12px;
+  }
+  .card h3 { font-family: var(--serif); font-size: 15.5px; margin: 0 0 6px; }
+  .sub { font-size: 11.5px; color: var(--ink-muted); margin: 0 0 8px; }
+
+  .stack-lbl { font-family: var(--mono); font-size: 10.5px; font-weight: 700; margin: 8px 0 4px; }
+  .stack-bar {
+    display: flex; height: 22px; border: 1px solid var(--ink); overflow: hidden;
+    font-family: var(--mono); font-size: 10px; font-weight: 700;
+  }
+  .seg { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; }
+  .legend-mini {
+    display: flex; flex-wrap: wrap; gap: 6px 10px; font-size: 11px; margin-top: 6px; color: var(--ink);
+  }
+  .sw { display: inline-block; width: 9px; height: 9px; border: 1px solid var(--ink); margin-right: 4px; vertical-align: middle; }
+
+  .vs-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 11.5px;
+  }
+  .vs-col { border-top: 2px solid var(--ink); padding-top: 6px; }
+  .vs-col > strong.vs-head { display: block; font-family: var(--mono); font-size: 10.5px; text-transform: uppercase; margin-bottom: 4px; }
+
+  .myth {
+    border: 1.5px solid var(--ink);
+    background: #fbf7ef;
+    padding: 10px 12px;
+    margin-bottom: 9px;
+  }
+  .myth-top {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px;
+  }
+  .myth-q { font-weight: 700; font-size: 13px; }
+  .stamp {
+    font-family: var(--mono); font-size: 10px; font-weight: 700; text-transform: uppercase;
+    padding: 2px 6px; border: 1.5px solid var(--rose); background: var(--rose-wash); color: var(--rose);
+    white-space: nowrap;
+  }
+  .stamp.nuance { border-color: var(--amber); background: var(--amber-wash); color: var(--amber); }
+  .myth p { font-size: 12px; margin: 0; color: var(--ink); }
+
+  .watch-mini {
+    position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 390px;
+    background: var(--ink); color: var(--paper); border-top: 3px solid #e06c92;
+    padding: 8px 12px;
+  }
+  .watch-mini-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+  .btn-play { background: #f5d8e2; color: var(--ink); border: none; padding: 4px 10px; font-family: var(--mono); font-size: 10.5px; font-weight: 700; text-transform: uppercase; }
+  .cap { font-size: 11px; color: #f5d8e2; line-height: 1.3; }
+</style>
+</head>
+<body>
+<div class="phone">
+  <p class="kicker">Beats 05–06 · Phone View (390px)</p>
+  <h2>4. Rainforest Sap to Synthetic Rubber (Then vs. Now)</h2>
+  <p class="lead">WWII cut off Southeast Asian jelutong while over-tapping had already killed ~25% of Mexico's sapodilla trees (F32, F35)—pushing factories into petrochemical polymers.</p>
+
+  <div class="card" style="padding:10px 11px; margin-bottom:10px;">
+    <h3>What's Inside a Piece (% by weight · F39–F40)</h3>
+    <p class="sub">Representative formulas inside F39–F40 ranges: sugar-free replaces sucrose with bulk polyols, keeping intense sweeteners under 1%.</p>
+
+    <div class="stack-lbl">Classic Sugar (25% base · 55% sucrose · 17% syrup · 3% flavor/softeners)</div>
+    <div class="stack-bar" role="img" aria-label="Classic sugar bubblegum representative formula: 25% gum base, 55% powdered sucrose, 17% corn syrup, 3% softeners and flavor">
+      <div class="seg" style="width:25%; background:#175c4f; color:#fff;">25%</div>
+      <div class="seg" style="width:55%; background:#f5d8e2; color:#1c1917;">55% Sugar</div>
+      <div class="seg" style="width:17%; background:#f4e3cb; color:#1c1917;">17%</div>
+      <div class="seg" style="width:3%; background:#1c1917; color:#fff;"></div>
+    </div>
+
+    <div class="stack-lbl">Sugar-Free (28% base · 60% polyols · 9% glycerin · 2.5% flavor · 0.5% Ace-K/Aspartame)</div>
+    <div class="stack-bar" role="img" aria-label="Sugar-free bubblegum representative formula: 28% gum base, 60% bulk polyols, 9% glycerin/syrups, 2.5% flavor/color, 0.5% high-intensity sweeteners">
+      <div class="seg" style="width:28%; background:#175c4f; color:#fff;">28%</div>
+      <div class="seg" style="width:60%; background:#d8ece7; color:#1c1917;">60% Polyols</div>
+      <div class="seg" style="width:9%; background:#f4e3cb; color:#1c1917;">9%</div>
+      <div class="seg" style="width:2.5%; background:#1c1917; color:#fff;"></div>
+      <div class="seg" style="width:0.5%; background:#9e224c;"></div>
+    </div>
+
+    <div class="legend-mini">
+      <span><i class="sw" style="background:#175c4f"></i>Gum base</span>
+      <span><i class="sw" style="background:#f5d8e2"></i>Sucrose</span>
+      <span><i class="sw" style="background:#d8ece7"></i>Polyols</span>
+      <span><i class="sw" style="background:#f4e3cb"></i>Syrup / glycerin</span>
+      <span><i class="sw" style="background:#1c1917"></i>Flavor / softeners</span>
+      <span><i class="sw" style="background:#9e224c"></i>Ace-K/Aspartame (&lt;1%)</span>
+    </div>
+  </div>
+
+  <div class="card" style="padding:10px 11px; margin-bottom:10px;">
+    <h3>Factory Shift: 1920s–30s vs. Today (F41–F43)</h3>
+    <div class="vs-grid">
+      <div class="vs-col">
+        <strong class="vs-head" style="color:var(--amber)">Then (1920s–30s)</strong>
+        • Chicle (12–15M lbs/yr) + jelutong<br>
+        • Open sigma kettles (40–60&nbsp;°C)<br>
+        • <strong>24–48 h</strong> conditioning<br>
+        • <strong>110–230</strong> wraps/min
+      </div>
+      <div class="vs-col">
+        <strong class="vs-head" style="color:var(--teal)">Now (21 CFR 172.615)</strong>
+        • Bimodal PVAc + 50:50 SBR<br>
+        • Twin-screw extruder<br>
+        • <strong>3–15 min</strong> cooling tunnel<br>
+        • <strong>1,000–2,000</strong> wraps/min
+      </div>
+    </div>
+  </div>
+
+  <div class="myth" style="padding:9px 11px;">
+    <div class="myth-top">
+      <span class="myth-q">"Swallowed gum stays 7 years"</span>
+      <span class="stamp">Myth: False · F44</span>
+    </div>
+    <p>Indigestible base exits via normal peristalsis in <strong>~1.5–4 days</strong> (rare bezoars only in kids &lt;5 swallowing multiple pieces daily).</p>
+  </div>
+</div>
+
+<div class="watch-mini">
+  <div class="watch-mini-top">
+    <button class="btn-play">&#9654; Watch Story · 5/7</button>
+    <span style="font-family:monospace; font-size:10.5px;">03:45 / 05:10</span>
+  </div>
+  <div class="cap">Today, 24–48 hour cooling racks are replaced by 3–15 minute tunnels feeding 2,000-piece/min wrappers.</div>
+</div>
+</body>
+</html>

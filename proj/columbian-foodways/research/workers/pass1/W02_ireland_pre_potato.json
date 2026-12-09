@@ -1,0 +1,195 @@
+{
+  "id": "W02_ireland_pre_potato",
+  "angle": "ireland_before_and_after",
+  "findings": [
+    {
+      "claim": "Pre-1590 Irish staple diet centered on 'white meats' (bánbhia / bánbidh — dairy products) and cereals (primarily oats and barley)",
+      "value_or_range": "Dairy (milk, sour curds / bainne clabair / bonaclabbe, buttermilk, butter, whey, fresh/aged cheeses) + oats (oatmeal, stirabout/porridge, unbolted griddle oatcakes) & barley; wheat as high-status grain",
+      "unit": "qualitative dietary composition",
+      "sources": [
+        "A.T. Lucas, 'Irish Food Before the Potato', Gwerin (1960)",
+        "Fergus Kelly, Early Irish Farming: A Study Based Mainly on the Law-texts of the 7th and 8th Centuries AD (1997)",
+        "L.A. Clarkson & E. Margaret Crawford, Feast and Famine: A History of Food and Nutrition in Ireland 1500–1920 (2001)",
+        "Fynes Moryson, An Itinerary (1617): 'their ordinary food for the common sort is of Whitmeates, and they eate cakes of oats for bread... and esteem for a great daintie sower curds, vulgarly called by them Bonaclabbe'",
+        "Luke Gernon, A Discourse of Ireland (1620): cites 'Bonyclabber' (sour milk), 'mullagham' cheese, 'blue butter', and griddle-baked cakes of unbolted meal mingled with butter"
+      ],
+      "disagreements_or_caveats": "English observers (Giraldus Cambrensis c. 1188, Fynes Moryson 1617, Luke Gernon 1620) carried strong colonial/ethnocentric bias portraying the Gaelic Irish as lacking tillage; Fergus Kelly and A.T. Lucas show from 7th–8th century Old Irish law tracts (e.g., Críth Gablach) that cereal cultivation (especially oats/corcae and barley, with bread wheat/cruithnecht for upper ranks) was deeply institutionalized alongside pastoralism.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Cattle economy in medieval and early-modern Ireland: live cattle valued as milk/wealth capital rather than routine beef; occasional bleeding of live cattle in scarcity",
+      "value_or_range": "Beef largely reserved for feasts, high-status renders, or old/injured cattle; pork (bacon/pigs) and mutton more common meats; live-cattle phlebotomy (mixing blood with milk/butter/grain) attested during famine or war",
+      "unit": "qualitative subsistence & livestock practice",
+      "sources": [
+        "Fergus Kelly, Early Irish Farming (1997)",
+        "A.T. Lucas, 'Irish Food Before the Potato', Gwerin (1960)",
+        "Fynes Moryson, An Itinerary (1617): notes that when nearly starved 'yet they will not kill a cow... [instead] they will upon hunger in time of war open a vein of the cow and drink the blood'",
+        "Giraldus Cambrensis, Topographia Hibernica (c. 1188), Dist. III, ch. X: characterizes the Irish as 'subsisting on the produce of their cattle only' and citing 'Flesh, fish, and milk' as their basic food"
+      ],
+      "disagreements_or_caveats": "Cattle bleeding was a crisis/seasonal supplement rather than an everyday universal habit, though early-modern English commentators highlighted it as a marker of barbarism.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pre-1590 vegetables, wild greens, seaweeds, fish, nuts, and honey in the traditional Irish diet",
+      "value_or_range": "Cultivated cabbage/kale (cál); wild greens (watercress/biolar, wild garlic/ramsons/crem, charlock/praisach bhuí in dearth); seaweeds (dulse/duileasc, sloke/sleabhcán); freshwater & coastal fish (salmon/bradán, trout, eels, shellfish); hazelnuts; honey (regulated in Bechbretha)",
+      "unit": "qualitative dietary components",
+      "sources": [
+        "Fergus Kelly, Early Irish Farming (1997) (citing Old Irish law texts including Bechbretha)",
+        "A.T. Lucas, 'Irish Food Before the Potato', Gwerin (1960)",
+        "Aislinge Meic Con Glinne (c. 1100 AD Middle Irish satirical tale): catalogues corned beef, lard, butter, pottage, stirabout, ale, wheat cakes, honey-bags",
+        "L.A. Clarkson & E. Margaret Crawford, Feast and Famine (2001)"
+      ],
+      "disagreements_or_caveats": "Wild greens, dulse, and nuts served both as routine seasonal complements and as crucial survival foods during dearth; honey was a high-value sweetener and meat glaze rather than an everyday poor-peasant staple.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pre-potato and pre-Famine seasonal hunger ('meal months' / 'Hungry July')",
+      "value_or_range": "Late spring through mid-summer (June–July, known as the 'meal months', 'Hungry July' / Iúil an Ghorta, 'Yellow Month' / Buímhís, 'Cabbage July', or 'Dead Month' / Mí Mharbh) before the August (Lughnasa) harvest",
+      "unit": "seasonal cycle (weeks/months)",
+      "sources": [
+        "Fergus Kelly, Early Irish Farming (1997)",
+        "L.A. Clarkson & E. Margaret Crawford, Feast and Famine (2001)",
+        "P.M. Austin Bourke, 'The Visitation of God'? The Potato and the Great Irish Famine (1993)"
+      ],
+      "disagreements_or_caveats": "Structural seasonal dearth existed both in pre-potato grain/dairy Ireland (waiting for summer milk flush and August grain harvest) and intensified in the potato era when stored potatoes (especially Lumpers) spoiled or ran out in May–June before the new August crop, forcing reliance on rationed oatmeal, cabbage, and wild greens.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Earliest documented potato arrival and cultivation in Ireland (1580s–1630s): absence of contemporary primary proof for Sir Walter Raleigh or Spanish Armada shipwrecks",
+      "value_or_range": "1588–1606 (likely late 1580s–1590s entry via Iberian/Atlantic maritime trade; earliest written Irish cultivation reference claims 1606 in County Down, though recorded retrospectively)",
+      "unit": "calendar years / decades",
+      "sources": [
+        "Redcliffe N. Salaman, The History and Social Influence of the Potato (1949)",
+        "P.M. Austin Bourke, 'The Visitation of God'? The Potato and the Great Irish Famine (1993)",
+        "Dictionary of Irish Biography (dib.ie) & History Ireland (critiquing Sir Robert Southwell's Dec 13, 1693 Royal Society statement)",
+        "The Montgomery Manuscripts (written ~100 years later, citing 1606 potato planting in Co. Down under Hugh Montgomery / James Hamilton)"
+      ],
+      "disagreements_or_caveats": "The 1606 Montgomery Manuscripts reference is a retrospective late-17th/early-18th-century account and historians (including Salaman) warn it may project later 17th-century potato cultivation backward onto 1606. Contemporary documentary proof from the 1580s–1590s in Ireland is lacking; Robert Boyle's gardener correspondence from the 1660s at Lismore (Waterford) provides solid 17th-century estate evidence.",
+      "confidence": "MEDIUM"
+    },
+    {
+      "claim": "Timeline of potato adoption in Ireland: garden curiosity/famine insurance (1600s) -> peasant staple (1700s) -> Lumper monoculture (1800–1845)",
+      "value_or_range": "1600s: supplementary garden/famine-insurance crop (noted by Sir William Petty in 1672 Political Anatomy of Ireland); 1700s: steadily becomes peasant subsistence staple, with adoption accelerating around/after the 1740–1741 'Great Frost' famine (Bliain an Áir, which killed ~300,000–480,000, or 13–20% of ~2.4M population); 1800–1845: extreme reliance on the 'Lumper' (first documented in Ireland in Hely Dutton's 1808 Statistical Survey of County Clare; dominant among rural poor by the 1830s–1845; ~2.1 million statute acres planted in potatoes on the eve of the Famine)",
+      "unit": "historical chronology / acreage",
+      "sources": [
+        "Sir William Petty, The Political Anatomy of Ireland (written 1672, published 1691)",
+        "Redcliffe N. Salaman, The History and Social Influence of the Potato (1949)",
+        "P.M. Austin Bourke, 'The Visitation of God'? (1993)",
+        "Cormac Ó Gráda, Ireland Before and After the Famine (1988/1993) & Black '47 and Beyond (1999)",
+        "David Dickson, Arctic Ireland (1997) (on 1740–41 Bliain an Áir)",
+        "Hely Dutton, Statistical Survey of the County of Clare (1808)"
+      ],
+      "disagreements_or_caveats": "Exact regional pace of 17th- and 18th-century adoption varied (faster in Munster and parts of Ulster/Connacht; slower where oats remained entrenched). On the eve of 1845, both the Lumper and the older Cup variety accounted for most acreage, with the watery, high-yielding Lumper dominating the poorest cottier/conacre plots.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Caloric and land-efficiency advantage of potatoes vs. oats and wheat in pre-Famine Ireland",
+      "value_or_range": "Potatoes yielded ~2 to 4 times (commonly benchmarked around 3x) more calories per acre than cereal grains (wheat/oats), with pre-Famine Irish gross potato yields averaging ~6 to 6.5 tons per statute acre (~15–16 tonnes/ha); equivalent grain calories required roughly 4 to 6 times as much land under traditional Irish farming/milling conditions",
+      "unit": "ratio & tons per statute acre",
+      "sources": [
+        "P.M. Austin Bourke, 'The Visitation of God'? The Potato and the Great Irish Famine (1993)",
+        "Cormac Ó Gráda, Ireland Before and After the Famine / Black '47 and Beyond",
+        "Nathan Nunn & Nancy Qian, 'The Potato's Contribution to Population and Urbanization', Quarterly Journal of Economics (2011)",
+        "L.A. Clarkson & E. Margaret Crawford, Feast and Famine (2001)"
+      ],
+      "disagreements_or_caveats": "Ratios vary between ~2–4x (raw caloric yield per acre across Europe in Nunn & Qian / Bourke) and 4–6x land-area multiples in Irish subsistence comparisons (accounting for marginal soils, seed retention, and oatmeal milling losses). Note: 1 to 1.5 acres of potatoes could sustain a family of 5–6 for a year (Nunn & Qian model ~0.5 acres for potatoes vs. ~1.5–1.7 acres for cereals to supply 10,000 kcal/day).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pre-Famine daily food consumption and nutritional intake of an adult male Irish agricultural labourer",
+      "value_or_range": "12 to 14 lbs (5.4 to 6.4 kg) of potatoes + ~3.5 to 4 pints (~1.8 to 2.3 L) of buttermilk/skim milk per day; ~4,700 to 5,000 kcal/day (~4,090 kcal from potatoes + ~630 kcal from buttermilk); ~130 to 135 g protein/day (~70–72 g from potatoes + ~63 g from buttermilk)",
+      "unit": "lbs / kg, pints / liters, kcal/day, g protein/day",
+      "sources": [
+        "L.A. Clarkson & E. Margaret Crawford, Feast and Famine: A History of Food and Nutrition in Ireland 1500–1920 (2001) (analyzing 19th-century Poor Inquiry & dietary surveys with McCance and Widdowson tables)",
+        "P.M. Austin Bourke, 'The Visitation of God'? (1993)",
+        "Cormac Ó Gráda, Ireland Before and After the Famine"
+      ],
+      "disagreements_or_caveats": "Represents peak-season (good-harvest) consumption for an adult male performing heavy physical agricultural labor; women, children, and older people ate proportionally less, and intake dropped sharply during the summer 'meal months' or localized crop failures.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Share of Ireland's population primarily dependent on the potato on the eve of the Great Famine (~1841)",
+      "value_or_range": "Approximately 3 million people (~35% to 40%, or roughly one-third to two-fifths of the ~8.175 million population) depended almost exclusively on the potato; up to ~50% (nearly half) relied on it as their main staple",
+      "unit": "persons & percentage of 1841 population",
+      "sources": [
+        "P.M. Austin Bourke, 'The Visitation of God'? The Potato and the Great Irish Famine (1993)",
+        "Cormac Ó Gráda, Ireland's Great Famine: Interdisciplinary Perspectives / Black '47 and Beyond"
+      ],
+      "disagreements_or_caveats": "Estimates differ depending on whether the threshold is near-exclusive potato subsistence (~3 million / ~36–40% in Bourke) versus broader primary dietary reliance (~40–50% including smallholders who ate some oatmeal/fish/pork).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Population trajectory of Ireland (1700–1851)",
+      "value_or_range": "~1700: ~2.0–2.5 million (1706: ~1.75–2.06M; 1712: ~1.98–2.32M revised vs. Connell's 2.79M); ~1750: ~2.5–3.2 million (1725: ~2.18–2.56M revised vs. Connell's 3.04M); ~1800: ~4.5–5.0 million (1791: ~4.4M revised vs. 4.75M+); 1821 Census: 6,801,827; 1831 Census: 7,767,401; 1841 Census: 8,175,124; 1851 Census: 6,552,385",
+      "unit": "persons (millions / exact census counts)",
+      "sources": [
+        "Stuart Daultrey, David Dickson & Cormac Ó Gráda, 'Eighteenth-Century Irish Population: New Perspectives from Old Sources', Journal of Economic History (1981) & 'Hearth Tax, Household Size and Irish Population Change 1672–1821', Proc. Royal Irish Academy (1982)",
+        "Cormac Ó Gráda, 'The Population of Ireland 1700–1900: A Survey', Annales de démographie historique (1979)",
+        "Official Decennial Censuses of Ireland (1821, 1831, 1841, 1851), National Archives of Ireland / Parliamentary Papers"
+      ],
+      "disagreements_or_caveats": "Pre-1821 figures are estimates reconstructed from hearth-tax returns and house counts. Daultrey, Dickson & Ó Gráda (1981/1982) revised K.H. Connell's earlier estimates downward for the early 1700s, showing a lower early-18th-century base and steeper late-18th-century acceleration.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Great Famine (1845–1852) excess mortality and averted births estimates across major demographers",
+      "value_or_range": "Consensus ~1,000,000 excess deaths (overall scholarly range ~775,000–1,500,000): S.H. Cousens (1960) ~800,000; Phelim Boyle & Cormac Ó Gráda (1986) ~1,000,000 excess deaths (excluding emigrant deaths) + >300,000 averted births; Joel Mokyr (1983/1985) 1,082,000–1,498,000 (~1.08–1.49 million) excess deaths (incl. 300,000–500,000+ averted births depending on counterfactual model)",
+      "unit": "persons",
+      "sources": [
+        "Joel Mokyr, Why Ireland Starved: A Quantitative and Analytical History of the Irish Economy, 1800–1850 (1983/1985)",
+        "Phelim P. Boyle & Cormac Ó Gráda, 'Fertility trends, excess mortality, and the Great Irish Famine', Demography (1986)",
+        "Cormac Ó Gráda, Black '47 and Beyond: The Great Irish Famine in History, Economy, and Memory (1999)",
+        "S.H. Cousens, 'Regional Death Rates in Ireland during the Great Famine', Population Studies (1960)",
+        "Sir William Wilde, 1851 Census of Ireland, Tables of Death"
+      ],
+      "disagreements_or_caveats": "Figures differ due to: (1) reliance on William Wilde's 1851 Census Tables of Death (used heavily by Cousens), which severely undercounted excess deaths because entire households perished or emigrated leaving no survivors to report deaths, plus retrospective recall errors and social stigma against reporting 'starvation'; (2) differing counterfactual assumptions for pre-Famine baseline birth rates, death rates, and 'averted births' (Mokyr's upper bound vs. Boyle & Ó Gráda's cohort-component reverse-survival model); (3) whether deaths among emigrants aboard 'coffin ships' or in British/North American quarantine stations (e.g., Grosse Île) are included; and (4) differing crisis boundary years (1846–50 vs. 1845–52).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Great Famine emigration estimates (1845–1852 / 1845–1855)",
+      "value_or_range": "~1.0 to 1.5 million during the core Famine years (Boyle & Ó Gráda 1986 estimate 1.3 million emigrants during the Famine period; rising to ~2.1 million over the extended decade 1845–1855)",
+      "unit": "persons",
+      "sources": [
+        "Phelim P. Boyle & Cormac Ó Gráda, 'Fertility trends, excess mortality, and the Great Irish Famine', Demography (1986)",
+        "Cormac Ó Gráda, Ireland Before and After the Famine / Ireland's Great Famine: An Overview",
+        "Joel Mokyr, Why Ireland Starved (1983/1985)",
+        "David Fitzpatrick, Irish Emigration, 1801–1921 (1984)"
+      ],
+      "disagreements_or_caveats": "Estimates diverge because of (1) varying time cutoffs (1845–1851/52 vs. 1845–1855, when post-Famine clearances and chain migration kept outflows massive) and (2) severe undercounting in official port/passenger manifests of informal short-haul cross-channel migration to Great Britain (highlighted by Fitzpatrick and Ó Gráda).",
+      "confidence": "HIGH"
+    }
+  ],
+  "myths_checked": [
+    "MYTH DEBUNKED — Sir Walter Raleigh introduced the potato to Ireland at Myrtle Grove, Youghal (c. 1588–1590s): This legend traces back to Sir Robert Southwell's statement to the Royal Society on December 13, 1693 (claiming his grandfather received potatoes from Raleigh) and John Gerard's 1597 Herball mislabeling the plant 'Potato of Virginia' (confusing it with Thomas Harriot's 1588 Roanoke 'openawk'/groundnut). Redcliffe Salaman (1949) and later historians proved Raleigh never visited Virginia or South America (where Solanum tuberosum originated), and there is zero contemporary 16th-century evidence linking Raleigh or Youghal to the crop's Irish introduction.",
+    "MYTH DEBUNKED — Spanish Armada shipwrecks (1588) brought the potato to Ireland: While an old Irish name for an early variety ('An Spáinneach Geal' / 'the bright Spaniard') and 1588 wreck legends persist in folklore, historians (Salaman, Bourke) find no contemporary documentary evidence for Armada-shipwreck introduction, concluding instead that potatoes entered gradually via maritime/merchant trade with Spain and continental Europe in the late 16th century.",
+    "MYTH DEBUNKED — Pre-1590 Ireland was a purely nomadic pastoral society with no agriculture or vegetables: Medieval/early-modern English writers (Giraldus Cambrensis 1188, Fynes Moryson 1617) exaggerated Irish neglect of tillage. Early Irish legal texts (7th–8th centuries, analyzed by Fergus Kelly) and food histories (Lucas 1960; Clarkson & Crawford 2001) prove extensive cultivation of oats, barley, and cabbage/kale (cál) alongside dairying (bánbhia).",
+    "MYTH CHECKED — 1851 Census 'Tables of Death' gives an accurate total Famine death count: While Sir William Wilde's 1851 Census tables accurately established that infectious diseases (typhus, relapsing fever, dysentery) killed far more people than literal starvation, Mokyr and Ó Gráda demonstrated that Wilde's raw aggregate death count is a major undercount because wiped-out or emigrated families left no one behind to report deaths."
+  ],
+  "bibliography": [
+    "Bourke, P.M. Austin. 'The Visitation of God'? The Potato and the Great Irish Famine (edited by Jacqueline Hill and Cormac Ó Gráda). Dublin: Lilliput Press, 1993.",
+    "Boyle, Phelim P., and Cormac Ó Gráda. 'Fertility trends, excess mortality, and the Great Irish Famine.' Demography 23, no. 4 (1986): 543–562.",
+    "Cambrensis, Giraldus (Gerald of Wales). Topographia Hibernica (c. 1188), Distinction III, Chapter X.",
+    "Census of Ireland, 1821, 1831, 1841, and 1851 (including Sir William Wilde's Tables of Death, 1851 Parliamentary Papers).",
+    "Clarkson, L.A., and E. Margaret Crawford. Feast and Famine: A History of Food and Nutrition in Ireland 1500–1920. Oxford: Oxford University Press, 2001.",
+    "Cousens, S.H. 'Regional Death Rates in Ireland during the Great Famine, from 1846 to 1851.' Population Studies 14, no. 1 (1960): 55–74.",
+    "Daultrey, Stuart, David Dickson, and Cormac Ó Gráda. 'Eighteenth-Century Irish Population: New Perspectives from Old Sources.' The Journal of Economic History 41, no. 3 (1981): 601–628.",
+    "Daultrey, Stuart, David Dickson, and Cormac Ó Gráda. 'Hearth Tax, Household Size and Irish Population Change 1672–1821.' Proceedings of the Royal Irish Academy, Section C, 82 (1982).",
+    "Dickson, David. Arctic Ireland: The Extraordinary Story of the Great Frost and Forgotten Famine of 1740–41. Belfast: White Row Press, 1997.",
+    "Dutton, Hely. Statistical Survey of the County of Clare. Dublin: Graisberry and Campbell, 1808.",
+    "Fitzpatrick, David. Irish Emigration, 1801–1921. Dundalk: Economic and Social History Society of Ireland, 1984.",
+    "Gerard, John. The Herball, or Generall Historie of Plantes. London, 1597.",
+    "Gernon, Luke. A Discourse of Ireland (1620).",
+    "Harriot, Thomas. A Briefe and True Report of the New Found Land of Virginia. London, 1588.",
+    "Kelly, Fergus. Early Irish Farming: A Study Based Mainly on the Law-texts of the 7th and 8th Centuries AD. Dublin: Dublin Institute for Advanced Studies, 1997.",
+    "Lucas, A.T. 'Irish Food Before the Potato.' Gwerin 3, no. 2 (1960): 8–43.",
+    "Mokyr, Joel. Why Ireland Starved: A Quantitative and Analytical History of the Irish Economy, 1800–1850. London: Allen & Unwin, 1983 (rev. 1985).",
+    "Montgomery, William. The Montgomery Manuscripts (1603–1706).",
+    "Moryson, Fynes. An Itinerary. London, 1617.",
+    "Nunn, Nathan, and Nancy Qian. 'The Potato's Contribution to Population and Urbanization: Evidence from a Historical Experiment.' The Quarterly Journal of Economics 126, no. 2 (2011): 593–650.",
+    "Ó Gráda, Cormac. 'The Population of Ireland 1700–1900: A Survey.' Annales de démographie historique (1979): 281–299.",
+    "Ó Gráda, Cormac. Ireland Before and After the Famine: Explorations in Economic History, 1800–1925. Manchester: Manchester University Press, 1988 (2nd ed. 1993).",
+    "Ó Gráda, Cormac. Black '47 and Beyond: The Great Irish Famine in History, Economy, and Memory. Princeton: Princeton University Press, 1999.",
+    "Petty, Sir William. The Political Anatomy of Ireland (written 1672, published 1691).",
+    "Salaman, Redcliffe N. The History and Social Influence of the Potato. Cambridge: Cambridge University Press, 1949.",
+    "Southwell, Sir Robert. Royal Society Minutes, December 13, 1693."
+  ]
+}

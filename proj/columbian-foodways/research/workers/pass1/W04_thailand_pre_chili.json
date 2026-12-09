@@ -1,0 +1,133 @@
+{
+  "id": "W04_thailand_pre_chili",
+  "angle": "thailand_before_and_after",
+  "findings": [
+    {
+      "claim": "Sukhothai (1238–1438) and early Ayutthaya (1351–1767) diets rested on a rice-and-freshwater-fish subsistence foundation paired with fermented aquatic umami condiments (pla ra, kapi, nam pla), palm sugar, coconut milk, and indigenous/Old World sour and aromatic pillars.",
+      "value_or_range": "1292 CE (Ramkhamhaeng Inscription); 1238–1438 (Sukhothai); 1351–1767 (Ayutthaya)",
+      "unit": "historical period / inscription date",
+      "sources": [
+        "Ramkhamhaeng Inscription (Inscription No. 1, 1292 CE): 'nai nam mi pla, nai na mi khao' ('In the water there are fish, in the fields there is rice')",
+        "Penny Van Esterik, Food Culture in Southeast Asia (2008)",
+        "David Thompson, Thai Food (2002)",
+        "Simon de la Loubère, Du Royaume de Siam (1691) / A New Historical Relation of the Kingdom of Siam (1693)"
+      ],
+      "disagreements_or_caveats": "Archaeological earthenware storage jars (hai) at Sukhothai/Si Satchanalai sites indicate long-term fish/food preservation, and soft rhizome macro-remains rarely survive, so pre-1500s herbal compositions rely on ethnobotanical, linguistic, and later comparative textual reconstruction rather than surviving Sukhothai recipes. Tamarind (Tamarindus indica) originated in tropical Africa but was naturalized across South and Southeast Asia in antiquity prior to 1500; coconut milk (kathi) was especially central to coastal/central plains cooking, whereas upland/forest areas cooked water-based dishes.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Before Capsicum arrived in the 16th century, Siamese heat and pungency came from Old World/Asian piperine, ginger-family rhizomes, alliums, and Zanthoxylum prickly ash: black pepper (Piper nigrum — phrik thai), long pepper (Piper retrofractum / Piper longum — dipli), galangal (Alpinia galanga — kha), ginger (Zingiber officinale — khing), fingerroot (Boesenbergia rotunda — krachai), garlic (Allium sativum), shallots (Allium cepa var. aggregatum), holy basil (Ocimum tenuiflorum — kaphrao), and northern Thai makwaen (Zanthoxylum rhetsa / Z. myriacanthum).",
+      "value_or_range": "9+ pre-Capsicum pungent/aromatic agents across Piperaceae, Zingiberaceae, Rutaceae, Amaryllidaceae, and Lamiaceae",
+      "unit": "botanical taxa",
+      "sources": [
+        "David Thompson, Thai Food (2002)",
+        "Anthony Reid, Southeast Asia in the Age of Commerce, 1450–1680, Vol. 1 (1988)",
+        "Leela Punyaratabandhu (Simple Thai Food / Bangkok / The Epestle)",
+        "Peer-reviewed ethnobotanical/pharmacological literature on Zanthoxylum myriacanthum & Z. rhetsa (NCBI/PubMed; Thai Journal Citation Index) and Boesenbergia rotunda / Alpinia galanga"
+      ],
+      "disagreements_or_caveats": "Anthony Reid (1988) notes that although black pepper (Piper nigrum, originally from India's Malabar coast) was heavily cultivated in Southeast Asia for export, ordinary rural Southeast Asians often used wild/local aromatics, long pepper, and ginger-family roots rather than costly export black pepper in everyday meals—whereas court and urban pastes used black and long pepper liberally. Northern makwaen is variously identified in botanical literature as Zanthoxylum myriacanthum, Z. rhetsa, or Z. limonella (often treated as synonymous or closely allied).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Foundational pre-chili sour, umami, sweet, and aromatic pillars—tamarind (Tamarindus indica), lime (Citrus aurantiifolia — manao), kaffir/makrut lime (Citrus hystrix — makrut), lemongrass (Cymbopogon citratus — takhrai), fermented fish (pla ra), fish sauce (nam pla), shrimp paste (kapi), coconut milk (kathi), and palm sugar—were already established in pre-1500s mainland Southeast Asia.",
+      "value_or_range": "Pre-1500s / pre-Columbian establishment",
+      "unit": "chronological baseline",
+      "sources": [
+        "Penny Van Esterik, Food Culture in Southeast Asia (2008)",
+        "David Thompson, Thai Food (2002)",
+        "Simon de la Loubère, Du Royaume de Siam (1691) — documenting kapi ('Capi') and fermented small river fish (pla-out, pla-cadi)",
+        "Archaeobotanical & ethnobotanical literature on Citrus hystrix, Boesenbergia rotunda, and ancient naturalization of Tamarindus indica in South/SE Asia"
+      ],
+      "disagreements_or_caveats": "Exact century of first fish-sauce (nam pla) separation vs. whole fermented fish (pla ra) and paste (kapi) is not attested in Sukhothai inscriptions, though ceramic fermentation jars and early European port accounts confirm widespread fermented aquatic condiments across Ayutthaya.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Capsicum chili peppers entered Southeast Asian maritime networks after the Portuguese capture of Malacca in 1511 and initial Portuguese diplomatic embassies/treaties with Ayutthaya in 1511–1516, traveling eastward via the Carreira da Índia from Lisbon to Goa (1510) and Malacca (1511) to Ayutthaya and the Malay-Indonesian archipelago.",
+      "value_or_range": "1510 (Goa); 1511 (conquest of Malacca & Duarte Fernandes embassy to Ayutthaya); 1516 (Duarte Coelho treaty with Ayutthaya); 1596 (earliest dated Dutch observation of Capsicum cultivation in Banten, Java)",
+      "unit": "calendar years CE",
+      "sources": [
+        "Jean Andrews, Peppers: The Domesticated Capsicums (1984/1995) and 'The Peripatetic Chili Pepper' (1993)",
+        "Anthony Reid, Southeast Asia in the Age of Commerce, 1450–1680, Vol. 1 (1988), citing Willem Lodewycksz (1596)",
+        "K.T. Achaya, Indian Food: A Historical Companion (1994)",
+        "Ministry of Foreign Affairs of Thailand / Ayutthaya historical records (1511 Duarte Fernandes; c. 1512 António Miranda de Azevedo; 1516 Duarte Coelho)"
+      ],
+      "disagreements_or_caveats": "While Portuguese-Ayutthaya contact is firmly dated to 1511–1516, no surviving 16th-century Siamese text dates the exact year Capsicum was first planted or eaten in Ayutthaya. By 1596 Willem Lodewycksz recorded Capsicum growing in Java ('the Governor of Banten uses it in place of pepper, though it is not widespread'), showing 16th-century establishment with gradual everyday spread into the 17th century.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Early European observers of Ayutthaya (1686–1693) documented fermented shrimp paste (kapi), preserved river fish, scallions/chibols, and pepper, while explicit Western documentation of 'nam-phrik' with chili pepper appears by 1854 and royal Thai court cookery poetry/cookbooks appear from c. 1800 to 1908.",
+      "value_or_range": "1688 (Gervaise); 1691/1693 (La Loubère, observed 1687–1688); c. 1800 (Rama II's Kap He Chom Khrueang Khao Wan); 1854 (Pallegoix); 1890 (Mom Somchin's Tamra Kap Khao); 1908 (Mae Khrua Hua Pa)",
+      "unit": "publication / composition dates CE",
+      "sources": [
+        "Simon de la Loubère, Du Royaume de Siam (1691) / A New Historical Relation of the Kingdom of Siam (1693)",
+        "Nicolas Gervaise, Histoire naturelle et politique du royaume de Siam (1688)",
+        "King Rama II (Prince Itsarasunthon), Kap He Chom Khrueang Khao Wan (c. 1800)",
+        "Jean-Baptiste Pallegoix, Description du Royaume Thai ou Siam (1854)",
+        "Mom Somchin Rachanupraphan, Tamra Kap Khao (1890); Than Phu Ying Plean Phatsakorawong, Mae Khrua Hua Pa (1908)"
+      ],
+      "disagreements_or_caveats": "IMPORTANT CAVEAT: Many modern secondary summaries call Simon de la Loubère (1691/1693) the 'earliest written record of nam phrik', but his literal text describes 'Capi' ('a liquid Sauce, like Mustard, which is only Cray-Fish corrupted, because they are ill salted') and notes seeing chibols (scallions) and no onions/garlic (or distinct garden observations), without naming 'nam-pric' or explicitly mentioning Capsicum chilies in that sauce. By contrast, Bishop Pallegoix (1854) explicitly names 'nam-phrik', details its pounded composition ('poivre long sec', 'kapi', 'poivre ordinaire', garlic, onion, brine, lime juice, optional ginger/tamarind), and explicitly records 'piment rouge' (red chili) as universal with rice and fish in Siam and Laos. Rama II's poem (c. 1800) documents court curries (matsaman, kaeng thepho, kaeng tai pla, kaeng khua som) and salads/relishes (yam yai, saeng wa, phla nuea); Mom Somchin's Tamra Kap Khao (1890) is the first printed Thai cookbook (earliest written phanaeng); Mae Khrua Hua Pa (1908) is the first standardized cookbook with weights/measures.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Etymology preserves a striking linguistic inversion: 'phrik' originally meant peppercorn (traced through Mon-Khmer mrek/mric and Sanskrit marica = black pepper), was transferred to New World Capsicum when chilies eclipsed peppercorns in daily cooking, and forced native/long-established Piper nigrum to take the qualifier 'phrik thai' ('Thai pepper').",
+      "value_or_range": "phrik (peppercorn -> Capsicum); phrik thet ('foreign pepper', early Capsicum); phrik thai ('Thai pepper' = Piper nigrum); phrik khi nu ('mouse-dropping chili', 50,000–100,000+ SHU); phrik chi fa ('sky-pointing chili')",
+      "unit": "Thai lexical & Scoville heat range",
+      "sources": [
+        "K.T. Achaya, Indian Food: A Historical Companion (1994) — parallel South Asian 'Columbus-like confusion' renaming chilies after Piper nigrum",
+        "Leela Punyaratabandhu (Simple Thai Food / Bangkok / SheSimmers)",
+        "Sujit Wongthes & Thai historical-linguistic scholarship on Mon-Khmer/Indic loanwords and '-thet' ('foreign') botanical naming",
+        "Thai lexicographical sources (Royal Institute / Wiktionary etymologies for phrik, phrik thai, phrik khi nu, phrik chi fa)"
+      ],
+      "disagreements_or_caveats": "Unlike most foreign introductions in Thai that keep the modifier '-thet' ('foreign', as in makhuea thet = 'foreign eggplant' = tomato, or makham thet = Manila tamarind), Capsicum initially took 'phrik thet' / 'phrik farang' and then dropped the foreign qualifier altogether to claim the bare root 'phrik', pushing old-world Piper nigrum into 'phrik thai'. Linguists distinguish Sanskrit marica (ancestor of Mon-Khmer mrek/Thai phrik) from Sanskrit pippali (ancestor of European 'pepper' and Thai dipli = long pepper).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Capsicum transformed both nam phrik (from peppercorn-and-herb fermented-fish/shrimp dips into fiery chili relishes) and kaeng curries (from earthy green/brown peppercorn-rhizome broths—preserved today in chili-free kaeng liang—into red dried-chili pastes like kaeng phet/kaeng pa and later fresh green-chili kaeng khiao wan).",
+      "value_or_range": "Pre-chili peppercorn pastes (e.g., kaeng liang) -> post-16th-century dried red chili (kaeng phet, kaeng pa) & fresh green chili (kaeng khiao wan)",
+      "unit": "culinary genre transition",
+      "sources": [
+        "David Thompson, Thai Food (2002)",
+        "Leela Punyaratabandhu (The Epestle / Simple Thai Food)",
+        "Nidhi Eoseewong & Sujit Wongthes on Thai culinary evolution",
+        "Mom Somchin Rachanupraphan, Tamra Kap Khao (1890) and Plean Phatsakorawong, Mae Khrua Hua Pa (1908)"
+      ],
+      "disagreements_or_caveats": "Exact dates when kaeng phet and kaeng khiao wan emerged in their modern coconut-milk forms are debated (green curry kaeng khiao wan is widely considered a late-19th/early-20th-century Rattanakosin refinement, absent from Rama II's c. 1800 poem and 1890 Tamra Kap Khao, though non-coconut watery kaeng and peppercorn-based kaeng liang represent older strata).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Som tam is built on four New World crops—green papaya (Carica papaya), chili pepper (Capsicum spp.), tomato (Solanum lycopersicum), and peanut (Arachis hypogaea)—and evolved from ancient Tai-Lao sour fruit pounding (tam som / tam mak hoong) before migrating from Isan/Laos to Bangkok in the mid-20th century (accelerated by the 1955–1957 Mittraphap Highway).",
+      "value_or_range": "4 New World botanical species; 1955–1957 (Mittraphap Road construction) / mid-20th century Bangkok popularization",
+      "unit": "crops / calendar years CE",
+      "sources": [
+        "Sujit Wongthes (on Central Thai-Lao-Chinese nexus and som tam linguistic/cultural history)",
+        "Leela Punyaratabandhu (Simple Thai Food / Bangkok)",
+        "Botanical domestication studies on Carica papaya (Mesoamerica), Solanum lycopersicum (Andean wild ancestor, Mesoamerican domestication), Arachis hypogaea (Bolivia/NW Argentina), and Capsicum (Mesoamerica & South America)",
+        "Historical infrastructure & migration accounts of Mittraphap Road (1955–1957) and Isan labor migration to Bangkok"
+      ],
+      "disagreements_or_caveats": "Sujit Wongthes highlights an intermediate 18th–19th century Central Thai-Lao-Chinese mechanism (relocated Lao communities pounding papayas grown by Chinese market gardeners in Central Siam, reversing Lao 'tam som' to Siamese 'som tam'), alongside the well-documented Isan/Laos tam mak hoong tradition that entered Bangkok working-class foodways around boxing stadiums and construction sites in the 1950s–1960s and birthed sweet-nutty 'som tam Thai' (with roasted peanuts, dried shrimp, and palm sugar). Som tam does not appear in Rama II's c. 1800 poem, Mom Somchin (1890), or Mae Khrua Hua Pa (1908).",
+      "confidence": "HIGH"
+    }
+  ],
+  "myths_checked": [
+    "MYTH: 'Thai food was mild or not spicy before chilies arrived.' — FALSE. Pre-1500s Sukhothai and early Ayutthaya food derived sharp, warming, and numbing heat from black pepper (Piper nigrum — phrik thai), long pepper (Piper retrofractum/longum — dipli), northern Thai prickly ash (Zanthoxylum rhetsa/myriacanthum — makwaen), galangal (kha), fingerroot (krachai), ginger (khing), garlic, and shallots. Chili-free kaeng liang survives as a living example of pre-Capsicum peppercorn heat.",
+    "MYTH: 'Som tam is an ancient, centuries-old traditional Thai dish.' — FALSE. All four iconic ingredients of som tam Thai (green papaya Carica papaya, chili Capsicum, tomato Solanum lycopersicum, and peanut Arachis hypogaea) are New World crops absent from Asia before the 16th-century Columbian Exchange. Only the technique of pounding sour local fruits in a mortar (tam som) predates European contact in Tai-Lao communities; green papaya salad (tam mak hoong / som tam) was absent from Rama II's c. 1800 royal poem and early Bangkok cookbooks (1890, 1908) and only became a Bangkok and national Thai staple after 1950s–1960s Isan migration following the Mittraphap Highway (1955–1957)."
+  ],
+  "bibliography": [
+    "Achaya, K.T. (1994). Indian Food: A Historical Companion. Oxford University Press.",
+    "Andrews, Jean (1984/1995). Peppers: The Domesticated Capsicums. University of Texas Press.",
+    "Andrews, Jean (1993). 'Diffusion of Mesoamerican Food Complex to Southeastern Europe' / 'The Peripatetic Chili Pepper: Diffusion of the Domesticated Capsicums since Columbus' in Chillies to Chocolate (ed. Nelson Foster & Linda S. Cordell).",
+    "Eoseewong, Nidhi [Nithi Ieosiwong] — essays on Thai cultural/culinary hybridity and modern urban food culture.",
+    "Gervaise, Nicolas (1688). Histoire naturelle et politique du royaume de Siam. Paris.",
+    "La Loubère, Simon de (1691). Du Royaume de Siam. Paris. (English trans. 1693: A New Historical Relation of the Kingdom of Siam, London).",
+    "Pallegoix, Jean-Baptiste (1854). Description du Royaume Thai ou Siam. Paris.",
+    "Phatsakorawong, Than Phu Ying Plean (1908). Mae Khrua Hua Pa (Tamra Mae Khrua Hua Pa). Bangkok.",
+    "Punyaratabandhu, Leela (2014). Simple Thai Food; (2017) Bangkok: Recipes and Stories from the Heart of Thailand; The Epestle (Substack essays on nam phrik, kapi, La Loubère, Pallegoix).",
+    "Rachanupraphan, Mom Somchin (1890). Tamra Kap Khao. Bangkok.",
+    "Rama II [Prince Itsarasunthon] (c. 1800). Kap He Chom Khrueang Khao Wan.",
+    "Ramkhamhaeng Inscription (Inscription No. 1, 1292 CE), Sukhothai.",
+    "Reid, Anthony (1988). Southeast Asia in the Age of Commerce, 1450–1680, Volume One: The Lands Below the Winds. Yale University Press.",
+    "Thompson, David (2002). Thai Food. Ten Speed Press / Pavilion.",
+    "Van Esterik, Penny (2000). Materializing Thailand; (2008) Food Culture in Southeast Asia. Greenwood Press.",
+    "Wongthes, Sujit — Thai historical and culinary essays on Tai-Lao-Chinese foodways, pla ra, pre-chili spices, and som tam."
+  ]
+}

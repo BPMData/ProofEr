@@ -1,0 +1,140 @@
+{
+  "angle": "Quantitative historical and polymer-chemistry comparison of natural chicle/latex chewing gum bases (1900s–1930s) versus modern synthetic US FDA 21 CFR 172.615 formulations, highlighting WWII supply-chain shifts and the molecular-weight and elastomer-to-PVA differences separating bubble gum base from regular chewing gum base.",
+  "bibliography": [
+    "U.S. Food and Drug Administration, 21 CFR § 172.615 (Chewing gum base), eCFR / Cornell Legal Information Institute / GovInfo.",
+    "U.S. Tariff Act of 1930 (Smoot-Hawley) & U.S. Bureau of Foreign and Domestic Commerce / USITC records on crude and refined chicle imports (GovInfo / St. Louis Fed).",
+    "Food Chemicals Codex (FCC), Styrene-Butadiene Rubber (75:25 and 50:50) specifications for chewing gum base.",
+    "Douglas Fritz (ed.), Formulation and Production of Chewing and Bubble Gum (Kennedy's Publications / Woodhead Publishing, 2008).",
+    "N. Konar, I. Palabiyik, O. S. Toker, & O. Sagdic, \"Chewing gum: Production, quality parameters and opportunities for delivering bioactive compounds,\" Trends in Food Science & Technology 55 (2016): 29–38.",
+    "L. Martinetti et al., Journal of Rheology (rheological and extensional analysis of chewing gum polymer matrices).",
+    "Jennifer P. Mathews, Chicle: The Chewing Gum of the Americas, from the Ancient Maya to William Wrigley (University of Arizona Press, 2009); Smithsonian Magazine & SMU botanical archives.",
+    "Michael Redclift, Chewing Gum: The Fortunes of Taste (Routledge, 2004); European Scientific Journal chicle trade analysis.",
+    "Cyrus L. Lundell (1933) Yucatán sapodilla tapping studies & Stanford (1934) chicle yield assessments (via SMU / SciSpace).",
+    "Martina Kaller, \"Chewing Gum and War,\" Stanford Global Studies / University of Vienna; U.S. National Archives (NARA) Quartermaster Corps WWII chewing gum ration records.",
+    "Llewelyn Williams Papers / New York Botanical Garden Archives, Rubber Development Corporation (1942–1946) Amazonian sorva (Couma spp.) latex field surveys.",
+    "Food and Agriculture Organization (FAO), Non-Wood Forest Products & PROSEA / JIFPRO reports on Jelutong (Dyera costulata) and Sorva (Couma spp.).",
+    "SciELO Mexico (Revista Mexicana de Ciencias Forestales) & Malaysian Rubber Board (lgm.gov.my) TGA/fractionation and NMR analyses of Manilkara zapota chicle polyisoprenes and triterpene resins.",
+    "NCBI / PubMed Central & MDPI Materials analyses of gutta-percha (Palaquium gutta) trans-1,4-polyisoprene and resin/filler composition.",
+    "U.S. Patent 2,197,718 (Wm. Wrigley Jr. Company, filed Dec 1938): chicle/jelutong gum base blends with paraffin, candelilla, and beeswax softeners.",
+    "U.S. Patent 4,794,003A / EP0242325A2: multi-modal low- and medium-molecular-weight polyvinyl acetate and polyisobutylene bubble gum base formulations.",
+    "U.S. Patent 5,523,098 & Dynasol Group technical literature on SBR (50:50 vs 75:25) and PVA gum base formulations."
+  ],
+  "findings": [
+    {
+      "claim": "Natural chicle (Manilkara zapota latex) chemical composition (dry/fractionated basis)",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Resin percentages vary slightly (70–81 wt%) depending on purification method and moisture/ash content (10–15 wt%).",
+      "sources": [
+        "SciELO Mexico (scielo.org.mx) thermal/chemical analysis of Manilkara zapota latex",
+        "Malaysian Rubber Board (lgm.gov.my) & ResearchGate chicle fractionation studies"
+      ],
+      "unit": "wt% of crude chicle",
+      "value_or_range": "70–81% pentacyclic triterpene resins (e.g., lupeol acetate); 12–20% total polyisoprene (~12% trans-1,4-polyisoprene, ~4% cis-1,4-polyisoprene); 10–15% moisture/inorganic impurities"
+    },
+    {
+      "claim": "1900s–1930s Manilkara zapota chicle yield per tree and tapping recovery interval",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Historical 1930s tapping intervals (3–5 years) were shorter than modern sustainable forestry intervals (10–12 years), contributing to tree stress.",
+      "sources": [
+        "Cyrus Lundell (1933) / Stanford (1934) via Southern Methodist University (smu.edu) & SciSpace",
+        "Arbor Day Foundation forestry records & Jennifer P. Mathews (2009)"
+      ],
+      "unit": "lbs per tree per cycle; years between taps",
+      "value_or_range": "1–2.5 lb crude chicle per tree per tapping; 3–5 years resting interval (10–12 years in modern sustainable practice)"
+    },
+    {
+      "claim": "Mid-1930s sapodilla tree mortality from over-tapping in Mexico",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "Single secondary historical estimate; exact regional census baselines vary across Mexican states (Quintana Roo, Campeche, Yucatán).",
+      "sources": [
+        "Smithsonian Magazine citing Mathews (2009) historical chicle depletion estimates"
+      ],
+      "unit": "% of sapodilla trees killed",
+      "value_or_range": ">=25% of Mexico's sapodilla trees killed by mid-1930s"
+    },
+    {
+      "claim": "Peak U.S. annual chicle imports (1929–1930) and Mexican/Guatemalan market share",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Standard trade/historical summaries cite 12–15 million lbs (~5,400–6,800 metric tons / 6,000–7,500 short tons); one European Scientific Journal paper reports 'surging past 35,000 tons' in the late 1920s before falling below 10,000 tons in the early 1930s, likely reflecting broader gum-resin categories or unit discrepancy. Crude chicle remained duty-free under the 1930 Smoot-Hawley Tariff Act while refined chicle carried a 5 cents/lb tariff.",
+      "sources": [
+        "U.S. Bureau of Foreign and Domestic Commerce / Tariff Act of 1930 (GovInfo & St. Louis Fed)",
+        "Encyclopedia.com, HerbalGram & SMU chicle trade summaries; European Scientific Journal (eujournal.org)"
+      ],
+      "unit": "million lbs/year (and % market share)",
+      "value_or_range": "12–15 million lbs/yr peak U.S. imports (~75% from Mexico; Mexico + Guatemala >70% of world production; British Honduras/Belize key third supplier/transit hub)"
+    },
+    {
+      "claim": "Early-era alternative natural latices: Jelutong (Dyera costulata), Sorva (Couma spp.), and Gutta-percha (Palaquium gutta) composition and WWII roles",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Jelutong dry-basis resin vs gross-weight resin percentages differ due to ~40% moisture in fresh latex; gutta-percha was primarily strategic (submarine cables/dental) rather than a primary edible gum base, though from the Sapotaceae trans-polyisoprene group.",
+      "sources": [
+        "FAO Non-Wood Forest Products & JIFPRO (jifpro.or.jp) reports on Dyera costulata and Couma spp.",
+        "NYBG Llewelyn Williams Papers (1942–1946 Rubber Development Corp.) & NCBI/MDPI gutta-percha studies"
+      ],
+      "unit": "wt% moisture, resin, and polyisoprene",
+      "value_or_range": "Jelutong: ~40% fresh moisture, dry solid ~75–80% triterpene resin (40–60% gross) and ~10–20% cis-1,4-polyisoprene (cut off by WWII Pacific occupation); Sorva (leche-caspi): high-resin, low-rubber Amazonian latex heavily tapped 1942–1946 as jelutong/chicle extender; Gutta-percha: crystalline trans-1,4-polyisoprene (~19–22% polymer in dental formulations alongside 1–10% resin/wax), placed under WWII strategic control"
+    },
+    {
+      "claim": "1920s–1930s commercial chewing gum and early bubble gum base formulation",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Exact proprietary company ratios (Wrigley, Fleer, American Chicle) remained trade secrets; Walter Diemer's 1928 Dubble Bubble (Fleer) relied on natural latex/chicle-era rubberized ingredients prior to post-WWII PVA/SBR adoption.",
+      "sources": [
+        "U.S. Patent 2,197,718 (Wm. Wrigley Jr. Co., filed Dec 1938)",
+        "Henley's 1930s formula references & Britannica / Wikipedia historical records on 1928 Dubble Bubble"
+      ],
+      "unit": "wt% of finished chewing gum",
+      "value_or_range": "20–25% gum base (1:1 or variable chicle/jelutong blends plus paraffin wax, beeswax, candelilla, carnauba, or spermaceti softeners), 50–60% sugar, 15–20% corn/glucose syrup, <1–2% flavorings/balsams"
+    },
+    {
+      "claim": "WWII supply disruption timeline and permanent post-war transition to synthetic gum base",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Natural chicle persisted in minor blends into the 1950s–1960s before Guatemalan land reforms and petrochemical scaling completed the industry shift.",
+      "sources": [
+        "U.S. National Archives (NARA) & Martina Kaller (Stanford Global Studies)",
+        "Jennifer P. Mathews (2009) & Smithsonian Institution archives"
+      ],
+      "unit": "year / era milestone",
+      "value_or_range": "1942: civilian bubble gum (Dubble Bubble) production halted; 1944: Wrigley pulled flagship brands from civilians for 100% military allocation and launched temporary substitute Orbit (1944–1946); late 1940s–mid-1960s: permanent industry shift to synthetic SBR, PIB, butyl rubber, and PVA"
+    },
+    {
+      "claim": "US FDA 21 CFR § 172.615 molecular weight, physical specification, and GRAS regulatory boundaries for modern gum base",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "21 CFR 172.615(a) lists natural/synthetic masticatory polymers, plasticizing rosin esters, waxes, terpene resins, and <=0.1% antioxidants (BHA, BHT, propyl gallate); mineral fillers (calcium carbonate, talc) and common emulsifiers (lecithin, glycerol monostearate) are authorized via 21 CFR 172.615(b) permitting GRAS food substances. SBR 75:25 and 50:50 monomer ratios reflect Food Chemicals Codex (FCC) grades under 172.615 compliance.",
+      "sources": [
+        "eCFR / GovInfo / Cornell LII: 21 CFR § 172.615(a)–(c)",
+        "Food Chemicals Codex (FCC) & UL Prospector SBR specifications"
+      ],
+      "unit": "MW (Daltons / Flory), °C, acid number, wt% cap",
+      "value_or_range": "Polyisobutylene: min MW 37,000 (Flory); Polyvinyl acetate: min MW 2,000; Polyethylene: MW 2,000–21,000; Glycerol ester of wood rosin: acid number 3–9, drop-softening point 88–96 °C, steam-stripped; Butyl rubber (isobutylene-isoprene) & SBR (FCC 75:25 regular, 50:50 bubble) permitted; Antioxidants <=0.1%"
+    },
+    {
+      "claim": "Modern gum base share of finished gum weight and overall gum base component wt% ranges",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Broad reviews cite 20–35% gum base in finished gum, though bubble gum often uses 15–20% base paired with 15–20% softeners/plasticizers to maximize extensibility; filler range spans 0–5% in clear/low-filler bases up to 10–30% in opaque stick gums.",
+      "sources": [
+        "Douglas Fritz (2008) & N. Konar et al. (2016), Trends in Food Science & Technology",
+        "U.S. Patents 4,794,003A and 5,523,098 & eCFR 21 CFR 172.615"
+      ],
+      "unit": "wt% of finished gum / wt% of gum base",
+      "value_or_range": "Finished gum: 20–30% base (regular, up to 35% sugar-free) vs 15–20% base (bubble gum); Inside base: Elastomers 8–30% (patents 0.5–30%), PVA 15–45% (up to 55%), Elastomer solvents/rosin esters 2–13% (broad plasticizers/resins 5–55%), Waxes/fats 0.5–15% waxes (9–40% with oils/softeners), Mineral fillers (CaCO3/talc) 0–30% (10–25% typical stick, 0–5% low-filler), Emulsifiers 0.5–10%"
+    },
+    {
+      "claim": "How bubble gum base differs from regular chewing gum base (molecular weight, elastomer/PVA ratios, SBR grade, and fillers)",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Exact commercial formulas are trade secrets, creating variation between non-SBR PIB/PVA bubble gum patents and high-styrene SBR industrial bubble gum bases; both achieve biaxial film strength by avoiding filler/wax dilution and tuning polymer MW distributions.",
+      "sources": [
+        "U.S. Patent 4,794,003A / EP0242325A2 (multi-modal PVA & PIB bubble gum bases)",
+        "Food Chemicals Codex / Dynasol Group SBR technical specs & Fritz (2008) / Konar et al. (2016)"
+      ],
+      "unit": "MW (Daltons), mole/weight ratio, monomer ratio, wt%",
+      "value_or_range": "Bubble gum raises PVA fraction (often 16–49% total, blending LMW PVA 12,000–16,000 with MMW/HMW PVA 35,000–55,000+ up to 94,000 at LMW:MMW ratios of 1:2 to 1:45) and pairs with higher-elasticity/film-forming elastomers: either 50:50 high-styrene SBR (vs 75:25 softer SBR in regular stick gum) or dual-MW PIB (6,000–12,000 + 40,000–120,000) and butyl rubber, while curbing mineral fillers (CaCO3/talc kept low or excluded to prevent bubble film rupture; talc used over CaCO3 in acidic fruit gums) and limiting low-MW wax dilution."
+    }
+  ],
+  "id": "then_vs_now_gum_base",
+  "myths_checked": [
+    "Myth: Modern commercial chewing and bubble gums still use natural chicle sap as their primary base. Checked: False — post-WWII shortages and Guatemalan supply shifts moved mass-market production permanently to synthetic elastomers (SBR, butyl rubber, PIB) and PVA regulated under 21 CFR 172.615, leaving chicle to niche brands.",
+    "Myth: Bubble gum and regular chewing gum share the same base and differ only in flavor or pink coloring. Checked: False — bubble gum base uses multi-modal medium/high-MW PVA (e.g., 35,000–55,000+ blended with 12,000–16,000 LMW at 1:2–1:45 ratios), 50:50 high-styrene SBR or higher-elasticity butyl/PIB systems, and lower filler/wax dilution for biaxial film stretch, whereas regular stick gum favors 75:25 SBR and higher CaCO3/talc filler (10–25 wt%) for firm chew durability.",
+    "Myth: Calcium carbonate and talc fillers are explicitly itemized in 21 CFR 172.615(a) alongside elastomers. Checked: Nuanced/False — 21 CFR 172.615(a) enumerates masticatory polymers, rosin esters, waxes, terpene resins, and antioxidants/miscellaneous salts, whereas calcium carbonate, talc, lecithin, and glycerol monostearate are legally permitted under 21 CFR 172.615(b) via GRAS food status.",
+    "Myth: Walter Diemer's 1928 Dubble Bubble was made from synthetic PVA and SBR. Checked: False — the 1928 formulation predated WWII synthetic gum base adoption and relied on natural rubber/latex-era base chemistry before civilian production halted in 1942."
+  ]
+}

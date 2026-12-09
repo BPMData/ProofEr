@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Still 1 — Hero, Watch Mode Bar & Flavor Dissection</title>
+<style>
+  :root {
+    --paper: #f6efe2;
+    --paper-2: #ede2cf;
+    --ink: #1c1917;
+    --ink-muted: #4b443e;
+    --rule: #cabaa2;
+    --rose: #9e224c;
+    --rose-wash: #f5d8e2;
+    --teal: #175c4f;
+    --teal-wash: #d8ece7;
+    --amber: #8a4b0f;
+    --amber-wash: #f4e3cb;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.45;
+  }
+  .page {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 18px 44px 72px;
+    background-image: linear-gradient(to bottom, rgba(180,160,135,0.12) 1px, transparent 1px);
+    background-size: 100% 32px;
+  }
+  .ledger-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 3px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding: 6px 0;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .stamp {
+    display: inline-block;
+    border: 2px solid var(--rose);
+    color: var(--rose);
+    background: var(--rose-wash);
+    padding: 2px 8px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  .hero {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 24px;
+    padding: 16px 0 14px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .kicker {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin: 0 0 8px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-size: 46px;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin: 0 0 10px;
+    font-weight: 900;
+  }
+  .deck {
+    font-family: var(--serif);
+    font-size: 16.5px;
+    line-height: 1.44;
+    color: var(--ink);
+    margin: 0;
+    max-width: 660px;
+  }
+  .hero-plate {
+    border: 1.5px solid var(--ink);
+    background: var(--paper-2);
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .plate-tag {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--ink-muted);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .stat-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .stat-box {
+    border-left: 3px solid var(--rose);
+    padding-left: 10px;
+  }
+  .stat-val {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+  .stat-lbl {
+    font-size: 12px;
+    color: var(--ink-muted);
+    margin-top: 3px;
+  }
+  .myth-note {
+    margin-top: 12px;
+    padding: 8px 10px;
+    background: var(--rose-wash);
+    border: 1px solid var(--rose);
+    font-size: 12.5px;
+  }
+  .myth-note strong { color: var(--rose); font-family: var(--mono); font-size: 11px; text-transform: uppercase; }
+
+  .sec-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 14px;
+    margin-bottom: 10px;
+  }
+  .sec-title {
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0;
+  }
+  .sec-sub {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-muted);
+  }
+
+  .plate-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 22px;
+  }
+  .panel {
+    border: 1.5px solid var(--ink);
+    background: #fbf7ef;
+    padding: 13px 16px;
+  }
+  .panel h3 {
+    font-family: var(--serif);
+    font-size: 17px;
+    margin: 0 0 4px;
+  }
+  .panel-cap {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    margin: 0 0 12px;
+  }
+
+  /* Bar chart: Published Wrigley vs Appel model formulas */
+  .bar-group-title {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 10px 0 6px;
+    color: var(--ink);
+  }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 185px 1fr 48px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+    font-size: 12.5px;
+  }
+  .bar-track {
+    height: 16px;
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    position: relative;
+  }
+  .bar-fill {
+    height: 100%;
+  }
+  .bar-val {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    text-align: right;
+  }
+  .ester-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+    border-top: 1px solid var(--rule);
+    padding-top: 10px;
+  }
+  .vial {
+    border: 1px solid var(--ink);
+    background: var(--paper);
+    padding: 8px;
+  }
+  .vial-tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--teal);
+  }
+  .vial-name {
+    font-weight: 700;
+    font-size: 12.5px;
+    margin: 2px 0;
+  }
+  .vial-note {
+    font-size: 11px;
+    color: var(--ink-muted);
+    line-height: 1.3;
+  }
+
+  /* Label table */
+  table.labels {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+  table.labels th {
+    text-align: left;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--ink);
+    padding: 6px 6px;
+    background: var(--paper-2);
+  }
+  table.labels td {
+    padding: 5px 6px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  .badge-hl {
+    display: inline-block;
+    white-space: nowrap;
+    background: var(--amber-wash);
+    border: 1px solid var(--amber);
+    color: var(--ink);
+    padding: 0 4px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    font-weight: 700;
+  }
+
+  /* Watch / Story Mode Bar */
+  .watch-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--ink);
+    color: var(--paper);
+    border-top: 3px solid #e06c92;
+    padding: 10px 44px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 18px;
+  }
+  .watch-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .btn-play {
+    background: #f5d8e2;
+    color: var(--ink);
+    border: none;
+    padding: 7px 14px;
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .btn-step {
+    background: transparent;
+    color: var(--paper);
+    border: 1px solid #6e655e;
+    padding: 6px 10px;
+    font-family: var(--mono);
+    font-size: 11px;
+  }
+  .watch-caption {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+  .watch-caption strong {
+    color: #f5d8e2;
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    margin-right: 8px;
+  }
+  .watch-beats {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--mono);
+    font-size: 11px;
+  }
+  .beat-pip {
+    width: 24px;
+    height: 8px;
+    background: #4b443e;
+  }
+  .beat-pip.active {
+    background: #f5d8e2;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="ledger-top">
+    <span>PROOFER ARCHIVE · FOLIO NO. 08 · FLAVOR CHEMISTRY &amp; POLYMER HISTORY</span>
+    <span class="stamp">SPECIMEN STILLS · DRAFT FOR REVIEW</span>
+    <span>WATCH MODE READY · 7 BEATS</span>
+  </div>
+
+  <section class="hero">
+    <div>
+      <p class="kicker">Beat 01 · The Synthetic Illusion</p>
+      <h1>WHAT THE HELL IS "BUBBLEGUM" FLAVOR?</h1>
+      <p class="deck">
+        Pink "bubblegum" flavor isn't a fruit at all: it's a sharp wintergreen-banana-spice illusion invented to cover bitter tree sap inside a 1928 elastomer accident that has since been re-engineered from rainforest latex into synthetic rubber and sugar alcohols.
+      </p>
+    </div>
+    <aside class="hero-plate">
+      <div class="plate-tag">
+        <span>PLATE 0 · QUICK AUDIT</span>
+        <span>F01 · F02 · F16 · F18</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-box">
+          <div class="stat-val">0.5–2.5%</div>
+          <div class="stat-lbl">Typical flavor share by weight in finished gum (F01)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">1928</div>
+          <div class="stat-lbl">Diemer's Dubble Bubble; pink only because it was on hand (F16, F18)</div>
+        </div>
+      </div>
+      <div class="myth-note">
+        <strong>Myth Check (F02):</strong> No single plant or fruit tastes like bubblegum. Proprietary brand recipes remain trade secrets; textbooks &amp; patents reveal the shared ester-spice architecture underneath.
+      </div>
+    </aside>
+  </section>
+
+  <div class="sec-head">
+    <h2 class="sec-title">1. Dissecting the Flavor Illusion</h2>
+    <span class="sec-sub">Published flavor-concentrate models &amp; official ingredient decks · F02, F11–F14</span>
+  </div>
+
+  <section class="plate-grid">
+    <div class="panel">
+      <h3>Published Flavor Concentrate Models (% weight of flavor oil)</h3>
+      <p class="panel-cap">Proprietary Dubble Bubble / Bazooka recipes are trade secrets; two published formulas show the fruit-ester core (zero baseline, 0–50%).</p>
+
+      <div class="bar-group-title">Wrigley Mixed-Fruit Concentrate (US Patent 7,022,352 B2, 2006 · F11)</div>
+      <div class="bar-row"><span>Ethyl butyrate (pineapple)</span><div class="bar-track"><div class="bar-fill" style="width:100%; background:#9e224c;"></div></div><span class="bar-val">50%</span></div>
+      <div class="bar-row"><span>Isoamyl acetate (banana)</span><div class="bar-track"><div class="bar-fill" style="width:50%; background:#175c4f;"></div></div><span class="bar-val">25%</span></div>
+      <div class="bar-row"><span>Orange oil (citrus lift)</span><div class="bar-track"><div class="bar-fill" style="width:30%; background:#8a4b0f;"></div></div><span class="bar-val">15%</span></div>
+      <div class="bar-row"><span>Lemon oil (citrus top)</span><div class="bar-track"><div class="bar-fill" style="width:20%; background:#8a4b0f;"></div></div><span class="bar-val">10%</span></div>
+
+      <div class="bar-group-title">Classic 5-Note Bubblegum Accord (Givaudan US 7,361,376 B2 · F13)</div>
+      <div class="ester-grid">
+        <div class="vial"><div class="vial-tag">Phenolic</div><div class="vial-name">Methyl salicylate</div><div class="vial-note">Wintergreen bite that cuts sugar</div></div>
+        <div class="vial"><div class="vial-tag">Ester</div><div class="vial-name">Amyl acetate</div><div class="vial-note">Heavy banana/pear sweetness</div></div>
+        <div class="vial"><div class="vial-tag">Ester</div><div class="vial-name">Ethyl butyrate</div><div class="vial-note">Bright pineapple top note</div></div>
+        <div class="vial"><div class="vial-tag">Spice</div><div class="vial-name">Clove bud oil</div><div class="vial-note">Warm eugenol spice anchor</div></div>
+        <div class="vial"><div class="vial-tag">Citrus</div><div class="vial-name">Orange oil</div><div class="vial-note">Terpene bridge &amp; freshness</div></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>What's Actually Printed on the Wrapper Today (F14)</h3>
+      <p class="panel-cap">Official manufacturer ingredient declarations (descending order by weight). Every brand hides its polymers inside "Gum Base."</p>
+      <table class="labels">
+        <thead>
+          <tr><th>Brand</th><th>Base &amp; Bulk Sweeteners</th><th><span class="badge-hl">Minor / &lt;=2%</span> Deck</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="width:112px;"><strong>Dubble Bubble</strong><br><span style="color:#4b443e">Original Twist</span></td>
+            <td>Sugar, Dextrose, Corn Syrup, Gum Base</td>
+            <td>Artificial &amp; Natural Flavors, Red 40 Lake, Red 40, Corn Starch, BHT</td>
+          </tr>
+          <tr>
+            <td><strong>Bazooka</strong><br><span style="color:#4b443e">Original</span></td>
+            <td>Sugar, Gum Base, Glucose Syrup</td>
+            <td>Natural &amp; Artificial Flavor, Glycerine, Citric Acid, Soy Lecithin, BHT, Red 40 Lake</td>
+          </tr>
+          <tr>
+            <td><strong>Hubba Bubba</strong><br><span style="color:#4b443e">Original</span></td>
+            <td>Sugar, Gum Base, Corn Syrup</td>
+            <td>Glycerol, Flavors, Soy Lecithin, <span class="badge-hl">Acesulfame K</span>, <span class="badge-hl">Aspartame</span>, Red 40 / Lake, BHT</td>
+          </tr>
+          <tr>
+            <td><strong>Dubble Bubble</strong><br><span style="color:#4b443e">Sugar Free</span></td>
+            <td>Sorbitol, Gum Base, Glycerol</td>
+            <td>Flavors, Sunflower Lecithin, Mannitol, <span class="badge-hl">Aspartame</span>, <span class="badge-hl">Ace-K</span>, Carnauba Wax, Red 40 / Lake, BHT</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:11.5px; color:#4b443e; margin:10px 0 0;">
+        <strong>Note (F02, F06–F07):</strong> Modern formulas increasingly replace clove eugenol &amp; cinnamon aldehyde due to EU/IFRA allergen limits, and lean on berry glycidates (F10) plus intense sweeteners—even inside sugar-sweetened Hubba Bubba.
+      </p>
+    </div>
+  </section>
+</div>
+
+<div class="watch-bar">
+  <div class="watch-controls">
+    <button class="btn-play">&#9654; Watch Story Mode</button>
+    <button class="btn-step">Prev</button>
+    <button class="btn-step">Next</button>
+  </div>
+  <div class="watch-caption">
+    <strong>Beat 1 / 7 · 00:18</strong>
+    "No plant produces bubblegum flavor—instead, flavorists stack sharp wintergreen over banana and pineapple esters to cut straight through pure powdered sugar."
+  </div>
+  <div class="watch-beats">
+    <span>1/7</span>
+    <span class="beat-pip active"></span>
+    <span class="beat-pip"></span>
+    <span class="beat-pip"></span>
+    <span class="beat-pip"></span>
+    <span class="beat-pip"></span>
+    <span class="beat-pip"></span>
+    <span class="beat-pip"></span>
+  </div>
+</div>
+</body>
+</html>

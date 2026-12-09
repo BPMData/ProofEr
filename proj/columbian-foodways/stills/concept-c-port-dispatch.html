@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Option C — Maritime Cargo Manifest & Broadsheet (Columbian Exchange Foodways)</title>
+<style>
+  :root {
+    --bg: #FBFBF8;
+    --panel: #F0EFE9;
+    --ink: #181A1B;
+    --muted: #464B4F;
+    --signal: #B03212;
+    --navy: #1E3A5F;
+    --border: #C9C7BE;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1280px;
+    height: 860px;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    padding: 22px 40px;
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto;
+    gap: 14px;
+  }
+  .masthead {
+    border-top: 4px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .masthead .edition {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--signal);
+  }
+  .masthead .meta {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .headline-block {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 24px;
+    align-items: end;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  h1 {
+    font-size: 46px;
+    line-height: 0.98;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+  }
+  h1 .hl { color: var(--signal); }
+  .dek { font-size: 14.5px; line-height: 1.44; color: var(--muted); }
+
+  /* Full-width Top Panoramic Map Strip (distinct structure from Option B) */
+  .panoramic-map {
+    border: 1.5px solid var(--ink);
+    background: #E9EFF2;
+    height: 280px;
+    position: relative;
+  }
+  .panoramic-map svg { width: 100%; height: 100%; display: block; }
+  .map-legend-bar {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    background: rgba(251, 251, 248, 0.96);
+    border: 1px solid var(--ink);
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    display: flex;
+    gap: 14px;
+  }
+
+  /* 3-Column Bottom Broadsheet Manifest */
+  .broadsheet-cols {
+    display: grid;
+    grid-template-columns: 1.15fr 1.15fr 0.85fr;
+    gap: 18px;
+    min-height: 0;
+  }
+  .col-box {
+    border: 1px solid var(--border);
+    background: var(--panel);
+    padding: 13px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .manifest-title {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .stamp-row {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    gap: 10px;
+    padding: 8px 0;
+    border-top: 1px solid var(--border);
+    align-items: center;
+  }
+  .stamp {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 4px 6px;
+    border: 1.8px solid var(--ink);
+    color: var(--ink);
+    text-align: center;
+    background: #FFF;
+  }
+  .stamp.featured { border-color: var(--signal); color: var(--signal); }
+  .stamp-desc strong { display: block; font-size: 13px; color: var(--ink); }
+  .stamp-desc span { font-size: 12px; color: var(--muted); line-height: 1.32; display: block; }
+  .kpi-stack {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .kpi {
+    border-top: 3px solid var(--ink);
+    padding-top: 6px;
+  }
+  .kpi .num { font-size: 26px; font-weight: 900; letter-spacing: -0.02em; color: var(--ink); }
+  .kpi .num.accent { color: var(--signal); }
+  .kpi .lbl { font-size: 12px; line-height: 1.32; color: var(--muted); }
+  .foot-line {
+    border-top: 1px solid var(--border);
+    padding-top: 7px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <span class="edition">Option C · Maritime Cargo Manifest &amp; Editorial Broadsheet</span>
+    <span class="meta">1493 (COLUMBUS) → 1957 (MITTRAPHAP HIGHWAY) · OLD WORLD FOODWAYS</span>
+  </header>
+
+  <section class="headline-block">
+    <h1>THE <span class="hl">POST-1492</span> REMIX OF OLD WORLD FOOD</h1>
+    <p class="dek">
+      Trace the ship manifests, port clearance stamps, and centuries-long detours that turned New World plants into the defining flavors of Ireland, Italy, West Africa, India, and Thailand.
+    </p>
+  </section>
+
+  <div class="panoramic-map">
+    <svg viewBox="0 0 1200 280" role="img" aria-label="Panoramic cargo shipping vector map from the Americas to Ireland, Italy, West Africa, Goa, and Siam">
+      <!-- Stylized Continents with British Isles & Ireland included -->
+      <path d="M 60,35 L 220,30 L 245,90 L 195,120 L 240,165 L 205,258 L 165,245 L 155,148 L 95,105 Z" fill="#FFFFFF" stroke="#B2BAC0" stroke-width="1.3" />
+      <!-- Ireland & Britain -->
+      <path d="M 412,56 L 424,52 L 427,70 L 414,72 Z" fill="#FFFFFF" stroke="#8C969E" stroke-width="1.3" />
+      <path d="M 432,44 L 448,38 L 450,70 L 434,70 Z" fill="#FFFFFF" stroke="#8C969E" stroke-width="1.3" />
+      <!-- Continental Europe (with Iberian & Italian peninsulas) -->
+      <path d="M 432,102 L 452,82 L 512,52 L 605,46 L 615,82 L 560,96 L 548,116 L 535,112 L 520,94 L 478,100 L 438,108 Z" fill="#FFFFFF" stroke="#B2BAC0" stroke-width="1.3" />
+      <!-- Africa -->
+      <path d="M 442,122 L 555,122 L 585,180 L 538,262 L 502,250 L 468,180 Z" fill="#FFFFFF" stroke="#B2BAC0" stroke-width="1.3" />
+      <!-- Asia -->
+      <path d="M 595,105 L 775,52 L 965,55 L 1030,115 L 950,192 L 890,175 L 860,210 L 820,168 L 765,198 L 725,152 L 640,145 Z" fill="#FFFFFF" stroke="#B2BAC0" stroke-width="1.3" />
+
+      <!-- Route 1: Potato (Andes -> Ireland) dashed navy -->
+      <path d="M 185,195 Q 290,95 418,62" fill="none" stroke="#1E3A5F" stroke-width="2.4" stroke-dasharray="6 4" />
+      <!-- Route 2: Tomato (Mesoamerica -> Venice/Pisa/Naples) dotted dark -->
+      <path d="M 178,112 Q 335,55 542,104" fill="none" stroke="#181A1B" stroke-width="2.2" stroke-dasharray="2 3" />
+      <!-- Route 3: Maize/Cassava (Brazil -> Elmina) dashed dark -->
+      <path d="M 232,175 Q 345,162 468,176" fill="none" stroke="#464B4F" stroke-width="2.2" stroke-dasharray="4 3" />
+      <!-- Route 4: Chili (Mesoamerica -> Lisbon -> Cape -> Goa -> Siam) solid signal -->
+      <path d="M 178,112 Q 305,72 440,98 Q 422,165 516,256 Q 635,232 765,194 Q 820,205 864,184" fill="none" stroke="#B03212" stroke-width="3" />
+
+      <!-- Pins -->
+      <rect x="173" y="107" width="10" height="10" fill="#181A1B" />
+      <rect x="180" y="190" width="10" height="10" fill="#1E3A5F" />
+      <circle cx="418" cy="62" r="5" fill="#1E3A5F" stroke="#FFF" stroke-width="1.5" />
+      <polygon points="440,92 446,98 440,104 434,98" fill="#B03212" stroke="#FFF" stroke-width="1" />
+      <circle cx="542" cy="104" r="5" fill="#181A1B" stroke="#FFF" stroke-width="1.5" />
+      <circle cx="468" cy="176" r="5" fill="#464B4F" stroke="#FFF" stroke-width="1.5" />
+      <polygon points="765,188 771,194 765,200 759,194" fill="#B03212" stroke="#FFF" stroke-width="1" />
+      <circle cx="864" cy="184" r="6.5" fill="#B03212" stroke="#FFF" stroke-width="1.8" />
+
+      <!-- Clear labels -->
+      <text x="16" y="24" fill="#1E3A5F" font-size="11" font-weight="800">LOGGED SHIPPING ARCS · AMERICAS → OLD WORLD</text>
+      <text x="352" y="54" fill="#1E3A5F" font-family="monospace" font-size="10.5" font-weight="700">IRELAND</text>
+      <text x="380" y="114" fill="#B03212" font-family="monospace" font-size="10.5" font-weight="700">LISBON</text>
+      <text x="552" y="108" fill="#181A1B" font-family="monospace" font-size="10.5" font-weight="700">ITALY</text>
+      <text x="405" y="182" fill="#181A1B" font-family="monospace" font-size="10.5" font-weight="700">ELMINA</text>
+      <text x="748" y="216" fill="#B03212" font-family="monospace" font-size="10.5" font-weight="700">GOA</text>
+      <text x="875" y="187" fill="#B03212" font-family="monospace" font-size="11" font-weight="700">SIAM (THAILAND)</text>
+    </svg>
+    <div class="map-legend-bar">
+      <span style="color:#B03212">━━ Chili (via Lisbon)</span>
+      <span style="color:#1E3A5F">╌╌ Potato (to Ireland)</span>
+      <span style="color:#181A1B">┈┈ Tomato (to Italy)</span>
+      <span style="color:#464B4F">╍╍ Maize/Cassava</span>
+    </div>
+  </div>
+
+  <div class="broadsheet-cols">
+    <div class="col-box">
+      <div>
+        <div class="manifest-title">Atlantic &amp; Mediterranean Manifests</div>
+        <div class="stamp-row">
+          <div class="stamp">LAS PALMAS 1567</div>
+          <div class="stamp-desc">
+            <strong>Potato → Ireland (c. 1588–1606)</strong>
+            <span>First Canaries→Antwerp export ledger 1567; Seville 1573; replaces oats &amp; <em>bánbhia</em>.</span>
+          </div>
+        </div>
+        <div class="stamp-row">
+          <div class="stamp">VENICE 1544 · PISA 1548</div>
+          <div class="stamp-desc">
+            <strong>Tomato → Italy (1692 / 1839)</strong>
+            <span>Mattioli prints 1544; Medici letter 1548; 295 yrs to Cavalcanti’s pasta sauce.</span>
+          </div>
+        </div>
+        <div class="stamp-row">
+          <div class="stamp">ELMINA 1555</div>
+          <div class="stamp-desc">
+            <strong>Maize &amp; Cassava → West Africa</strong>
+            <span>Maize adopted in 1500s; interior cassava lagged 300+ yrs behind yams &amp; millet.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-box">
+      <div>
+        <div class="manifest-title">Indian Ocean &amp; Southeast Asia Manifests</div>
+        <div class="stamp-row">
+          <div class="stamp">GOA 1510*</div>
+          <div class="stamp-desc">
+            <strong>Chili, Cashew, Potato → India</strong>
+            <span>Goa network opens 1510; chilies 1580s+; British EIC pushes potatoes 1780s–1830s.</span>
+          </div>
+        </div>
+        <div class="stamp-row">
+          <div class="stamp featured">AYUTTHAYA 1516*</div>
+          <div class="stamp-desc">
+            <strong>Chili Pepper → Thailand</strong>
+            <span><em>Capsicum</em> steals the root word <em>phrik</em> from native black pepper (<em>phrik thai</em>).</span>
+          </div>
+        </div>
+        <div class="stamp-row">
+          <div class="stamp">BANGKOK 1957</div>
+          <div class="stamp-desc">
+            <strong><em>Som Tam Thai</em> Goes National</strong>
+            <span>4 New World crops (papaya, chili, tomato, peanut) spread via 1955–57 highway.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="kpi-stack">
+      <div class="kpi">
+        <div class="num accent">~160×</div>
+        <div class="lbl">Pure capsaicin vs. pure piperine potency (16M vs. ~100k–200k SHU)</div>
+      </div>
+      <div class="kpi">
+        <div class="num">~3×</div>
+        <div class="lbl">More calories per acre from Irish potatoes vs. oats or wheat</div>
+      </div>
+      <div class="kpi">
+        <div class="num">295 yrs</div>
+        <div class="lbl">Between Italy’s first tomato description (1544) and pasta sauce (1839)</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="foot-line">
+    <span>Editorial Broadsheet Direction · Panoramic fly-over strip + 3-column cargo manifest</span>
+    <span>*1510–1516 denote Portuguese network openings; cultivation records follow decades later.</span>
+  </footer>
+</body>
+</html>

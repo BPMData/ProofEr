@@ -1,0 +1,187 @@
+{
+  "id": "W05_west_africa_exchange",
+  "angle": "west_africa_before_and_after",
+  "findings": [
+    {
+      "claim": "Pre-1500 West African yams (Dioscorea rotundata / D. cayenensis) were independently domesticated in the Niger River basin and formed the caloric and ceremonial backbone of the forest-savanna transition belt.",
+      "value_or_range": "Independently domesticated pre-1500; Niger River basin origin",
+      "unit": "categorical / genomic-archaeological origin",
+      "sources": [
+        "Scarcelli et al. (2019), 'Yam genomics supports West Africa as a major cradle of crop domestication,' Science Advances",
+        "Carney & Rosomoff (2009), In the Shadow of Slavery: Africa's Botanical Legacy in the Atlantic World (UC Press)"
+      ],
+      "disagreements_or_caveats": "Archaeological macro-remains of soft yam tubers preserve poorly, so exact earliest calendar date relies primarily on genomic modeling and linguistic/historical reconstruction rather than direct radiocarbon-dated tubers.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "African rice (Oryza glaberrima) and pearl millet (Pennisetum glaucum / Cenchrus americanus) were independently domesticated in West Africa millennia before European contact.",
+      "value_or_range": "African rice: ~3,000 BP (~1000 BCE) in Inner Niger Delta (Mali); Pearl millet: ~4,500 BP (~2500 BCE) in northern Mali (Tilemsi Valley)",
+      "unit": "years BP / BCE",
+      "sources": [
+        "National Research Council (1996), Lost Crops of Africa, Vol. I: Grains",
+        "Wang et al. (2014) / Portères & archaeobotanical syntheses (Dia, Jenné-jeno, Tilemsi Valley)",
+        "Carney (2001), Black Rice: The African Origins of Rice Cultivation in the Americas (Harvard University Press)"
+      ],
+      "disagreements_or_caveats": "Exact century-level onset of O. glaberrima domestication spans ~1500–3000+ years ago across genetic vs. archaeobotanical estimates (Jenné-jeno/Dia in 1st millennium BCE).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Sorghum (Sorghum bicolor) and fonio (Digitaria exilis) were major pre-1500 West African savanna cereals, with fonio serving as a rapid-maturing hungry-season crop.",
+      "value_or_range": "Sorghum domesticated c. 3500–3000 BCE in eastern Sudan (spreading across West African savannas pre-1500); fonio matures in 6–8 weeks",
+      "unit": "BCE / weeks to harvest",
+      "sources": [
+        "Winchell et al. (2017), archaeobotanical ceramic chaff study at Butana Group site KG23 (Kassala, Sudan)",
+        "National Research Council (1996), Lost Crops of Africa, Vol. I: Grains"
+      ],
+      "disagreements_or_caveats": "Wild sorghum exploitation at Nabta Playa dates earlier (~8,000 BP), whereas clear domesticated non-shattering morphotypes appear in eastern Sudan c. 3500–3000 BCE before diffusing westward.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pre-1500 West African protein, oil, and thickening staples included cowpeas (Vigna unguiculata), Bambara groundnuts (Vigna subterranea), oil palm (Elaeis guineensis), shea butter (Vitellaria paradoxa), okra (Abelmoschus esculentus), egusi melon seeds (Citrullus/Cucumeropsis spp.), and fermented locust bean (Parkia biglobosa, dawadawa/iru).",
+      "value_or_range": "Cowpea & oil palm attested at Kintampo Complex (Ghana) c. 3600–3200 BP; complex mixed leaf/oil/seed sauces attested >= 3500 BP",
+      "unit": "years BP",
+      "sources": [
+        "D'Andrea et al. / Kintampo Archaeological Research Project (Ghana, c. 3600–3200 BP)",
+        "National Research Council (2006), Lost Crops of Africa, Vol. II: Vegetables",
+        "Nok pottery organic-residue archaeobotanical studies (Nigeria)"
+      ],
+      "disagreements_or_caveats": "Okra's (Abelmoschus esculentus) primary center of domestication is debated between Northeast Africa (Sudan/Ethiopia) and wider Afro-Asian hypotheses, though its West African culinary use as a mucilaginous stew thickener long predates 1500.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pre-chili pungent heat in West Africa came from indigenous melegueta pepper / grains of paradise (Aframomum melegueta) and West African black/Benin pepper (Piper guineense, uziza), both exported to Europe before 1500.",
+      "value_or_range": "Trans-Saharan trade by 13th–14th c.; direct Portuguese maritime trade in Piper guineense from Benin beginning 1485–1486 via Bruges/Antwerp, peaking prior to Vasco da Gama's 1497–1499 voyage",
+      "unit": "calendar centuries / years",
+      "sources": [
+        "Alpern (1992), 'The European Introduction of Crops into West Africa in Precolonial Times,' History in Africa 19: 13–43",
+        "University of Reading / European spice trade historiography on Aframomum melegueta ('Grain Coast') and Benin Piper guineense ('pimenta de rabo')"
+      ],
+      "disagreements_or_caveats": "European demand for both African peppers collapsed rapidly after 1500 once Portuguese ships brought Asian black pepper (Piper nigrum) around the Cape of Good Hope, though both remained central in West African cuisines.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Maize (Zea mays) arrived in the Gulf of Guinea in the early-to-mid 1500s via Portuguese Atlantic networks (Cape Verde / São Tomé -> Elmina) and was abundant on the Gold Coast by 1600–1602.",
+      "value_or_range": "São Tomé 'milho zaburro' mentioned 1502 (Valentim Fernandes) and explicitly equated with West Indian maiz 1550/1554 (Ramusio / Anonymous Portuguese Pilot); Gold Coast abundance observed 1600–1601 (published 1602)",
+      "unit": "calendar years",
+      "sources": [
+        "Pieter de Marees (1602), Beschryvinge ende historische verhael vant Gout Koninckrijck van Gunea (Ch. 25–26, distinguishing indigenous 'millie' from New World maize/'Turkish wheat' via São Tomé and Elmina)",
+        "McCann (2005), Maize and Grace: Africa's Encounter with a New World Crop, 1500–2000 (Harvard University Press)",
+        "Miracle (1966), Maize in Tropical Africa; Alpern (1992), History in Africa 19"
+      ],
+      "disagreements_or_caveats": "Scholars (Miracle, Alpern, McCann) caution that early 16th-century Portuguese references to 'milho zaburro' (e.g., 1502) sometimes referred ambiguously to indigenous sorghum/millet before unambiguously denoting American Zea mays by the mid-1500s (Ramusio 1550/1554).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Cassava (Manihot esculenta) arrived early in West-Central Africa (Kongo/Angola) in the late 1500s and spread as a famine-reserve there in the 1600s, whereas widespread West African adoption—especially in the interior—was delayed until the 19th and early 20th centuries.",
+      "value_or_range": "Kongo/Angola benchmark: 1558 (widespread famine-reserve by 1600s); West Africa: Warri c. 1644 (Dapper), Gold Coast/Slave Coast gradual 17th–18th c., Lower Niger / West African interior mass adoption 19th c.–early 20th c. (accelerated after 1918–1919 influenza pandemic)",
+      "unit": "calendar years / centuries",
+      "sources": [
+        "Jones (1959), Manioc in Africa (Stanford University Press)",
+        "Alpern (1992), 'The European Introduction of Crops into West Africa in Precolonial Times,' History in Africa 19: 13–43",
+        "Ohadike (1981), 'The Influenza Pandemic of 1918–19 and the Spread of Cassava Cultivation on the Lower Niger,' Journal of African History",
+        "Nweke et al. (2002) / FAO cassava transformation literature"
+      ],
+      "disagreements_or_caveats": "Coastal enclaves with strong Brazilian ties (such as Warri c. 1644 and parts of the Gold Coast/Accra in the 17th–18th c.) cultivated cassava earlier, but interior yam-dominated societies (e.g., Lower Niger Igboland) resisted replacing yams until acute labor shortages and trade shifts in the 19th–early 20th centuries.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "New World peanuts (Arachis hypogaea) and Capsicum chilies arrived via Portuguese trade in the 16th century, whereas tomatoes (Solanum lycopersicum) lack reliable evidence in West Africa until the 19th century.",
+      "value_or_range": "Peanuts & Capsicum: 16th century (1500s); Tomatoes: 19th century",
+      "unit": "calendar centuries",
+      "sources": [
+        "Alpern (1992), 'The European Introduction of Crops into West Africa in Precolonial Times,' History in Africa 19: 13–43",
+        "Osseo-Asare (2005), Food Culture in Sub-Saharan Africa (Greenwood Press)"
+      ],
+      "disagreements_or_caveats": "Early European travel accounts frequently conflated New World peanuts (Arachis hypogaea) with indigenous African Bambara groundnuts (Vigna subterranea) and Kersting's groundnut (Macrotyloma geocarpum), and applied 'pimenta' to both Old World/African peppers and American Capsicum.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Transatlantic slave ships and coastal forts (Elmina, Cape Coast, Ouidah, Luanda) provisioned captives with New World maize and manioc farinha alongside indigenous yams and African rice, though the overall share of African-sourced vs. European-loaded provisions is debated.",
+      "value_or_range": "Phillips' Hannibal (1693–94) loaded maize on Gold Coast before embarking ~700 captives at Ouidah; Dalrymple-Smith & Frankema (2017) estimate local African provisions at ~5% or less of nominal slave purchase value on many 18th-c. voyages",
+      "unit": "captive counts / % of slave purchase value",
+      "sources": [
+        "Carney & Rosomoff (2009), In the Shadow of Slavery (UC Press)",
+        "Miller (1988), Way of Death: Merchant Capitalism and the Angolan Slave Trade (University of Wisconsin Press)",
+        "Dalrymple-Smith & Frankema (2017), 'Slave ship provisioning in the long 18th century,' European Review of Economic History",
+        "Harms (2002), The Diligent; Phillips (1694) Hannibal journal"
+      ],
+      "disagreements_or_caveats": "Significant scholarly disagreement: Carney & Rosomoff (and earlier Eltis) emphasize strong coastal agricultural demand driven by slave-ship provisioning (Gold Coast maize, Bight of Biafra yams, Upper Guinea rice, Angolan manioc), whereas Dalrymple-Smith & Frankema (2017) show that 18th-century European—especially Dutch—ships carried large food stores from Europe to cut coastal turnaround time.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Enslaved Africans and slave-ship provisioning carried indigenous African crops across the Atlantic into American provision grounds ('botanical gardens of the dispossessed'), including African rice (Oryza glaberrima), yams, okra, cowpeas, sesame ('benne'), and ackee (Blighia sapida).",
+      "value_or_range": "Ackee documented in Jamaica by 1778 (specimens taken to England by Capt. William Bligh in 1793); African rice, yams, okra, cowpeas, sesame established across Caribbean, Brazil, and US South",
+      "unit": "calendar years / crop transfer",
+      "sources": [
+        "Carney (2001), Black Rice (Harvard University Press)",
+        "Carney & Rosomoff (2009), In the Shadow of Slavery (UC Press)",
+        "Harris (2011), High on the Hog: A Culinary Journey from Africa to America"
+      ],
+      "disagreements_or_caveats": "While Carney documents Oryza glaberrima's transatlantic transfer and cultivation knowledge, historians debate the relative botanical share of O. glaberrima vs. Asian O. sativa in colonial South Carolina rice exports.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Agronomic comparison of cassava, yam, maize, and pearl millet in West Africa shows cassava's superior caloric yield per hectare, intermittent drought resilience, and marginal-soil tolerance, offset by mandatory cyanogen detoxification.",
+      "value_or_range": "Realized West Africa yields: Cassava 10–15 t/ha (improved 20–40+ t/ha), Yam 8–12 t/ha (Ghana ~18, Nigeria ~8), Maize 1.2–2.5 t/ha, Millet 0.8–1.3 t/ha. Potential daily kcal/ha: Cassava >250,000, Maize ~200,000, Rice ~176,000, Wheat ~110,000. Rainfall: Millet 250–500 mm, Maize 500–900+ mm, Cassava 500–1,500 mm, Yam 800–1,500+ mm.",
+      "unit": "tonnes/ha; kcal/ha/day; mm rainfall/year",
+      "sources": [
+        "FAO (2013), Save and Grow: Cassava — A Guide to Sustainable Production Intensification",
+        "FAO / CGIAR / CIAT yield & agro-ecological datasets",
+        "FAO (1990), Roots, Tubers, Plantains and Bananas in Human Nutrition"
+      ],
+      "disagreements_or_caveats": "The >250,000 kcal/ha/day figure reflects high-input potential rather than typical smallholder West African rainfed yields; fresh cassava (~150–160 kcal/100g) and yam (~100–118 kcal/100g) have higher water content than dry maize (~350–360 kcal/100g) or dry millet (~378–380 kcal/100g).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Bitter cassava contains toxic cyanogenic glycosides (linamarin ~90–95%, lotaustralin ~5–10%), which traditional West African gari processing reduces below the WHO/FAO safe threshold.",
+      "value_or_range": "Sweet cassava <50 mg HCN eq/kg; Bitter cassava 100 to >500–1,000 mg HCN eq/kg; WHO/FAO safe limit <= 10 mg HCN eq/kg (10 ppm); 96h fermentation reduces HCN ~52–57%, full gari processing (peeling, grating, 3–4 day fermentation, pressing, roasting) achieves 90% to >98% total reduction",
+      "unit": "mg HCN equivalent / kg; percentage reduction",
+      "sources": [
+        "FAO / WHO Codex & JECFA standards on cyanogenic glycosides in cassava flour (10 mg/kg limit)",
+        "Food Standards Australia New Zealand (FSANZ) / peer-reviewed gari detoxification studies (UK gov / NIH / MDPI / CGIAR)"
+      ],
+      "disagreements_or_caveats": "Exact cyanogen concentrations vary widely by cultivar, soil, and drought stress; shortcutting fermentation or roasting during famines leaves residual cyanogens linked to Konzo and tropical ataxic neuropathy.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "New World crops remade flagship West African dishes: cassava supplemented yam/plantain in fufu; fermented maize created banku and kenkey; peanuts largely replaced Bambara groundnuts in maafe; and 19th-century tomatoes plus chilies shaped thieboudienne/jollof rice.",
+      "value_or_range": "Fufu (Twi 'fufuo'): pounded yam/plantain/cocoyam -> cassava+plantain (Ghana) or fermented cassava akpu (Nigeria); Kenkey ('kankie' in early European accounts) -> diaspora duckunoo/conkie; Thieboudienne crystallized in 19th-c. Saint-Louis, Senegal -> jollof rice & diaspora Charleston Red Rice / jambalaya",
+      "unit": "culinary lineage / historical period",
+      "sources": [
+        "Osseo-Asare (2005), Food Culture in Sub-Saharan Africa; Osseo-Asare (2015), The Ghana Cookbook",
+        "Harris (1998/2011), The Africa Cookbook & High on the Hog",
+        "Pieter de Marees (1602), Gold Coast maize dough ('kankie') precursors"
+      ],
+      "disagreements_or_caveats": "While oral tradition attributes thieboudienne's crystallization to 19th-century cook Penda Mbaye in Saint-Louis, Senegal, the exact individual attribution is oral history rather than contemporary archival text (`LOW CONFIDENCE` for the named individual Penda Mbaye; `HIGH` for the 19th-century Wolof/Saint-Louis tomato-rice synthesis).",
+      "confidence": "HIGH"
+    }
+  ],
+  "myths_checked": [
+    "MYTH: 'Cassava took over all of West Africa immediately in the 1500s.' — REFUTED. While cassava reached Kongo/Angola by c. 1558 and spread as a famine-reserve there in the 1600s, its spread across West Africa was slow and uneven (Warri c. 1644; Gold/Slave Coasts late 17th–18th c.), and interior West African regions like Lower Niger Igboland resisted replacing yams until the 19th and early 20th centuries—accelerated by returnees, legitimate commerce, and the 1918–1919 influenza labor shock (Alpern 1992; Jones 1959; Ohadike 1981).",
+    "MYTH: 'Tomatoes arrived alongside chilies and maize in the 1500s and immediately defined West African red stews.' — REFUTED. Capsicum chilies and maize spread rapidly in the 16th century, whereas Alpern (1992) finds no reliable evidence for established tomato cultivation in West Africa until the 19th century.",
+    "MYTH: 'Pre-1500 West African cuisines lacked fiery heat spices or groundnut stews.' — REFUTED. Pre-1500 West African cooks used indigenous pungent spices—melegueta pepper (Aframomum melegueta) and West African black pepper/uziza (Piper guineense)—as well as indigenous subterranean legumes like Bambara groundnut (Vigna subterranea) and oilseed egusi long before Capsicum chilies and South American peanuts arrived.",
+    "MYTH: 'Transatlantic slave ships relied almost entirely on African-grown provisions for the Middle Passage.' — DISPUTED / OVERSTATED. While Gold Coast maize, Bight of Biafra yams, Upper Guinea rice, and Angolan manioc farinha were vital, Dalrymple-Smith & Frankema (2017) show that 18th-century European slavers—especially Dutch vessels—loaded substantial provisions in Europe to minimize coastal turnaround time, and local African provisions often represented ~5% or less of nominal slave purchase value."
+  ],
+  "bibliography": [
+    "Alpern, Stanley B. (1992). 'The European Introduction of Crops into West Africa in Precolonial Times.' History in Africa, Vol. 19, pp. 13–43.",
+    "Alpern, Stanley B. (2008). 'Exotic Plants of West Africa: Where They Came From and When.' History in Africa, Vol. 35, pp. 63–102.",
+    "Carney, Judith A. (2001). Black Rice: The African Origins of Rice Cultivation in the Americas. Harvard University Press.",
+    "Carney, Judith A., & Rosomoff, Richard Nicholas (2009). In the Shadow of Slavery: Africa's Botanical Legacy in the Atlantic World. University of California Press.",
+    "Dalrymple-Smith, Angus, & Frankema, Ewout (2017). 'Slave ship provisioning in the long 18th century. A boost to West African commercial agriculture?' European Review of Economic History, Vol. 21, No. 2, pp. 185–235.",
+    "De Marees, Pieter (1602). Beschryvinge ende historische verhael vant Gout Koninckrijck van Gunea (trans. Albert van Dantzig & Adam Jones, 1987, Oxford University Press).",
+    "FAO (2013). Save and Grow: Cassava — A Guide to Sustainable Production Intensification. Food and Agriculture Organization of the United Nations.",
+    "FAO / WHO Codex Alimentarius & JECFA. Standards for cyanogenic glycosides in edible cassava flour (10 mg HCN eq/kg limit).",
+    "Harms, Robert (2002). The Diligent: A Voyage through the Worlds of the Slave Trade. Basic Books.",
+    "Harris, Jessica B. (2011). High on the Hog: A Culinary Journey from Africa to America. Bloomsbury.",
+    "Jones, William O. (1959). Manioc in Africa. Stanford University Press.",
+    "Law, Robin (1991). The Slave Coast of West Africa, 1550–1750. Oxford University Press.",
+    "McCann, James C. (2005). Maize and Grace: Africa's Encounter with a New World Crop, 1500–2000. Harvard University Press.",
+    "Miller, Joseph C. (1988). Way of Death: Merchant Capitalism and the Angolan Slave Trade, 1730–1830. University of Wisconsin Press.",
+    "Miracle, Marvin P. (1966). Maize in Tropical Africa. University of Wisconsin Press.",
+    "National Research Council (1996, 2006). Lost Crops of Africa, Vol. I (Grains) & Vol. II (Vegetables). National Academies Press.",
+    "Ohadike, Don C. (1981). 'The Influenza Pandemic of 1918–19 and the Spread of Cassava Cultivation on the Lower Niger: A Study in Historical Linkages.' Journal of African History, Vol. 22, No. 3, pp. 379–391.",
+    "Osseo-Asare, Fran (2005). Food Culture in Sub-Saharan Africa. Greenwood Press.",
+    "Scarcelli, Nora, et al. (2019). 'Yam genomics supports West Africa as a major cradle of crop domestication.' Science Advances, Vol. 5, No. 5.",
+    "Winchell, Frank, et al. (2017). 'Evidence for Sorghum Domestication in Fourth Millennium BC Eastern Sudan.' Current Anthropology, Vol. 58, No. 5, pp. 673–683."
+  ]
+}

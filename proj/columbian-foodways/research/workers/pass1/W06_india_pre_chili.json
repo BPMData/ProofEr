@@ -1,0 +1,202 @@
+{
+  "id": "W06_india_pre_chili",
+  "angle": "india_before_and_after",
+  "findings": [
+    {
+      "claim": "Pre-1500 Indian heat and pungency relied on indigenous black pepper (Piper nigrum, maricha/kali mirch), long pepper (Piper longum, pippali), fresh and dried ginger (ardraka/shunthi), mustard seeds (sarshapa/rai/sarson), and asafoetida (hing/hingu), with zero Capsicum chili.",
+      "value_or_range": "Pre-1500 CE (Sangam c. 300 BCE–300 CE through Manasollasa c. 1130 CE, Ni'matnama c. 1495–1505 CE, and Mughal Ain-i-Akbari c. 1590 CE)",
+      "unit": "era / primary-text attestation",
+      "sources": [
+        "K.T. Achaya, Indian Food: A Historical Companion (1994) & A Historical Dictionary of Indian Food (1998)",
+        "Someshvara III, Manasollasa (Annabhoga section, c. 1130 CE)",
+        "Norah M. Titley (trans.), The Ni'matnama Manuscript of the Sultans of Mandu (c. 1495–1505 CE; Routledge 2005)",
+        "Abu'l-Fazl, Ain-i-Akbari (c. 1590 CE, Book I, trans. H. Blochmann)"
+      ],
+      "disagreements_or_caveats": "Long pepper (pippali) was frequently more prominent than black pepper in ancient/medieval internal cooking and Ayurvedic dietetics; Ain-i-Akbari (c. 1590) confirms that even late-16th-century northern Mughal imperial kitchens still relied exclusively on black/long pepper and ginger for heat without chilies.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pre-1500 Indian souring agents used in place of tomatoes included tamarind (imli), kokum (Garcinia indica), dried mango (amchur), sour yogurt/curd, pomegranate seeds (anardana), citrus, verjuice, and fermented vinegars.",
+      "value_or_range": "Pre-1500 CE (documented across Sangam texts, Manasollasa c. 1130 CE, Ni'matnama c. 1500 CE, Ain-i-Akbari c. 1590 CE)",
+      "unit": "era / primary-text attestation",
+      "sources": [
+        "K.T. Achaya, Indian Food: A Historical Companion (1994)",
+        "Someshvara III, Manasollasa (Annabhoga, c. 1130 CE)",
+        "Norah M. Titley (trans.), The Ni'matnama Manuscript of the Sultans of Mandu (c. 1500 CE)",
+        "Abu'l-Fazl, Ain-i-Akbari (c. 1590 CE, trans. H. Blochmann)"
+      ],
+      "disagreements_or_caveats": "Regional specialization existed well before European contact: kokum and tamarind dominated peninsular/western dishes, while anardana, verjuice, yogurt, and raw/dried mango anchored northern and Sultanate/Mughal kitchens.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pre-1500 gravy thickeners and binders consisted of ground almonds (badam), white poppy seeds (khuskhus/posto), coconut milk/paste, and pulse flours or pastes such as chickpea flour (besan) and lentils—not cashews, potatoes, or tomatoes.",
+      "value_or_range": "Pre-1500 CE (Manasollasa c. 1130 CE; Ni'matnama c. 1500 CE; Sangam corpus)",
+      "unit": "era / primary-text attestation",
+      "sources": [
+        "K.T. Achaya, Indian Food: A Historical Companion (1994) & A Historical Dictionary of Indian Food (1998)",
+        "Lizzie Collingham, Curry: A Tale of Cooks and Conquerors (2005)",
+        "Someshvara III, Manasollasa (c. 1130 CE)"
+      ],
+      "disagreements_or_caveats": "Opium poppy cultivation and posto seed-paste usage expanded significantly during medieval Indo-Islamic/Mughal periods, whereas coconut and pulse flours (besan, urad/moong pastes) date to antiquity.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pre-potato starchy tubers in Indian cooking included indigenous and long-naturalized elephant foot yam (Amorphophallus paeoniifolius, suran/jimikand), taro (Colocasia esculenta, arbi), and Dioscorea yams (aluka/kanda).",
+      "value_or_range": "Pre-1500 CE (documented in Sanskrit medical/culinary texts including Sushruta Samhita and Manasollasa c. 1130 CE)",
+      "unit": "era / botanical taxa",
+      "sources": [
+        "K.T. Achaya, Indian Food: A Historical Companion (1994) & A Historical Dictionary of Indian Food (1998)",
+        "Someshvara III, Manasollasa (c. 1130 CE)"
+      ],
+      "disagreements_or_caveats": "Sanskrit terms such as aluka originally denoted Dioscorea yams or Colocasia corms before vernacular 'alu' was transferred to the New World potato (Solanum tuberosum) centuries later.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Portuguese capture of Goa established the Estado da Índia maritime hub that mediated Columbian Exchange crops into India.",
+      "value_or_range": "1510",
+      "unit": "CE (year of conquest by Afonso de Albuquerque)",
+      "sources": [
+        "Lizzie Collingham, Curry: A Tale of Cooks and Conquerors (2005)",
+        "K.T. Achaya, Indian Food: A Historical Companion (1994)"
+      ],
+      "disagreements_or_caveats": "Vasco da Gama reached Calicut on the Malabar Coast in 1498; Albuquerque captured Goa from the Bijapur Sultanate in November 1510, making Goa the primary botanical and culinary conduit.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Capsicum chili peppers arrived in India in the 16th century via Portuguese trade, though the exact decade of widespread adoption is debated because Garcia da Orta (1563) and Ain-i-Akbari (c. 1590) omit chilies while Jan Huyghen van Linschoten (1583–1589 in Goa, Itinerario 1595–1596) and Raghunatha's Bhojana Kutuhala (c. 1650) attest them.",
+      "value_or_range": "c. 1530–1600 (widely documented across western/southern India by 1580s–1650)",
+      "unit": "CE date range",
+      "sources": [
+        "Garcia da Orta, Colóquios dos simples e drogas da Índia (Goa, 1563) [negative witness: omits Capsicum]",
+        "Jan Huyghen van Linschoten, Itinerario (1595–1596; Goa residence 1583–1589)",
+        "Raghunatha, Bhojana Kutuhala (c. 1650 CE)",
+        "K.T. Achaya, A Historical Dictionary of Indian Food (1998)"
+      ],
+      "disagreements_or_caveats": "None on post-1500 Portuguese origin; scholarly debate centers on speed of inland penetration before 1580.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "The Kannada song 'Vah vahre menasinakayi' praising chilies ('saviour of the poor') is attributed to Vijayanagara saint-composer Purandara Dasa (1484–1564) and cited by K.T. Achaya as mid-16th-century evidence, but textual/Dasa Sahitya scholars treat it cautiously as a likely later 17th–18th-century oral interpolation.",
+      "value_or_range": "1484–1564 (attributed lifetime) vs. 17th–18th c. (suspected interpolation)",
+      "unit": "CE date range",
+      "sources": [
+        "K.T. Achaya, A Historical Dictionary of Indian Food (1998) & Indian Food: A Historical Companion (1994)",
+        "Haridasa / Dasa Sahitya manuscript scholarship (noting absence of 'menasinakayi' mundiges from earliest palm-leaf anthologies and pseudonymous use of the 'Purandara Vittala' ankita)"
+      ],
+      "disagreements_or_caveats": "Direct scholarly disagreement: Achaya treats the Purandara Dasa reference as plausible mid-1500s popular evidence, whereas critical manuscript editors and botanical chronologists note Garcia da Orta's silence in Goa in 1563 and the oral transmission of Haridasa verses make a 17th–18th-century interpolation equally or more likely.",
+      "confidence": "LOW CONFIDENCE"
+    },
+    {
+      "claim": "Cashew (Anacardium occidentale, from Tupi acaju -> Portuguese caju -> Konkani kaju) was introduced from Brazil to Goa by the Portuguese in the mid-to-late 16th century initially for coastal soil conservation and afforestation.",
+      "value_or_range": "1560–1578",
+      "unit": "CE",
+      "sources": [
+        "Cristóvão da Costa (Acosta), Tractado de las drogas y medicinas de las Indias Orientales (1578)",
+        "K.T. Achaya, Indian Food: A Historical Companion (1994)",
+        "Kerala State / Indian horticultural historical records & Lizzie Collingham (2005)"
+      ],
+      "disagreements_or_caveats": "Important primary-source caveat: Garcia da Orta's 1563 Colóquios discusses 'anacardo' and salted fruit 'achar', which several scholars identify as the indigenous Old World marking nut (Semecarpus anacardium, bhallataka) rather than New World Anacardium occidentale; Cristóvão da Costa (1578) first clearly distinguished the Brazilian cashew in India.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Early 17th-century mentions of 'potatoes' in India (Edward Terry 1617 at Asaf Khan's Ajmer banquet; John Fryer 1672–1681 in Surat/Karnataka) likely referred wholly or partly to sweet potatoes (Ipomoea batatas) or yams; true white potato (Solanum tuberosum) scaled only under British East India Company promotion in the late 18th and 19th centuries.",
+      "value_or_range": "1617–1670s (early ambiguous mentions) -> 1780s–1830s (British cultivation push: Bengal c. 1780–1790s, Simla c. 1828, Nilgiris c. 1830, later Farrukhabad plains)",
+      "unit": "CE",
+      "sources": [
+        "Edward Terry, A Voyage to East-India (1625/1655, observing 1617 banquet)",
+        "John Fryer, A New Account of East-India and Persia (1672–1681 observations)",
+        "K.T. Achaya, A Historical Dictionary of Indian Food (1998)",
+        "Lizzie Collingham, Curry: A Tale of Cooks and Conquerors (2005)"
+      ],
+      "disagreements_or_caveats": "Terminology caveat: the 17th-century English word 'potato' derived from Carib 'batata' (sweet potato), creating enduring ambiguity in Terry and Fryer's accounts. Warren Hastings' 1780 dinner and 1790s EIC seed-distribution/tax-exemption drives in Bengal mark the documented takeoff of Solanum tuberosum.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Tomatoes (Solanum lycopersicum) arrived far later than chilies—appearing in late 18th- to early 19th-century colonial gardens (1801 Nuskha-i Ni'mat Khan as 'vilayati baigan'; Roxburgh's Hortus Bengalensis 1814; Agri-Horticultural Society 1820)—and remained largely for European expatriates until widespread Indian adoption from c. 1860–1880s through the 20th century.",
+      "value_or_range": "c. 1790–1820 (colonial introduction) -> 1860s–20th century (mainstream Indian adoption)",
+      "unit": "CE",
+      "sources": [
+        "William Roxburgh, Hortus Bengalensis (Serampore, 1814)",
+        "George Watt, A Dictionary of the Economic Products of India (1889–1893)",
+        "K.T. Achaya, Indian Food: A Historical Companion (1994)",
+        "Lizzie Collingham, Curry: A Tale of Cooks and Conquerors (2005)"
+      ],
+      "disagreements_or_caveats": "Unlike chilies, tomatoes were not brought as a staple by 16th-century Portuguese Goa; Watt (1889–1893) explicitly noted they were still grown mainly for Europeans in the 19th century, only gradually entering local sour curries in Bengal/Burma before 20th-century pan-Indian spread.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Chilies displaced expensive Malabar black pepper and long pepper through dramatic chemical potency and backyard agronomy: pure capsaicin delivers ~150–160x the Scoville heat of pure piperine, and Capsicum thrives cheaply across diverse Indian climates unlike forest-bound Piper longum or trade-monopolized Piper nigrum.",
+      "value_or_range": "Pure capsaicin 15,000,000–16,000,000 SHU vs. pure piperine ~100,000 SHU",
+      "unit": "Scoville Heat Units (SHU)",
+      "sources": [
+        "Lizzie Collingham, Curry: A Tale of Cooks and Conquerors (2005)",
+        "K.T. Achaya, Indian Food: A Historical Companion (1994)",
+        "Pushpesh Pant (commentary on culinary dynamism and pippali displacement)",
+        "Standard pharmacological/Scoville pungency reference values for capsaicin vs. piperine"
+      ],
+      "disagreements_or_caveats": "Black pepper remained prized as a spice and export commodity, whereas long pepper (pippali) was almost completely displaced from everyday kitchens into Ayurvedic pharmacology.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Goan vindaloo evolved from Portuguese sailors' preserved pork dish carne de vinha d'alhos ('meat in wine-vinegar and garlic'), localized in Goa with coconut toddy vinegar and Kashmiri/Goan chilies.",
+      "value_or_range": "Post-1510 Goan-Portuguese synthesis",
+      "unit": "era / culinary lineage",
+      "sources": [
+        "Lizzie Collingham, Curry: A Tale of Cooks and Conquerors (2005)",
+        "K.T. Achaya, Indian Food: A Historical Companion (1994)"
+      ],
+      "disagreements_or_caveats": "Collingham highlights coconut toddy vinegar substituting for scarce European wine vinegar, though some historians note indigenous cane/palm vinegars predated the Portuguese. Modern association of 'vindaloo' with potato (aloo) and extreme capsaicin heat is a 20th-century British curry-house misconception; traditional Goan vindaloo contains no potatoes and balances sourness and garlic.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "The modern potato-and-pea samosa evolved from the medieval Middle Eastern/Central Asian sanbusak/sanbosag introduced under the Delhi Sultanate as a royal ghee-fried pastry stuffed with minced meat, onions, spices, almonds, and pistachios.",
+      "value_or_range": "c. 1300 CE (Amir Khusrau) / 1334 CE (Ibn Battuta) / c. 1500 CE (Ni'matnama) -> 19th–20th c. (potato filling)",
+      "unit": "CE",
+      "sources": [
+        "Amir Khusrau (c. 1300 CE) & Ibn Battuta (Rihla, 1334 Delhi court of Muhammad bin Tughluq)",
+        "Norah M. Titley (trans.), The Ni'matnama Manuscript of the Sultans of Mandu (c. 1500 CE)",
+        "K.T. Achaya, Indian Food: A Historical Companion (1994) & Lizzie Collingham (2005)"
+      ],
+      "disagreements_or_caveats": "Exact decade when potato replaced keema in street samosas is not pinpointed in a single primary source, but necessarily postdates late-18th/19th-century potato expansion into northern Indian plains.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "The ubiquitous tomato-onion-cashew/cream base gravy and restaurant versions of aloo gobi and dum aloo are 20th-century commercial standardizations combining Mughal nut/dairy richness with post-Columbian potatoes and tomatoes.",
+      "value_or_range": "Mid-to-late 20th century (post-Partition Delhi dhabas & global curry-house standardization)",
+      "unit": "era / culinary shift",
+      "sources": [
+        "Lizzie Collingham, Curry: A Tale of Cooks and Conquerors (2005)",
+        "K.T. Achaya, Indian Food: A Historical Companion (1994)",
+        "Pushpesh Pant (on dynamic reinvention of modern Indian restaurant classics)"
+      ],
+      "disagreements_or_caveats": "Traditional home-style aloo gobi is a dry/semi-dry steamed sabzi without tomato puree, and traditional Kashmiri dum aloo uses yogurt and fennel/ginger spices rather than onion-tomato-garlic restaurant gravies.",
+      "confidence": "HIGH"
+    }
+  ],
+  "myths_checked": [
+    "MYTH: 'Indian curries were always fiery red with chilies and built on tomato-potato bases.' FALSE — Before 1500 CE, Indian heat came from black pepper (maricha), long pepper (pippali), ginger, and mustard; sourness came from tamarind, kokum, amchur, yogurt, and anardana; starch came from suran, arbi, and Dioscorea yams; thickeners were coconut, almonds, poppy seeds, and besan. Chilies arrived in the 16th c., potatoes scaled in the late 18th–19th c., and tomatoes only entered mainstream Indian cooking in the late 19th–20th c.",
+    "MYTH: 'The word curry was purely invented by the British with no pre-Portuguese Indian root.' NUANCED / PARTIALLY FALSE — The Dravidian root kari (கறி) predates Portuguese arrival by well over a millennium, appearing in classical Tamil Sangam literature (c. 300 BCE–300 CE) meaning black pepper or a pepper-spiced dish/relish eaten with rice. Portuguese chroniclers (Gaspar Correia; Garcia da Orta, 1563) adapted kari/karil into 'caril', which the British later anglicized ('currey' in the 1598 Linschoten translation; Hannah Glasse's 1747 cookbook) and flattened into a colonial umbrella term for all spiced South Asian sauces (Yule & Burnell, Hobson-Jobson, 1886).",
+    "MYTH: 'Vindaloo gets its name and ingredients from potatoes (aloo).' FALSE — 'Vindaloo' derives from Portuguese 'carne de vinha d'alhos' (meat in wine-vinegar and garlic); authentic Goan pork vindaloo contains no potatoes, and adding potatoes is a modern restaurant/British curry-house folk-etymological invention.",
+    "MYTH: 'Purandara Dasa's Kannada song proves chilies were ubiquitous across inland South India before 1550.' LOW CONFIDENCE / CONTESTED — While cited by K.T. Achaya, Dasa Sahitya textual scholars note oral-tradition Haridasa songs carrying the 'Purandara Vittala' signature often include 17th–18th-century interpolations, and Garcia da Orta's 1563 Goa treatise omits Capsicum entirely."
+  ],
+  "bibliography": [
+    "Achaya, K.T. (1994). Indian Food: A Historical Companion. Oxford University Press.",
+    "Achaya, K.T. (1998). A Historical Dictionary of Indian Food. Oxford University Press.",
+    "Collingham, Lizzie (2005). Curry: A Tale of Cooks and Conquerors. Chatto & Windus / Oxford University Press.",
+    "Someshvara III (c. 1130 CE). Manasollasa (Abhilashitartha Chintamani), Annabhoga section.",
+    "Titley, Norah M. (trans.) (2005). The Ni'matnama Manuscript of the Sultans of Mandu: The Sultan's Book of Delights (c. 1495–1505 CE). Routledge.",
+    "Abu'l-Fazl ibn Mubarak (c. 1590 CE). Ain-i-Akbari, Vol. I (trans. H. Blochmann, 1873).",
+    "Orta, Garcia da (1563). Colóquios dos simples e drogas e cousas medicinais da Índia. Goa.",
+    "Costa, Cristóvão da [Acosta] (1578). Tractado de las drogas y medicinas de las Indias Orientales. Burgos.",
+    "Linschoten, Jan Huyghen van (1595–1596; English trans. 1598). Itinerario: Voyage ofte schipvaert naer Oost ofte Portugaels Indien.",
+    "Terry, Edward (1625/1655). A Voyage to East-India.",
+    "Fryer, John (1698; travels 1672–1681). A New Account of East-India and Persia.",
+    "Raghunatha Suri (c. 1650 CE). Bhojana Kutuhala.",
+    "Basavaraja of Keladi (c. 1709 CE). Sivatattvaratnakara.",
+    "Roxburgh, William (1814). Hortus Bengalensis. Serampore.",
+    "Watt, George (1889–1893). A Dictionary of the Economic Products of India. Government of India.",
+    "Yule, Henry & Burnell, Arthur Coke (1886). Hobson-Jobson: A Glossary of Colloquial Anglo-Indian Words and Phrases.",
+    "Glasse, Hannah (1747). The Art of Cookery Made Plain and Easy. London.",
+    "Ibn Battuta (1334 observations / Rihla) & Amir Khusrau (c. 1300 CE) on Delhi Sultanate sambusak."
+  ]
+}

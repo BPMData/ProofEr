@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dense Section Proof (Option A) — Thailand Before the Chili Pepper</title>
+<style>
+  :root {
+    --paper: #F5EFE2;
+    --paper-deep: #EAE0CC;
+    --ink: #162328;
+    --ink-muted: #3A484E;
+    --vermilion: #99241D;
+    --teal: #1D5A62;
+    --brass: #7A5200;
+    --rule: #C8BCA4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1280px;
+    height: 860px;
+    overflow: hidden;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    padding: 26px 44px;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    gap: 18px;
+  }
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 10px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .section-tag {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--vermilion);
+  }
+  .myth-pill {
+    font-size: 11.5px;
+    font-weight: 700;
+    background: var(--ink);
+    color: #FFF4D8;
+    padding: 4px 10px;
+    letter-spacing: 0.04em;
+  }
+  .question-head {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 28px;
+    align-items: end;
+  }
+  h2 { font-size: 40px; line-height: 1.07; font-weight: 700; color: var(--ink); }
+  h2 em { color: var(--vermilion); font-style: italic; }
+  .intro-copy {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14.5px;
+    line-height: 1.48;
+    color: var(--ink-muted);
+  }
+  .main-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 26px;
+    min-height: 0;
+  }
+  .panel {
+    background: #FBF7EE;
+    border: 1.5px solid var(--ink);
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .panel-label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 8px;
+  }
+  .chart-title { font-size: 21px; font-weight: 700; margin-bottom: 4px; }
+  .chart-sub {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    margin-bottom: 14px;
+  }
+  .bar-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 185px 1fr;
+    gap: 12px;
+    align-items: center;
+  }
+  .bar-lbl strong { display: block; font-size: 13px; color: var(--ink); }
+  .bar-lbl span { font-size: 11.5px; color: var(--ink-muted); }
+  .track {
+    background: var(--paper-deep);
+    height: 26px;
+    position: relative;
+    border-left: 2px solid var(--ink);
+  }
+  .fill { height: 100%; display: flex; align-items: center; }
+  .range-band {
+    position: absolute;
+    top: 4px;
+    height: 18px;
+    border: 1.5px dashed var(--brass);
+    background: repeating-linear-gradient(45deg, rgba(122,82,0,0.25), rgba(122,82,0,0.25) 3px, transparent 3px, transparent 6px);
+  }
+  .val-tag { font-size: 12px; font-weight: 700; margin-left: 8px; white-space: nowrap; }
+  .zoom-box {
+    margin-top: 10px;
+    padding: 10px 12px;
+    background: var(--paper);
+    border: 1px dashed var(--rule);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--ink-muted);
+  }
+  .hijack-box {
+    border-left: 4px solid var(--vermilion);
+    background: var(--paper-deep);
+    padding: 12px 14px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .hijack-box h4 {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--vermilion);
+    margin-bottom: 4px;
+  }
+  .hijack-box p { font-size: 13px; line-height: 1.42; color: var(--ink); }
+  .right-stack { display: flex; flex-direction: column; gap: 16px; }
+  .pre-chili-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    margin-top: 8px;
+  }
+  .spice-item { border-top: 1px solid var(--rule); padding-top: 6px; font-size: 12.5px; line-height: 1.35; }
+  .spice-item strong { color: var(--ink); }
+  .som-tam-box {
+    background: #FBF7EE;
+    border: 1.5px solid var(--ink);
+    border-top: 5px solid var(--vermilion);
+    padding: 16px 18px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .nw-chips {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 10px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .chip { background: var(--paper); border: 1px solid var(--vermilion); padding: 7px 10px; font-size: 12.5px; }
+  .chip strong { color: var(--vermilion); display: block; }
+  .myth-banner {
+    background: var(--ink);
+    color: #FFF4D8;
+    padding: 8px 12px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px;
+    line-height: 1.38;
+  }
+  footer {
+    border-top: 1px solid var(--rule);
+    padding-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 11px;
+    color: var(--ink-muted);
+  }
+</style>
+</head>
+<body>
+  <div class="top-bar">
+    <span class="section-tag">Spotlight 5 · Dense Section Proof (Option A System)</span>
+    <span class="myth-pill">MYTH CHECKED · "THAI FOOD WASN'T SPICY BEFORE CHILIES"</span>
+  </div>
+
+  <section class="question-head">
+    <h2>What did <em>Thai food</em> taste like before the chili pepper?</h2>
+    <p class="intro-copy">
+      Sukhothai and early Ayutthaya kitchens already ran on sharp heat, sour tamarind, and fermented-fish umami; <em>Capsicum</em> simply delivered ~160× the punch per gram and hijacked the Thai word for pepper.
+    </p>
+  </section>
+
+  <div class="main-grid">
+    <div class="panel">
+      <div>
+        <div class="panel-label">Chemical Heat Scale · Zero-Baseline Comparison</div>
+        <div class="chart-title">Pure Capsaicin vs. Old World Heat Compounds</div>
+        <div class="chart-sub">Scoville Heat Units (SHU): a dilution scale originally measuring how much sugar water masks a compound’s burn.</div>
+
+        <div class="bar-group">
+          <div class="bar-row">
+            <div class="bar-lbl"><strong>Capsaicin</strong><span>New World chili (<em>Capsicum</em>)</span></div>
+            <div class="track">
+              <div class="fill" style="width: 100%; background: var(--vermilion);">
+                <span class="val-tag" style="color:#FFFFFF;">16,000,000 SHU</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-lbl"><strong>Piperine (range)</strong><span>Black &amp; long pepper</span></div>
+            <div class="track">
+              <div class="fill" style="width: 0.625%; min-width: 3px; background: var(--brass);"></div>
+              <div class="range-band" style="left: 0.625%; width: 0.625%; min-width: 4px;" title="100k–200k SHU range"></div>
+              <span class="val-tag" style="position:absolute; left:14px; top:5px; color:var(--ink);">~100,000–200,000 SHU (dashed band = range)</span>
+            </div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-lbl"><strong>[6]-Shogaol</strong><span>Dried ginger (<em>khing</em>)</span></div>
+            <div class="track">
+              <div class="fill" style="width: 0.94%; min-width: 4px; background: var(--teal);"></div>
+              <span class="val-tag" style="position:absolute; left:12px; top:5px; color:var(--ink);">150,000 SHU (0.94% of capsaicin)</span>
+            </div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-lbl"><strong>[6]-Gingerol</strong><span>Fresh ginger</span></div>
+            <div class="track">
+              <div class="fill" style="width: 0.38%; min-width: 3px; background: #3A484E;"></div>
+              <span class="val-tag" style="position:absolute; left:10px; top:5px; color:var(--ink);">60,570 SHU (0.38% of capsaicin)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="zoom-box">
+          <strong>Unit &amp; fairness note:</strong> All bars start at 0 SHU. Whole peppercorns hold ~2–9% piperine in <em>P. nigrum</em> (and ~0.3–2% in <em>P. longum</em>), while West African grains of paradise (<em>6-paradol</em>) lack a peer-reviewed SHU score (TRPV1 EC<sub>50</sub> ≈ 0.7 µM vs. 0.2 µM for shogaol).
+        </div>
+      </div>
+
+      <div class="hijack-box">
+        <h4>The Linguistic Hijack: <em>Phrik</em> vs. <em>Phrik Thai</em></h4>
+        <p>
+          Originally, <strong><em>phrik</em></strong> meant peppercorn (from Mon-Khmer <em>mrek</em> / Sanskrit <em>marica</em>). Once American chilies eclipsed native peppercorns, <em>Capsicum</em> dropped its "foreign" tag and claimed <strong><em>phrik</em></strong> outright—forcing original black pepper to become <strong><em>phrik thai</em></strong> ("Thai pepper").
+        </p>
+      </div>
+    </div>
+
+    <div class="right-stack">
+      <div class="panel" style="padding:15px 18px;">
+        <div class="panel-label">Pre-1516 Siamese Heat &amp; Flavor Architecture</div>
+        <div class="pre-chili-grid">
+          <div class="spice-item"><strong>Black &amp; Long Pepper</strong> (<em>phrik thai</em> &amp; <em>dipli</em>): core warming heat in pastes &amp; <em>kaeng liang</em>.</div>
+          <div class="spice-item"><strong>Galangal, Ginger &amp; <em>Krachai</em></strong>: sharp rhizome bite still central in curries.</div>
+          <div class="spice-item"><strong>Northern <em>Makwaen</em></strong> (<em>Zanthoxylum</em>): citrus-numbing prickly ash cousin of Sichuan pepper.</div>
+          <div class="spice-item"><strong>Sour &amp; Umami Base</strong>: tamarind, lime, <em>makrut</em>, <em>pla ra</em>, <em>nam pla</em> &amp; <em>kapi</em> (1691 La Loubère).</div>
+        </div>
+      </div>
+
+      <div class="som-tam-box">
+        <div>
+          <div class="panel-label" style="color:var(--vermilion);">Case Study · 4 New World Crops in One Salad</div>
+          <div class="chart-title">Why <em>Som Tam Thai</em> Couldn’t Exist Before 1492</div>
+          <div class="nw-chips">
+            <div class="chip"><strong>Green Papaya</strong><em>Carica papaya</em> · Mesoamerica</div>
+            <div class="chip"><strong>Chili Pepper</strong><em>Capsicum</em> · Meso/S. America</div>
+            <div class="chip"><strong>Tomato</strong><em>S. lycopersicum</em> · Andes/Mesoamerica</div>
+            <div class="chip"><strong>Roasted Peanut</strong><em>Arachis hypogaea</em> · Bolivia/NW Arg.</div>
+          </div>
+        </div>
+        <div class="myth-banner">
+          <strong>MYTH CHECKED:</strong> Only mortar-pounding sour local fruits (<em>tam som</em>) is ancient; green papaya salad is absent from Rama II (c. 1800) and early Bangkok cookbooks (1890, 1908) and boomed in Bangkok after the 1955–1957 Mittraphap Highway.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>Sources: Todd et al. (1977); Narasimhan &amp; Govindarajan (1978); Govindarajan (1979); Riera et al. (2009); La Loubère (1691); Reid (1988); Thompson (2002); Punyaratabandhu (2014, 2017); Wongthes.</span>
+    <span>Explicit Siam chili-paste record: Pallegoix (1854).</span>
+  </footer>
+</body>
+</html>

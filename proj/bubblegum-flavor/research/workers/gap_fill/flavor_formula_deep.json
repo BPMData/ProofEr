@@ -1,0 +1,180 @@
+{
+  "angle": "Published bubblegum flavor concentrate formulations (% weight), FEMA/Fenaroli chewing-gum ppm discrepancy resolution (ethyl acetate and furaneol), historical 1920s-1930s vs modern synthetic aroma chemistry, and official brand ingredient lists.",
+  "bibliography": [
+    "Appel, L. (1982). Cosmetics, Fragrances and Flavors, p. 339 (Novox, Inc.), archived on The Good Scents Company & Perflavory.",
+    "Burdock, G.A. (ed.). Fenaroli's Handbook of Flavor Ingredients (5th/6th ed.), as cited in Taiwan Health Promotion Administration (hpa.gov.tw) & HSDB.",
+    "Hall, R.L. & Oser, B.L. (1965). Recent Progress in the Consideration of Flavoring Ingredients Under the Food Additives Amendment. III. GRAS Substances. Food Technology 19(2):151-197 (femaflavor.org).",
+    "Flavor and Extract Manufacturers Association (FEMA). FEMA Flavor Ingredient Library & Updated GRAS Use-Level Tables for FEMA 2414 and FEMA 3174 (femaflavor.org).",
+    "Joint FAO/WHO Expert Committee on Food Additives (JECFA). Safety evaluations of Ethyl Acetate (JECFA No. 27, 46th meeting) and 4-Hydroxy-2,5-dimethyl-3(2H)-furanone (JECFA No. 1446, 63rd meeting) (who.int / fao.org / inchem.org).",
+    "US Patent 7,022,352 B2 (2006, Wm. Wrigley Jr. Co.) - Encapsulated flavors and chewing gum using same.",
+    "US Patent 7,361,376 B2 (2008, Givaudan) - Alkyldienamides exhibiting taste and sensory effect in flavor compositions (Example 5).",
+    "US Patent 5,334,397 A (1994, Wm. Wrigley Jr. Co.) - Bubble gum formulation.",
+    "US Patent 3,499,769 A (1970) - Processes for producing strawberry flavor compositions and products (Example II).",
+    "The Perfumer's Apprentice (TPA). Preliminary GC/MS Component Lists & SDS for Bubblegum Flavor and Bubblegum (Fruity) (perfumersapprentice.com).",
+    "The Good Scents Company (TGSC). Monographs for Ethyl Acetate (CAS 141-78-6) and 4-Hydroxy-2,5-dimethyl-3(2H)-furanone (CAS 3658-77-3) (thegoodscentscompany.com).",
+    "Hendrickson, R. (1976). The Great American Chewing Gum Book; Redclift, M. (2004). Chewing Gum: The Fortunes of Taste; Walter Diemer 1998 obituaries (LA Times / NYT).",
+    "Bennett, H. (ed., 1933+). The Chemical Formulary.",
+    "Tootsie Roll Industries (tootsie.com) - Dubble Bubble Original Twist & Dubble Bubble Sugar Free official ingredient statements.",
+    "Bazooka Candy Brands (bazookajoe.com) - Bazooka Original Bubble Gum official ingredient statement.",
+    "Mars Wrigley (hubbabubba.com / extragum.com) - Hubba Bubba Original & Extra Classic Bubble Gum Sugar Free official ingredient statements.",
+    "USDA FoodData Central (fdc.nal.usda.gov) - Branded Foods database search for bubble gum & gum base entries."
+  ],
+  "findings": [
+    {
+      "claim": "Major flavor textbooks (Fenaroli, Heath, Reineccius, Ashurst, Ziegler) do not publish a canonical classic American pink bubblegum master formula; proprietary brand concentrates remain trade secrets.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Trade-secret status confirmed across US5334397A, historical accounts of 1928 Dubble Bubble, and textbook surveys.",
+      "sources": [
+        "Fenaroli's Handbook of Flavor Ingredients",
+        "Heath Source Book of Flavors",
+        "Reineccius Flavor Chemistry and Technology",
+        "US5334397A"
+      ],
+      "unit": "qualitative",
+      "value_or_range": "Undisclosed trade secret in textbooks/patents"
+    },
+    {
+      "claim": "Published Wrigley mixed-fruit chewing gum flavor concentrate (volatile oil blend prior to encapsulation) uses ethyl butyrate, isoamyl acetate, orange oil, and lemon oil.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Model mixed-fruit ester blend without methyl salicylate or spice oils; total flavor loading in finished bubble gum per US5334397A is 0.1-15.0 wt% (preferred 0.5-2.5 wt%).",
+      "sources": [
+        "US Patent 7,022,352 B2 (Wrigley, 2006)",
+        "US Patent Application 2007/0231424 A1"
+      ],
+      "unit": "wt% inside flavor blend",
+      "value_or_range": "Ethyl butyrate 50%, Isoamyl acetate 25%, Orange oil 15%, Lemon oil 10%"
+    },
+    {
+      "claim": "Published Tutti-Frutti gum/confectionery flavor concentrate (Appel 1982) uses citrus oils, aliphatic esters, vanillin, and propylene glycol.",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Single textbook source (L. Appel, 1982, p. 339), though archived identically across TGSC and Perflavory. TGSC also misattributes this table to Firmenich patent US3993604A, which covers alicyclic perfumery compounds.",
+      "sources": [
+        "Louis Appel (1982), Cosmetics, Fragrances and Flavors, p. 339",
+        "The Good Scents Company / Perflavory archives"
+      ],
+      "unit": "% weight (parts per 1,000)",
+      "value_or_range": "Lemon oil 25.0%, Orange oil terpenes 24.0%, Ethyl butyrate 15.0%, Isoamyl acetate 15.0%, Propylene glycol 7.5%, Orange oil 5.0%, Isoamyl butyrate 3.5%, Vanillin 2.5%, Citral 1.5%, Allyl caproate 1.0%"
+    },
+    {
+      "claim": "Classic bubblegum flavor blend defined qualitatively in patent literature combines citrus, banana ester, clove spice, pineapple ester, and wintergreen.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "US7361376B2 Example 5 specifies 5 parts by weight of this blend per 100 parts vehicle without sub-component % breakdown.",
+      "sources": [
+        "US Patent 7,361,376 B2 (Givaudan, 2008, Example 5)",
+        "US Patent 5,334,397 A"
+      ],
+      "unit": "qualitative blend + dosage",
+      "value_or_range": "Orange oil + amyl acetate + clove bud oil + ethyl butyrate + methyl salicylate (5 parts per 100 parts vehicle)"
+    },
+    {
+      "claim": "Commercial Bubblegum Flavor concentrate GC-MS component disclosure (Perfumer's Apprentice / TPA) showing classic wintergreen-ester-lactone balance in propylene glycol carrier.",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "Single commercial manufacturer preliminary GC-MS approximation in broad SDS/component bands; Bubblegum (Fruity) differs mainly in lower carrier band (>=50-<75% PG on component list, 70-80% on SDS).",
+      "sources": [
+        "The Perfumer's Apprentice Component List & SDS (perfumersapprentice.com)"
+      ],
+      "unit": "wt% band in concentrate",
+      "value_or_range": "Propylene glycol >=75-<100%; Water >=5-<10%; gamma-Undecalactone >=1-<5%; Ethyl nonanoate >=1-<5%; Isoamyl acetate >=1-<5%; Methyl salicylate >=1-<5%; Ethyl butyrate >=1-<5%; Isobutyl acetate >=0.5-<1%"
+    },
+    {
+      "claim": "Modern berry/strawberry flavor concentrate model (patent Example II) demonstrating shift to glycidates and butyrate/pentenoic acid notes used in modern fruity accords.",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Explicitly a strawberry flavor concentrate rather than labeled 'bubblegum'; modern berry bubblegum adds furaneol, lactones, and raspberry ketone per flavorist literature (Wright, Mosciano) without a single published standard % recipe.",
+      "sources": [
+        "US Patent 3,499,769 A (Example II)",
+        "Wright, Flavor Creation; Perfumer & Flavorist"
+      ],
+      "unit": "wt% in flavor concentrate",
+      "value_or_range": "Isoamyl butyrate 40.57%, Ethyl butyrate 26.20%, Isoamyl acetate 12.25%, Ethyl acetate 9.58%, 2-Methyl-2-pentenoic acid 4.90%, Ethyl methylphenylglycidate 2.88%, Vanillin 2.66%, Naphthyl ethyl ether 0.96%"
+    },
+    {
+      "claim": "Resolution of Ethyl Acetate (FEMA 2414) chewing-gum ppm discrepancy (50 vs 2,302 ppm): 50 ppm is NOT a FEMA chewing-gum level; values diverge across survey eras and flavor-vs-solvent roles.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "In Hall & Oser (1965) FEMA GRAS 3, '50' is the alphabetical item number (2414. 50. ETHYL ACETATE) and 50 ppm is the Alcoholic Beverages maximum, while Chewing Gum is 1,400 ppm. Later FEMA/NAS surveys report 2,302 ppm (Fenaroli/Burdock, HSDB) and 1,190 ppm usual / 10,000 ppm max (TGSC/FEMA Library), reflecting dual use as a volatile flavor ester and gum-base extraction/carrier solvent.",
+      "sources": [
+        "Hall & Oser (1965), Food Technol. 19(2):151-197 (femaflavor.org)",
+        "Fenaroli's Handbook of Flavor Ingredients (Burdock ed., via hpa.gov.tw / HSDB)",
+        "The Good Scents Company / FEMA Flavor Library",
+        "JECFA No. 27 (who.int)"
+      ],
+      "unit": "ppm (mg/kg) in food category",
+      "value_or_range": "50 ppm (GRAS 3 Alcoholic Beverages / item #50); 1,400 ppm (GRAS 3 Chewing Gum); 2,302 ppm (Fenaroli max Chewing Gum); 1,190 usual / 10,000 max ppm (updated FEMA/TGSC Chewing Gum)"
+    },
+    {
+      "claim": "Resolution of Furaneol (FEMA 3174) chewing-gum ppm discrepancy (28 vs 1,000 ppm): values vary between FEMA updated survey tables, Fenaroli/TGSC max ceilings, and misread citation/other-category averages.",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Updated FEMA Table 3 lists Chewing Gum at 75 ppm usual / 150 ppm max, whereas Fenaroli/TGSC lists 100 ppm usual / 1,000 ppm max (high loading compensates for hydrophobic gum-base retention). '28' was not found as a verified FEMA/TGSC chewing-gum value for FEMA 3174; Oser & Ford (1974) is published in Food Technol. vol. 28(9):76, and ~28.5 ppm appears in Fenaroli for beverages/other compounds.",
+      "sources": [
+        "FEMA Flavor Library / GRAS Table 3 (femaflavor.org)",
+        "The Good Scents Company / Fenaroli's Handbook (thegoodscentscompany.com)",
+        "JECFA No. 1446 (63rd meeting, who.int / fao.org)"
+      ],
+      "unit": "ppm (mg/kg)",
+      "value_or_range": "75 usual / 150 max ppm (FEMA Table 3 Chewing Gum); 100 usual / 1,000 max ppm (TGSC/Fenaroli Chewing Gum); 28 not verified for chewing gum (matches Food Technol. vol. 28 citation or non-gum ~28.5 ppm)"
+    },
+    {
+      "claim": "Early 1920s-1930s bubblegum relied on natural essential oils + simple fruit esters to mask bitter chicle/latex bases, while Diemer's 1928 Dubble Bubble innovation was polymeric/elastic rather than a disclosed flavor formula.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Exact 1928 Dubble Bubble flavor proportions were never published (trade secret); 1930s formularies (Bennett's Chemical Formulary) document essential oils (wintergreen, clove, cinnamon/cassia, orange, lemon) + simple esters (isoamyl acetate, ethyl butyrate) as standard gum-masking practice, whereas modern gums add synthetic nature-identical lactones, glycidates, and furanones.",
+      "sources": [
+        "Hendrickson (1976); Redclift (2004)",
+        "Walter Diemer 1998 obituaries (LA Times / NYT)",
+        "Bennett (1933+), The Chemical Formulary",
+        "US7361376B2 & TPA disclosures"
+      ],
+      "unit": "qualitative historical transition",
+      "value_or_range": "1920s-1930s: natural essential oils + simple esters (Dubble Bubble 1928 formula secret); Modern: synthetic nature-identical esters/lactones/glycidates/furanones"
+    },
+    {
+      "claim": "Official ingredient list: Dubble Bubble Original Twist (Tootsie Roll Industries).",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Not listed directly as a branded entry on fdc.nal.usda.gov; verified via official manufacturer site. 'Gum Base' is declared as a collective FDA term.",
+      "sources": [
+        "Tootsie Roll Industries (tootsie.com)",
+        "USDA FoodData Central (fdc.nal.usda.gov)"
+      ],
+      "unit": "ingredient declaration order",
+      "value_or_range": "Sugar, Dextrose, Corn Syrup, Gum Base, Artificial and Natural Flavors, Artificial Colors (FD&C Red 40 Lake, Red 40), Corn Starch, BHT (to maintain freshness)"
+    },
+    {
+      "claim": "Official ingredient list: Bazooka Original Bubble Gum (Bazooka Candy Brands).",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Not listed directly as a branded entry on fdc.nal.usda.gov; verified via official brand site and retail label data.",
+      "sources": [
+        "Bazooka Candy Brands (bazookajoe.com)",
+        "Retail nutrition label disclosures"
+      ],
+      "unit": "ingredient declaration order",
+      "value_or_range": "Sugar, Gum Base, Glucose Syrup, <=2% of: Natural & Artificial Flavor, Glycerine, Citric Acid, Soy Lecithin, BHT (to maintain freshness), Red 40 Lake"
+    },
+    {
+      "claim": "Official ingredient list: Hubba Bubba Original (Max / Bubble Gum Tape, Mars Wrigley).",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Original Hubba Bubba contains both sugar/corn syrup AND high-intensity sweeteners (Acesulfame K, Aspartame); Bubble Gum Tape also includes Corn Starch. Not indexed as branded entry on fdc.nal.usda.gov.",
+      "sources": [
+        "Mars Wrigley / Hubba Bubba (hubbabubba.com)",
+        "Mars Foodservices"
+      ],
+      "unit": "ingredient declaration order",
+      "value_or_range": "Sugar, Gum Base, Corn Syrup; <2% of: Glycerol/Glycerin, (Corn Starch in Tape), Natural and Artificial Flavors, Soy Lecithin, Acesulfame K, Aspartame, Colors (Red 40, Red 40 Lake), BHT"
+    },
+    {
+      "claim": "Official ingredient lists: Sugar-free bubblegums (Dubble Bubble Sugar Free and Extra Classic Bubble Gum Sugar Free).",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Sugar and corn syrup are replaced by polyols (sorbitol, mannitol, +/- HSH) plus intense sweeteners (aspartame, acesulfame K, +/- sucralose); minor emulsifier/color differences exist across Dubble Bubble Sugar Free batches (sunflower vs soy lecithin; Red 40 vs Red 3).",
+      "sources": [
+        "Tootsie Roll Industries (tootsie.com)",
+        "Mars Wrigley / Extra (extragum.com)"
+      ],
+      "unit": "ingredient declaration order",
+      "value_or_range": "Dubble Bubble SF: Sorbitol, Gum Base, Glycerol, Artificial and Natural Flavors, Sunflower Lecithin, Mannitol, Aspartame, Acesulfame K, Carnauba Wax, Red 40 Lake/Red 40, BHT. Extra Classic Bubble Gum SF: Sorbitol, Gum Base, Glycerol, Natural & Artificial Flavors, <2% HSH, Soy Lecithin, Aspartame, Mannitol, Acesulfame K, Red 40/Red 40 Lake/Yellow 6, Sucralose, BHT"
+    }
+  ],
+  "id": "flavor_formula_deep",
+  "myths_checked": [
+    "Myth: Fenaroli/FEMA explicitly lists 50 ppm as a chewing-gum use level for ethyl acetate. Reality: In Hall & Oser (1965) GRAS 3, '50' is the alphabetical item number (2414. 50. ETHYL ACETATE) and 50 ppm is the Alcoholic Beverages level, whereas Chewing Gum was 1,400 ppm in 1965 and rises to 2,302 ppm (Fenaroli/Burdock) or 1,190 usual / 10,000 max ppm (updated FEMA/TGSC) due to solvent/gum-base applications.",
+    "Myth: Walter Diemer's 1928 Dubble Bubble flavor formula is published in textbooks or patents. Reality: Diemer's breakthrough was the elastic, non-sticky gum base (colored pink incidentally due to dye availability), and the exact 1928 flavor formula remains an undisclosed trade secret.",
+    "Myth: Original sugar-sweetened Hubba Bubba contains only sugar and corn syrup as sweeteners. Reality: Official Mars Wrigley ingredient statements list Acesulfame K and Aspartame (<2%) alongside Sugar and Corn Syrup.",
+    "Myth: TGSC 'Tutti Frutti' 1,000-part formula (250 lemon oil, 240 orange oil terpenes, 150 ethyl butyrate, 150 isoamyl acetate) originated in Firmenich patent US3993604A. Reality: US3993604A covers alicyclic perfumery compounds; the 1,000-part formula is from Louis Appel (1982), Cosmetics, Fragrances and Flavors, p. 339."
+  ]
+}

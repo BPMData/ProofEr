@@ -1,0 +1,91 @@
+{
+  "angle": "Primary verification of 1928 batch size, $1.5M sales claim, 1929 chicle imports, and Mathews 2009 tree mortality",
+  "bibliography": [
+    "Goodnough, Abby. \"W.E. Diemer, Bubble Gum Inventor, Dies at 93.\" The New York Times, January 12, 1998.",
+    "\"Walter E. Diemer: Bubble Gum Inventor.\" The Washington Post, January 11, 1998.",
+    "\"Walter E. Diemer\" obituary. Los Angeles Times, January 13, 1998.",
+    "Hendrickson, Robert. The Great American Chewing Gum Book. Radnor, PA: Chilton Book Co., 1976.",
+    "Lundell, Cyrus Longworth. \"Chicle Exploitation in the Sapodilla Forest of the Yucatan Peninsula.\" Field and Laboratory 2 (1933): 15-21 (SMU Scholar).",
+    "U.S. Department of Commerce / Bureau of the Census / U.S. Tariff Commission. Statistical Abstract of the United States; Foreign Commerce and Navigation of the United States; Tariff Act of 1930 (Smoot-Hawley, Paragraph 1686 / Paragraph 25) and Tariff Act of 1922.",
+    "Lipsey, Robert E. Price and Quantity Trends in the Foreign Trade of the United States (NBER).",
+    "American Botanical Council. HerbalGram (citing C.L. Lundell on 1930 U.S. chicle importations of 14 million lbs).",
+    "Mathews, Jennifer P. (with Gillian P. Schultz). Chicle: The Chewing Gum of the Americas, from the Ancient Maya to William Wrigley. Tucson: University of Arizona Press, 2009.",
+    "\"A Brief History of Chewing Gum.\" Smithsonian Magazine (adapting Jennifer P. Mathews, 2009).",
+    "Redclift, Michael. Chewing Gum: The Fortunes of Taste. New York: Routledge, 2004 (and Redclift & Forero, Journal of Latin American Studies, Cambridge University Press).",
+    "\"Historical Paths in the Market Insertion of Forest Communities in South Eastern Mexico: First Insertion (1900 to 1944).\" European Scientific Journal (eujournal.org).",
+    "Purdue University Agriculture / Biographical Profile of John Sidney Karling (Tropical Plant Research Foundation chicle studies, 1925-1937)."
+  ],
+  "findings": [
+    {
+      "claim": "Walter Diemer's 1928 Dubble Bubble factory batch vs. neighborhood store test batch (5 lb / 100 pieces vs. 300 lb)",
+      "confidence": "LOW CONFIDENCE on exact weight reconciliation due to absence of surviving 1928 Fleer primary logs; MEDIUM on functional distinction between factory batch (300 lb) and store test (5 lb / 100 pieces)",
+      "disagreements_or_caveats": "Accounts diverge across 1998 obituaries and retrospective books, and no primary 1928 Fleer production record was found in Hagley Museum (hagley.org) or Smithsonian (si.edu) indexes. The Washington Post (Jan 11, 1998) states Diemer 'made a five-pound batch of \"Double Bubble\" that Fleer tested in a Philadelphia grocery store in 1928' which sold out in one afternoon. The New York Times (Jan 12, 1998, by Abby Goodnough) and Los Angeles Times (Jan 13, 1998) obituaries omit the 1928 batch weight (LA Times notes 150,000 lbs/day chewed by children in 1991). Conversely, Robert Hendrickson (1976, The Great American Chewing Gum Book) and corporate histories describe a 300-pound factory batch (the batch dyed pink because pink was the only food coloring on hand) from which 100 pieces (often conflated with or approximated as a 5-lb store sample) were wrapped on a saltwater taffy machine and sold out at 1 cent each on Dec. 26, 1928. Thus 300 lb (factory batch) vs. 5 lb / 100 pieces (retail store test) describe different steps in retrospective retellings, though exact weights remain unverified against 1928 factory records.",
+      "sources": [
+        "The Washington Post (Jan 11, 1998)",
+        "The New York Times (Jan 12, 1998)",
+        "Los Angeles Times (Jan 13, 1998)",
+        "Robert Hendrickson, The Great American Chewing Gum Book (1976)"
+      ],
+      "unit": "pounds / pieces",
+      "value_or_range": "300 lb (factory batch) vs. 5 lb / 100 pieces (store test batch)"
+    },
+    {
+      "claim": "Dubble Bubble '$1.5 million first-year sales' (1928-1929) claim",
+      "confidence": "LOW CONFIDENCE (uncorroborated folklore / retrospective corporate claim)",
+      "disagreements_or_caveats": "No primary 1929 Fleer financial statement, contemporary 1929 newspaper report (nytimes.com returned no matches), U.S. Census of Manufactures line item, or peer-reviewed/scholarly history (not corroborated in Mathews 2009, Redclift 2004, Hendrickson 1976, or Kerry Segrave) verifies '$1.5 million' in first-year sales. The figure circulates in retrospective Fleer/Tootsie Roll corporate summaries, International Directory of Company Histories / FundingUniverse entries, and late-life oral recollections attributed to Walter Diemer, and is widely repeated by unattributed candy/trivia sites. Should be treated as uncorroborated corporate lore rather than an audited 1929 figure.",
+      "sources": [
+        "International Directory of Company Histories / FundingUniverse (retrospective corporate summary)",
+        "Absence check across NYT archives, Mathews (2009), Redclift (2004), Hendrickson (1976), Segrave"
+      ],
+      "unit": "USD (nominal, 1928-1929)",
+      "value_or_range": "$1,500,000 (unverified)"
+    },
+    {
+      "claim": "U.S. annual crude chicle imports and regional exports around 1928-1930 (resolving 12-15M lbs vs. '>35,000 tons')",
+      "confidence": "HIGH CONFIDENCE for 12-15 million lbs (~6,000-7,500 short tons) range and rejection of >35,000 tons; LOW CONFIDENCE on exact single-year 1928/1929/1930 poundage digits from scanned Census PDFs",
+      "disagreements_or_caveats": "Official U.S. Commerce / Census / Tariff Commission compilations (Foreign Commerce and Navigation of the United States; Statistical Abstract; Tariff Acts of 1922 and 1930, Paragraph 1686 duty-free crude chicle vs. 5 cents/lb refined under Paragraph 25) tracked crude chicle in pounds, not tons, though scanned annual PDF tables could not be extracted verbatim without OCR verification (Note: '12,833' appearing in census.gov and NBER Robert Lipsey trade documentation functions as a commodity schedule/classification code for crude chicle as well as appearing near multi-year summaries, so it cannot be cited as a single-year poundage figure). Authoritative contemporary and secondary data firmly place peak annual U.S. imports / regional exports in the 12-15 million lbs/year (~6,000-7,500 short tons/year) range: Cyrus Longworth Lundell (1933, Field & Laboratory, SMU) reports >12,000,000 lbs/year exported from chicle-producing regions in 1927, 1928, and 1929 before declining post-1929; American Botanical Council (HerbalGram, citing Lundell) reports 14,000,000 lbs imported into the U.S. in 1930; Encyclopedia.com reports ~15,000,000 lbs/year by 1930. (Southeastern Mexico alone peaked at ~2,900 tons in 1927/1928 per ESJ and >2 million kg in 1929 per Redclift 2004, because total U.S. imports also included British Honduras/Belize re-exports and Guatemalan Peten output.) The '>35,000 tons' figure (= 70,000,000 lbs) is ~4.7x-5.8x higher than the documented 12-15M lb peak and is uncorroborated (direct search of eujournal.org showed zero combined matches for '35,000' and 'chicle'); it reflects a secondary-source error, unit confusion, or conflation with multi-year/total confectionery data.",
+      "sources": [
+        "Cyrus Longworth Lundell, Field and Laboratory 2: 15-21 (1933), SMU Scholar",
+        "American Botanical Council / HerbalGram (citing Lundell on 1930 U.S. imports)",
+        "U.S. Census Bureau / GovInfo / U.S. Senate Tariff Act of 1930 & 1922 schedules (USITC / Senate Doc. 119)",
+        "Robert E. Lipsey, NBER Foreign Trade documentation",
+        "European Scientific Journal (eujournal.org, 1900-1944 SE Mexico study) & Michael Redclift (2004)"
+      ],
+      "unit": "pounds per year (short tons equivalent)",
+      "value_or_range": "12,000,000-15,000,000 lbs/yr (~6,000-7,500 short tons/yr); '>35,000 tons' (>70,000,000 lbs) is erroneous"
+    },
+    {
+      "claim": "Mid-1930s Mexican sapodilla tree (Manilkara zapota) mortality from over-tapping",
+      "confidence": "MEDIUM CONFIDENCE on 25% aggregate mid-1930s estimate; HIGH CONFIDENCE on >=5% mortality per tapping event",
+      "disagreements_or_caveats": "Jennifer P. Mathews (2009, Chicle: The Chewing Gum of the Americas, Univ. of Arizona Press) and Smithsonian Magazine ('A Brief History of Chewing Gum', adapting Mathews) report that careless, over-intensive tapping killed roughly 25% (one-quarter) of Mexico's sapodilla trees by the mid-1930s, driving the industry's eventual shift toward synthetic gum bases. Michael Redclift (2004, Chewing Gum: The Fortunes of Taste, Routledge) and Tropical Plant Research Foundation-derived literature likewise cite ~25% mortality by the 1930s. For primary botanical grounding, Cyrus Longworth Lundell (1933, Field & Laboratory, SMU) observed in Yucatan field surveys that at least 5% of sapodilla trees die after each tapping (compounded across repeated tapping cycles, with trees yielding <1 lb on average and needing 50-75 years to mature per John S. Karling's 1925-1937 British Honduras research at Purdue). Caveat: the 25% national figure is a macro-level historical estimate rather than an exhaustive nationwide tree census.",
+      "sources": [
+        "Jennifer P. Mathews (2009), Chicle: The Chewing Gum of the Americas (Univ. of Arizona Press)",
+        "Smithsonian Magazine, 'A Brief History of Chewing Gum'",
+        "Michael Redclift (2004), Chewing Gum: The Fortunes of Taste (Routledge)",
+        "Cyrus Longworth Lundell (1933), Field and Laboratory 2: 15-21 (SMU Scholar)",
+        "Purdue University / John S. Karling Tropical Plant Research Foundation profile"
+      ],
+      "unit": "percent of trees killed",
+      "value_or_range": "~25% by mid-1930s (>=5% per tapping event per Lundell 1933)"
+    },
+    {
+      "claim": "Historical Mexican chicle prices and regional production/export volumes (1910-1942)",
+      "confidence": "HIGH CONFIDENCE for regional volumes and 1935-1938 ESJ price/share series; MEDIUM CONFIDENCE for late-1920s/1932 converted peso-per-quintal prices",
+      "disagreements_or_caveats": "Mathews (2009) and Redclift (2004) analyze contratista debt peonage and cooperative reform qualitatively rather than publishing continuous annual price tables, though Redclift (2004) documents Mexican production falling from >2 million kg in 1929 to ~300,000 kg in 1933, IUCN records note ~3,200 tonnes/yr by 1910 and a WWII peak of ~4,000 tonnes in 1942, and Mathews (2009) notes >40,000 chicle workers in the 1940s. Granular 1927-1938 Mexican regional output and pricing come from the European Scientific Journal ('Historical Paths in the Market Insertion of Forest Communities in South Eastern Mexico: First Insertion (1900 to 1944)', eujournal.org): SE Mexico output peaked at ~2,900 tons in 1927/1928 and fell below 1,000 tons in the early 1930s; late-1920s prices of 50-60 pesos/quintal (~$0.34-$0.41 USD/kg) crashed to 17.50 pesos/quintal (~$0.12 USD/kg) in 1932; FOB prices paid by U.S. buyers recovered to $0.52 USD/kg in 1935-1936 (chicleros received $0.12/kg, 27% share, at 3.60 pesos/USD) and $0.52 USD/kg in 1936-1937 (chiclero share jumped to $0.39/kg, 75% share, after cooperative reforms), reaching $0.72 USD/kg FOB in 1937-1938 (at 5.19 pesos/USD). Note: ESJ converts 1 quintal = 100 lbs = 45.359 kg (~46 kg Spanish quintal).",
+      "sources": [
+        "European Scientific Journal (eujournal.org), 'Historical Paths in the Market Insertion of Forest Communities in South Eastern Mexico (1900 to 1944)'",
+        "Michael Redclift (2004), Chewing Gum: The Fortunes of Taste (Routledge)",
+        "Jennifer P. Mathews (2009), Chicle: The Chewing Gum of the Americas (Univ. of Arizona Press)",
+        "IUCN Library historical NTFP records (iucn.org)"
+      ],
+      "unit": "USD/kg, Mexican pesos/quintal, metric tons / kg",
+      "value_or_range": "Volumes: ~3,200 t (1910), ~2,900 t SE Mexico (1927/28), >2M kg Mexico (1929) to ~300k kg (1933), ~4,000 t (1942). Prices: $0.34-$0.41/kg (late 1920s) -> $0.12/kg (1932) -> $0.52/kg FOB (1935-37) -> $0.72/kg FOB (1937-38)"
+    }
+  ],
+  "id": "history_and_chicle_primary",
+  "myths_checked": [
+    "Claim that U.S. chicle imports exceeded 35,000 tons (>70M lbs) around 1929-1930: FALSE/ERRONEOUS. Verified contemporary botanical/export data (Lundell 1933) and trade summaries place U.S. imports at 12-15 million lbs/yr (~6,000-7,500 short tons/yr); even eujournal.org had zero combined matches for '35,000' and 'chicle'.",
+    "Claim that Dubble Bubble generated $1.5 million in audited first-year (1928-1929) sales: UNCORROBORATED FOLKLORE (LOW CONFIDENCE). Absent from 1929 primary financial records, contemporary press, and academic chewing-gum histories (Mathews 2009, Redclift 2004, Hendrickson 1976, Segrave); derives from retrospective corporate lore and late-life oral claims.",
+    "Claim that 5 lb / 100 pieces vs. 300 lb represent an irreconcilable contradiction in Diemer's 1928 invention: PARTIALLY EXPLAINED / UNVERIFIED IN 1928 LOGS. Hendrickson (1976) and Fleer accounts distinguish a 300-lb factory batch (dyed pink) from 100 wrapped test pieces, while Washington Post (Jan 11, 1998) describes a 5-lb grocery test batch and NYT (Jan 12, 1998) omits batch weight; no 1928 Fleer factory log survives to settle exact weights."
+  ]
+}
