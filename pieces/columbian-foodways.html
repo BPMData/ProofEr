@@ -2764,7 +2764,8 @@
         { lon: -142.0, lat: 10.5, dx: -52, dy: 18, label: "← Acapulco 1565 (Pacific Galleon)" },
         { lon: 120.5, lat: 24.5, dx: 14, dy: -6, label: "Manila 1565 → Fujian 1593" }
       ],
-      branchNote: "Pacific branch: Acapulco → Manila (1565) → Fujian (1593)"
+      branchNote: "Pacific branch: Acapulco → Manila (1565) → Fujian (1593)",
+      followBranches: true
     },
     potato: {
       kicker: "Route 2 · From the High Andes to Irish Cottiers",
@@ -2810,10 +2811,14 @@
       branches: [
         [[-96.1, 19.2], [6.7, 0.3]]
       ],
+      branchPins: [
+        [-96.1, 19.2]
+      ],
       branchLabels: [
         { lon: -50, lat: 14, label: "Maize (Mesoamerica)" }
       ],
-      branchNote: "Direct branch: Maize from Mesoamerica → São Tomé"
+      branchNote: "Direct branch: Maize from Mesoamerica → São Tomé",
+      followBranches: true
     }
   };
 
@@ -3032,6 +3037,7 @@
     activeLayer.innerHTML = "";
     pinsLayer.innerHTML = "";
     secLayer.style.opacity = "1";
+    svg.style.opacity = "";
 
     const branchEls = [];
     route.branches.forEach(br => {
@@ -3052,6 +3058,8 @@
       const dot = document.createElementNS(NS, "circle");
       dot.setAttribute("cx", px); dot.setAttribute("cy", py); dot.setAttribute("r", "3.6");
       dot.setAttribute("fill", "#FAF4E6"); dot.setAttribute("stroke", "#82440A"); dot.setAttribute("stroke-width", "1.4");
+      dot.dataset.px = String(px);
+      dot.dataset.py = String(py);
       secLayer.appendChild(dot);
       branchPinEls.push({ el: dot, x: px, y: py });
     });
@@ -3060,12 +3068,15 @@
       const [bx, by] = projectLonLat(bl.lon, bl.lat);
       const dx = bl.dx !== undefined ? bl.dx : -34;
       const dy = bl.dy !== undefined ? bl.dy : -20;
+      const lg = document.createElementNS(NS, "g");
+      lg.dataset.px = String(bx);
+      lg.dataset.py = String(by);
       const pill = document.createElementNS(NS, "rect");
       const tw = bl.label.length * 5.9 + 12;
       pill.setAttribute("x", bx + dx); pill.setAttribute("y", by + dy);
       pill.setAttribute("width", tw); pill.setAttribute("height", 15);
       pill.setAttribute("fill", "#FAF4E6"); pill.setAttribute("stroke", "#82440A"); pill.setAttribute("stroke-width", "0.75");
-      secLayer.appendChild(pill);
+      lg.appendChild(pill);
       const t = document.createElementNS(NS, "text");
       t.setAttribute("x", bx + dx + 6); t.setAttribute("y", by + dy + 11);
       t.setAttribute("fill", "#82440A");
@@ -3073,8 +3084,9 @@
       t.setAttribute("font-size", "10.5");
       t.setAttribute("font-weight", "700");
       t.textContent = bl.label;
-      secLayer.appendChild(t);
-      branchLabelEls.push(pill, t);
+      lg.appendChild(t);
+      secLayer.appendChild(lg);
+      branchLabelEls.push(lg);
     });
 
     const mainSegs = arcSegments(route.stops.map(s => [s.lon, s.lat]));
@@ -3165,12 +3177,46 @@
     const flyMs = Math.max(6500, (route.stops.length - 1) * 1900);
     const holdDest = 900;
     const pullOutMs = 2000;
-    const branchMs = branchSamples.length ? 3200 : 0;
+    const follow = !!route.followBranches && branchSamples.length > 0;
+    const branchMs = branchSamples.length && !follow ? 3200 : 0;
     const tFly = holdOrigin;
     const tLand = tFly + flyMs;
     const tPull = tLand + holdDest;
     const tBranch = tPull + pullOutMs;
-    const tEnd = tBranch + branchMs;
+    // Followed branches: hold on the whole map, zoom in to the branch's start, fly the
+    // camera along it with its own dot, then pull back so both routes show together.
+    const holdFrameMs = 600;
+    const zoomInMs = 1500;
+    const bFlyMs = Math.max(5200, branchSamples.length * 2600);
+    const bHoldMs = 800;
+    const tZoomIn = tBranch + (follow ? holdFrameMs : 0);
+    const tBFly = tZoomIn + (follow ? zoomInMs : 0);
+    const tBHold = tBFly + (follow ? bFlyMs : 0);
+    const tBPull = tBHold + (follow ? bHoldMs : 0);
+    const tEnd = follow ? tBPull + pullOutMs : tBranch + branchMs;
+
+    // Where each followed branch starts along the whole branch run; the camera cuts
+    // (with a quick dip) where one branch ends and the next begins, e.g. at the map's
+    // date-line edge on the Pacific crossing.
+    const bStarts = [];
+    let bAcc = 0;
+    branchSamples.forEach(b => { bStarts.push(bAcc); bAcc += b.s.len; });
+    const bLegs = [];
+    branchSamples.forEach((b, i) => b.s.legs.forEach(l => bLegs.push({ start: bStarts[i] + l.start, len: l.len })));
+    const branchScaled = branchPinEls.map(b => b.el).concat(branchLabelEls);
+
+    function styleBranches(curW) {
+      const f = Math.min(1, curW / 1172);
+      branchSamples.forEach(b => {
+        b.el.setAttribute("stroke-width", (1.9 * f).toFixed(3));
+        b.el.setAttribute("stroke-dasharray", `${(5 * f).toFixed(3)} ${(4 * f).toFixed(3)}`);
+      });
+      scalePins(branchScaled, curW);
+    }
+
+    let bStartVB = null;
+    let bEndVB = null;
+    let bIdx = -1;
     const t0 = performance.now();
 
     let camX = ox;
@@ -3197,7 +3243,8 @@
     function drawBranches(along) {
       let left = along;
       let tip = null;
-      branchSamples.forEach(b => {
+      let idx = -1;
+      branchSamples.forEach((b, i) => {
         if (left <= 0) {
           b.el.style.visibility = "hidden";
           return;
@@ -3207,6 +3254,7 @@
         b.el.setAttribute("d", pr.d);
         b.el.style.visibility = "";
         tip = pr;
+        idx = i;
         left -= b.s.len;
       });
       if (tip) {
@@ -3217,14 +3265,21 @@
           if (Math.hypot(bp.x - tip.x, bp.y - tip.y) < 4) bp.el.style.opacity = "1";
         });
       }
+      return { tip, idx };
     }
 
     function finish() {
       land();
       if (viewportEl) viewportEl.classList.remove("flying");
-      branchSamples.forEach(b => { b.el.setAttribute("d", b.d); b.el.style.visibility = ""; });
-      branchPinEls.forEach(b => { b.el.style.opacity = "1"; });
-      branchLabelEls.forEach(el => { el.style.opacity = "1"; });
+      svg.style.opacity = "";
+      branchSamples.forEach(b => {
+        b.el.setAttribute("d", b.d);
+        b.el.style.visibility = "";
+        b.el.setAttribute("stroke-width", "1.9");
+        b.el.setAttribute("stroke-dasharray", "5 4");
+      });
+      branchPinEls.forEach(b => { b.el.style.opacity = "1"; b.el.removeAttribute("transform"); });
+      branchLabelEls.forEach(el => { el.style.opacity = "1"; el.removeAttribute("transform"); });
       tipDot.remove();
       branchDot.remove();
       scalePins(pinEls, route.frame[2]);
@@ -3284,12 +3339,93 @@
         const curVB = lerpVB(endVB, route.frame, pEase);
         setViewBox(curVB);
         scalePins(pinEls, curVB[2]);
-      } else if (elapsed < tEnd) {
+      } else if (!follow && elapsed < tEnd) {
         setViewBox(route.frame);
         scalePins(pinEls, route.frame[2]);
         branchLabelEls.forEach(el => { el.style.opacity = "1"; });
         const bRaw = Math.min(1, (elapsed - tBranch) / branchMs);
         drawBranches(branchTotal * easeInOut(bRaw));
+      } else if (follow && elapsed < tZoomIn) {
+        land();
+        setViewBox(route.frame);
+        scalePins(pinEls, route.frame[2]);
+      } else if (follow && elapsed < tBFly) {
+        land();
+        const s0 = branchSamples[0].s.legs[0].s;
+        if (!bStartVB) {
+          bStartVB = clampCamera(s0.x0, s0.y0, 240);
+          if (viewportEl) viewportEl.classList.add("flying");
+          branchLabelEls.forEach(el => { el.style.opacity = "1"; });
+          branchDot.setAttribute("cx", s0.x0);
+          branchDot.setAttribute("cy", s0.y0);
+          branchDot.setAttribute("opacity", "1");
+          branchPinEls.forEach(bp => {
+            if (Math.hypot(bp.x - s0.x0, bp.y - s0.y0) < 4) bp.el.style.opacity = "1";
+          });
+        }
+        const zRaw = (elapsed - tZoomIn) / zoomInMs;
+        const curVB = lerpVB(route.frame, bStartVB, easeInOut(zRaw));
+        setViewBox(curVB);
+        scalePins(pinEls, curVB[2]);
+        styleBranches(curVB[2]);
+        camX = s0.x0;
+        camY = s0.y0;
+        camW = 240;
+      } else if (follow && elapsed < tBHold) {
+        const fRaw = Math.min(1, (elapsed - tBFly) / bFlyMs);
+        const along = branchTotal * (fRaw * 0.72 + easeInOut(fRaw) * 0.28);
+        const r = drawBranches(along);
+        if (r.tip) {
+          if (r.idx !== bIdx) {
+            // New branch (e.g. re-entering at the map's other edge): cut the camera to it.
+            if (bIdx !== -1) {
+              camX = r.tip.x;
+              camY = r.tip.y;
+            }
+            bIdx = r.idx;
+          }
+          let legI = 0;
+          for (let i = 0; i < bLegs.length; i++) {
+            if (along >= bLegs[i].start) legI = i;
+          }
+          const leg = bLegs[legI];
+          const legFrac = Math.min(1, Math.max(0, (along - leg.start) / Math.max(1, leg.len)));
+          const targetW = 240 + Math.sin(Math.PI * legFrac) * Math.min(145, leg.len * 0.42);
+          camX += (r.tip.x - camX) * 0.16;
+          camY += (r.tip.y - camY) * 0.16;
+          camW += (targetW - camW) * 0.12;
+        }
+        let dip = 1;
+        for (let i = 1; i < bStarts.length; i++) {
+          dip = Math.min(dip, 0.2 + Math.abs(along - bStarts[i]) / 16);
+        }
+        svg.style.opacity = dip >= 1 ? "" : dip.toFixed(3);
+        bEndVB = clampCamera(camX, camY, camW);
+        setViewBox(bEndVB);
+        scalePins(pinEls, camW);
+        styleBranches(camW);
+      } else if (follow && elapsed < tBPull) {
+        const r = drawBranches(branchTotal);
+        svg.style.opacity = "";
+        if (r.tip) {
+          camX += (r.tip.x - camX) * 0.18;
+          camY += (r.tip.y - camY) * 0.18;
+        }
+        camW += (240 - camW) * 0.15;
+        bEndVB = clampCamera(camX, camY, camW);
+        setViewBox(bEndVB);
+        scalePins(pinEls, camW);
+        styleBranches(camW);
+      } else if (follow && elapsed < tEnd) {
+        if (viewportEl) viewportEl.classList.remove("flying");
+        branchDot.setAttribute("opacity", "0");
+        branchPinEls.forEach(b => { b.el.style.opacity = "1"; });
+        const pRaw = (elapsed - tBPull) / pullOutMs;
+        const pEase = pRaw < 0.5 ? 4 * pRaw * pRaw * pRaw : 1 - Math.pow(-2 * pRaw + 2, 3) / 2;
+        const curVB = lerpVB(bEndVB || route.frame, route.frame, pEase);
+        setViewBox(curVB);
+        scalePins(pinEls, curVB[2]);
+        styleBranches(curVB[2]);
       } else {
         finish();
         return;
