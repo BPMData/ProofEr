@@ -13,3 +13,4 @@
   `research/prompts.md`; 4 Sonnet workers (W1 comparative/Fein, W2 Romania/Slovakia/Croatia, W3 Bulgaria/Italy/
   Finland/Denmark, W4 Hungary + timing) writing to `research/workers/pass1/`; Bryan runs `research/chatgpt-prompt.md`
   (what shaped prewar antisemitism) in ChatGPT deep research.
+- **Additional research (Dec 8–9):** Added comparative Axis-allied motives/historiography (`research/D-sovereign-governments-motives.md`), 4-country citizens-vs-noncitizens chart (`research/E-citizens-vs-noncitizens-chart.md`), and verified 3-PDF Finland archival extraction (`research/F-finland-primary-pdfs.md`), plus `to-do.md` (tracking the optional Helen Fein 1979 Internet Archive check and citation spot-checks).
