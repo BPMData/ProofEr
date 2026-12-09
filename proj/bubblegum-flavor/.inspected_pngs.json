@@ -2,7 +2,7 @@
   "proj/bubblegum-flavor/stills/still_hero_and_flavor.png": 1796399018.996711,
   "proj/bubblegum-flavor/stills/still_invention_and_physics.png": 1796399019.469904,
   "proj/bubblegum-flavor/stills/still_then_vs_now_phone.png": 1796399019.6544409,
-  "proj/bubblegum-flavor/qa/desktop.png": 1796402981.685421,
+  "proj/bubblegum-flavor/qa/desktop.png": 1796851187.43255,
   "_sha256_pngs": {
     "8f496e857af7dd77ed61b52dbb411995f89f5c656f88a9bc3af9795e51ade07a": [
       "proj/bubblegum-flavor/qa/desktop.png",
@@ -21,8 +21,28 @@
       "proj/bubblegum-flavor/qa/desktop.png",
       "proj/bubblegum-flavor/qa/phone.png",
       "proj/bubblegum-flavor/qa/watch_mode_active.png"
+    ],
+    "7ff668ba96a2ce44e085d8e264e210ad3a9957f683129a84066746d8a75081fb": [
+      "proj/bubblegum-flavor/qa/desktop.png",
+      "proj/bubblegum-flavor/qa/phone.png",
+      "proj/bubblegum-flavor/qa/watch_mode_active.png"
+    ],
+    "168f3f87a6057f26859c6354cbc7837583865a99cf4f270d379a2ccedbb9212c": [
+      "proj/bubblegum-flavor/qa/desktop.png",
+      "proj/bubblegum-flavor/qa/phone.png",
+      "proj/bubblegum-flavor/qa/watch_mode_active.png"
+    ],
+    "2b0df569313b6ccca54b26745613dbea12e1ac5c53fa760714b892dbc2da63a7": [
+      "proj/bubblegum-flavor/qa/watch_mode_active.png",
+      "proj/bubblegum-flavor/qa/desktop.png",
+      "proj/bubblegum-flavor/qa/phone.png"
+    ],
+    "b5cfe167d2d599197114e9f53646d38e6973595381762a5cab405a0ce4829584": [
+      "proj/bubblegum-flavor/qa/desktop.png",
+      "proj/bubblegum-flavor/qa/phone.png",
+      "proj/bubblegum-flavor/qa/watch_mode_active.png"
     ]
   },
-  "proj/bubblegum-flavor/qa/phone.png": 1796402982.278869,
-  "proj/bubblegum-flavor/qa/watch_mode_active.png": 1796402982.46093
+  "proj/bubblegum-flavor/qa/phone.png": 1796851188.776145,
+  "proj/bubblegum-flavor/qa/watch_mode_active.png": 1796851190.268426
 }

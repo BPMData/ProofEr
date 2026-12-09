@@ -1,0 +1,172 @@
+{
+  "1929-dubble-bubble-ad": {
+    "full": {
+      "h": 1042,
+      "kb": 199,
+      "w": 705
+    },
+    "src": {
+      "file": "1929-dubble-bubble-ad.jpg",
+      "h": 1042,
+      "w": 705
+    },
+    "thumb": {
+      "h": 640,
+      "kb": 76,
+      "w": 433
+    }
+  },
+  "american-chicle-breaking-1923": {
+    "full": {
+      "h": 815,
+      "kb": 92,
+      "w": 1024
+    },
+    "src": {
+      "file": "american-chicle-breaking-1923.jpg",
+      "h": 815,
+      "w": 1024
+    },
+    "thumb": {
+      "h": 509,
+      "kb": 44,
+      "w": 640
+    }
+  },
+  "american-chicle-shaping-1923": {
+    "full": {
+      "h": 819,
+      "kb": 100,
+      "w": 1024
+    },
+    "src": {
+      "file": "american-chicle-shaping-1923.jpg",
+      "h": 819,
+      "w": 1024
+    },
+    "thumb": {
+      "h": 512,
+      "kb": 49,
+      "w": 640
+    }
+  },
+  "bazooka-vending-machine": {
+    "full": {
+      "h": 1500,
+      "kb": 473,
+      "w": 2000
+    },
+    "src": {
+      "file": "bazooka-vending-machine.jpg",
+      "h": 3456,
+      "w": 4608
+    },
+    "thumb": {
+      "h": 480,
+      "kb": 55,
+      "w": 640
+    }
+  },
+  "chiclero-mexico-1915": {
+    "full": {
+      "h": 2000,
+      "kb": 473,
+      "w": 1500
+    },
+    "src": {
+      "file": "chiclero-mexico-1915.jpg",
+      "h": 3264,
+      "w": 2448
+    },
+    "thumb": {
+      "h": 640,
+      "kb": 52,
+      "w": 480
+    }
+  },
+  "dubble-bubble-twists": {
+    "full": {
+      "h": 1500,
+      "kb": 786,
+      "w": 2000
+    },
+    "src": {
+      "file": "dubble-bubble-twists.jpg",
+      "h": 3024,
+      "w": 4032
+    },
+    "thumb": {
+      "h": 480,
+      "kb": 99,
+      "w": 640
+    }
+  },
+  "elite-bazooka-2636": {
+    "full": {
+      "h": 1280,
+      "kb": 374,
+      "w": 1920
+    },
+    "src": {
+      "file": "elite-bazooka-2636.jpg",
+      "h": 1280,
+      "w": 1920
+    },
+    "thumb": {
+      "h": 427,
+      "kb": 47,
+      "w": 640
+    }
+  },
+  "frank-h-fleer": {
+    "full": {
+      "h": 480,
+      "kb": 18,
+      "w": 332
+    },
+    "src": {
+      "file": "frank-h-fleer.jpg",
+      "h": 480,
+      "w": 332
+    },
+    "thumb": {
+      "h": 480,
+      "kb": 16,
+      "w": 332
+    }
+  },
+  "girl-blowing-bubble-1959": {
+    "full": {
+      "h": 837,
+      "kb": 94,
+      "w": 1024
+    },
+    "src": {
+      "file": "girl-blowing-bubble-1959.jpg",
+      "h": 837,
+      "w": 1024
+    },
+    "thumb": {
+      "h": 523,
+      "kb": 34,
+      "w": 640
+    }
+  },
+  "wintergreen-wellcome": {
+    "full": {
+      "h": 1009,
+      "kb": 554,
+      "w": 2000
+    },
+    "src": {
+      "file": "wintergreen-wellcome.jpg",
+      "h": 1892,
+      "w": 3750
+    },
+    "thumb": {
+      "h": 323,
+      "kb": 31,
+      "w": 640
+    }
+  }
+}

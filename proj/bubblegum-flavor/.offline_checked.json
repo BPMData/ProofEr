@@ -1,1 +1,1 @@
-{"ts": 1796403043.469364, "sha256": "2c66ef92fad5b982a96c017e10138fbe53e6ae0691f1a3d9b0b92bdf6fddaee8", "cmd": "python3 tools/check_offline.py && npx prettier --check index.html"}
+{"ts": 1796851291.2639601, "sha256": "b5cfe167d2d599197114e9f53646d38e6973595381762a5cab405a0ce4829584", "cmd": "python3 tools/check_offline.py && npx prettier --check . && ls -lh pieces/bubblegum-flavor.html"}
