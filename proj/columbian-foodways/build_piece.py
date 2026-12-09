@@ -1628,21 +1628,6 @@ HTML_TEMPLATE = """<!doctype html>
     countryEls[c.a3] = p;
   });
 
-  function buildArcPath(pointsLonLat) {
-    const pts = pointsLonLat.map(([lo, la]) => projectLonLat(lo, la));
-    if (pts.length < 2) return "";
-    let d = `M ${pts[0][0]},${pts[0][1]}`;
-    for (let i = 0; i < pts.length - 1; i++) {
-      const [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
-      const mx = (x1 + x2) / 2;
-      const dist = Math.hypot(x2 - x1, y2 - y1);
-      const lift = Math.min(48, dist * 0.16);
-      const my = (y1 + y2) / 2 - lift;
-      d += ` Q ${mx.toFixed(1)},${my.toFixed(1)} ${x2},${y2}`;
-    }
-    return d;
-  }
-
   let animId = null;
   let currentKey = "chili";
   const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1723,8 +1708,85 @@ HTML_TEMPLATE = """<!doctype html>
     });
   }
 
+  // The growing route line is drawn as an exact prefix of the route's own curves, cut
+  // at the flying dot. (A dash-offset reveal can't do this here: with non-scaling strokes
+  // the dash pattern is measured in screen pixels, so it slid away from the dot whenever
+  // the camera zoomed.) Each leg is a quadratic curve; a leg is cut at the dot by
+  // splitting the curve, so the drawn line and the dot are the same point every frame.
+  function arcSegments(pointsLonLat) {
+    const pts = pointsLonLat.map(([lo, la]) => projectLonLat(lo, la));
+    const segs = [];
+    for (let i = 0; i < pts.length - 1; i++) {
+      const [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
+      const dist = Math.hypot(x2 - x1, y2 - y1);
+      const lift = Math.min(48, dist * 0.16);
+      segs.push({
+        x0: x1, y0: y1,
+        cx: Number(((x1 + x2) / 2).toFixed(1)), cy: Number(((y1 + y2) / 2 - lift).toFixed(1)),
+        x2: x2, y2: y2
+      });
+    }
+    return segs;
+  }
+
+  function arcD(segs) {
+    if (!segs.length) return "";
+    return `M ${segs[0].x0},${segs[0].y0}` + segs.map(s => ` Q ${s.cx},${s.cy} ${s.x2},${s.y2}`).join("");
+  }
+
+  function qPoint(s, t) {
+    const mt = 1 - t;
+    return [mt * mt * s.x0 + 2 * mt * t * s.cx + t * t * s.x2, mt * mt * s.y0 + 2 * mt * t * s.cy + t * t * s.y2];
+  }
+
+  function measureArc(segs) {
+    const N = 120;
+    let total = 0;
+    const legs = segs.map(s => {
+      const cum = new Float64Array(N + 1);
+      let [px, py] = [s.x0, s.y0];
+      for (let i = 1; i <= N; i++) {
+        const [x, y] = qPoint(s, i / N);
+        cum[i] = cum[i - 1] + Math.hypot(x - px, y - py);
+        px = x; py = y;
+      }
+      const leg = { s, cum, start: total, len: cum[N] };
+      total += cum[N];
+      return leg;
+    });
+    return { legs, len: total, N };
+  }
+
+  function arcPrefix(a, L) {
+    const target = Math.max(0, Math.min(a.len, L));
+    let j = 0;
+    while (j < a.legs.length - 1 && target > a.legs[j].start + a.legs[j].len) j++;
+    const leg = a.legs[j];
+    const local = Math.max(0, Math.min(leg.len, target - leg.start));
+    let i = 1;
+    while (i < a.N && leg.cum[i] < local) i++;
+    const span = leg.cum[i] - leg.cum[i - 1];
+    const t = (i - 1 + (span > 0 ? (local - leg.cum[i - 1]) / span : 0)) / a.N;
+    const s = leg.s;
+    const [ex, ey] = qPoint(s, t);
+    const qcx = s.x0 + (s.cx - s.x0) * t;
+    const qcy = s.y0 + (s.cy - s.y0) * t;
+    let d = `M ${a.legs[0].s.x0},${a.legs[0].s.y0}`;
+    for (let k = 0; k < j; k++) {
+      const p = a.legs[k].s;
+      d += ` Q ${p.cx},${p.cy} ${p.x2},${p.y2}`;
+    }
+    d += ` Q ${qcx.toFixed(2)},${qcy.toFixed(2)} ${ex.toFixed(2)},${ey.toFixed(2)}`;
+    return { d, x: ex, y: ey };
+  }
+
+  function easeInOut(t) {
+    return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+  }
+
   function renderRoute(key, animate) {
     if (animId) cancelAnimationFrame(animId);
+    animId = null;
     currentKey = key;
     const route = ROUTES[key];
     kickerEl.textContent = route.kicker;
@@ -1748,23 +1810,31 @@ HTML_TEMPLATE = """<!doctype html>
     secLayer.innerHTML = "";
     activeLayer.innerHTML = "";
     pinsLayer.innerHTML = "";
+    secLayer.style.opacity = "1";
 
+    const branchEls = [];
     route.branches.forEach(br => {
       const p = document.createElementNS(NS, "path");
-      p.setAttribute("d", buildArcPath(br));
+      const segs = arcSegments(br);
+      p.setAttribute("d", arcD(segs));
+      p._segs = segs;
       p.setAttribute("fill", "none");
       p.setAttribute("stroke", "#82440A");
       p.setAttribute("stroke-width", "1.9");
       p.setAttribute("stroke-dasharray", "5 4");
       secLayer.appendChild(p);
+      branchEls.push(p);
     });
+    const branchPinEls = [];
     (route.branchPins || []).forEach(([lo, la]) => {
       const [px, py] = projectLonLat(lo, la);
       const dot = document.createElementNS(NS, "circle");
       dot.setAttribute("cx", px); dot.setAttribute("cy", py); dot.setAttribute("r", "3.6");
       dot.setAttribute("fill", "#FAF4E6"); dot.setAttribute("stroke", "#82440A"); dot.setAttribute("stroke-width", "1.4");
       secLayer.appendChild(dot);
+      branchPinEls.push({ el: dot, x: px, y: py });
     });
+    const branchLabelEls = [];
     route.branchLabels.forEach(bl => {
       const [bx, by] = projectLonLat(bl.lon, bl.lat);
       const dx = bl.dx !== undefined ? bl.dx : -34;
@@ -1783,9 +1853,11 @@ HTML_TEMPLATE = """<!doctype html>
       t.setAttribute("font-weight", "700");
       t.textContent = bl.label;
       secLayer.appendChild(t);
+      branchLabelEls.push(pill, t);
     });
 
-    const mainPathD = buildArcPath(route.stops.map(s => [s.lon, s.lat]));
+    const mainSegs = arcSegments(route.stops.map(s => [s.lon, s.lat]));
+    const mainPathD = arcD(mainSegs);
     const baseLine = document.createElementNS(NS, "path");
     baseLine.setAttribute("d", mainPathD);
     baseLine.setAttribute("fill", "none");
@@ -1805,45 +1877,34 @@ HTML_TEMPLATE = """<!doctype html>
     activeLayer.appendChild(dashOverlay);
 
     const pinEls = route.stops.map(drawPin);
-    const totalLen = baseLine.getTotalLength ? baseLine.getTotalLength() : 800;
 
     if (!animate || reducedMotion) {
       if (viewportEl) viewportEl.classList.remove("flying");
-      secLayer.style.opacity = "1";
-      baseLine.style.strokeDasharray = "none";
-      dashOverlay.style.opacity = "1";
-      pinEls.forEach(g => { g.style.opacity = "1"; });
       scalePins(pinEls, route.frame[2]);
       setViewBox(route.frame);
       return;
     }
 
-    // Monotonic curve distance for each stop so camera breathing tracks exact port junctions
-    const stopLens = [0];
-    if (baseLine.getPointAtLength) {
-      let prevL = 0;
-      for (let i = 1; i < route.stops.length - 1; i++) {
-        const [px, py] = projectLonLat(route.stops[i].lon, route.stops[i].lat);
-        let bestL = prevL;
-        let bestD = Infinity;
-        for (let L = prevL; L <= totalLen; L += 2.5) {
-          const pt = baseLine.getPointAtLength(L);
-          const d = Math.hypot(pt.x - px, pt.y - py);
-          if (d < bestD) {
-            bestD = d;
-            bestL = L;
-          }
-          if (bestD < 6 && d > bestD + 2) break;
-        }
-        stopLens.push(bestL);
-        prevL = bestL;
-      }
-    } else {
-      for (let i = 1; i < route.stops.length - 1; i++) {
-        stopLens.push((totalLen * i) / (route.stops.length - 1));
-      }
-    }
-    stopLens.push(totalLen);
+    const mainArc = measureArc(mainSegs);
+    const totalLen = mainArc.len;
+
+    // Curve distance of each stop (each leg starts at a stop), so the camera's zoom
+    // breathing and the pin drops happen exactly at the port junctions.
+    const stopLens = mainArc.legs.map(l => l.start).concat([totalLen]);
+
+    // The line that grows behind the dot; the full route line stays hidden until it lands.
+    const growLine = baseLine.cloneNode(false);
+    activeLayer.insertBefore(growLine, dashOverlay);
+    baseLine.style.visibility = "hidden";
+    dashOverlay.style.opacity = "0";
+
+    // Side branches (e.g. the Manila galleons) are drawn after the main route lands,
+    // with their own dot, so they read as part of the flight rather than appearing from nowhere.
+    const branchSamples = branchEls.map(p => ({ el: p, d: p.getAttribute("d"), s: measureArc(p._segs) }));
+    const branchTotal = branchSamples.reduce((a, b) => a + b.s.len, 0);
+    branchSamples.forEach(b => { b.el.style.visibility = "hidden"; });
+    branchPinEls.forEach(b => { b.el.style.opacity = "0"; });
+    branchLabelEls.forEach(el => { el.style.opacity = "0"; });
 
     const tipDot = document.createElementNS(NS, "circle");
     tipDot.setAttribute("id", "flyTipDot");
@@ -1854,10 +1915,15 @@ HTML_TEMPLATE = """<!doctype html>
     tipDot.setAttribute("vector-effect", "non-scaling-stroke");
     pinsLayer.appendChild(tipDot);
 
-    baseLine.style.strokeDasharray = `${totalLen} ${totalLen}`;
-    baseLine.style.strokeDashoffset = `${totalLen}`;
-    dashOverlay.style.opacity = "0";
-    secLayer.style.opacity = "0";
+    const branchDot = document.createElementNS(NS, "circle");
+    branchDot.setAttribute("id", "flyBranchDot");
+    branchDot.setAttribute("r", "3.4");
+    branchDot.setAttribute("fill", "#82440A");
+    branchDot.setAttribute("stroke", "#FAF4E6");
+    branchDot.setAttribute("stroke-width", "1.4");
+    branchDot.setAttribute("opacity", "0");
+    pinsLayer.appendChild(branchDot);
+
     if (viewportEl) viewportEl.classList.add("flying");
     pinEls.forEach((g, idx) => { g.style.opacity = idx === 0 ? "1" : "0"; });
 
@@ -1865,6 +1931,7 @@ HTML_TEMPLATE = """<!doctype html>
     const [dx, dy] = projectLonLat(route.stops[route.stops.length - 1].lon, route.stops[route.stops.length - 1].lat);
     tipDot.setAttribute("cx", ox);
     tipDot.setAttribute("cy", oy);
+    growLine.setAttribute("d", arcPrefix(mainArc, 0).d);
 
     function clampCamera(cx, cy, cw) {
       const ch = cw / 2;
@@ -1877,35 +1944,87 @@ HTML_TEMPLATE = """<!doctype html>
     const flyMs = Math.max(6500, (route.stops.length - 1) * 1900);
     const holdDest = 900;
     const pullOutMs = 2000;
+    const branchMs = branchSamples.length ? 3200 : 0;
+    const tFly = holdOrigin;
+    const tLand = tFly + flyMs;
+    const tPull = tLand + holdDest;
+    const tBranch = tPull + pullOutMs;
+    const tEnd = tBranch + branchMs;
     const t0 = performance.now();
 
     let camX = ox;
     let camY = oy;
     let camW = 240;
     let endVB = clampCamera(dx, dy, 240);
+    let landed = false;
     let pulledOut = false;
 
     const startVB = clampCamera(ox, oy, 240);
     setViewBox(startVB);
     scalePins(pinEls, 240);
 
+    function land() {
+      if (landed) return;
+      landed = true;
+      growLine.remove();
+      baseLine.style.visibility = "";
+      dashOverlay.style.opacity = "1";
+      tipDot.setAttribute("opacity", "0");
+      pinEls.forEach(g => { g.style.opacity = "1"; });
+    }
+
+    function drawBranches(along) {
+      let left = along;
+      let tip = null;
+      branchSamples.forEach(b => {
+        if (left <= 0) {
+          b.el.style.visibility = "hidden";
+          return;
+        }
+        const L = Math.min(b.s.len, left);
+        const pr = arcPrefix(b.s, L);
+        b.el.setAttribute("d", pr.d);
+        b.el.style.visibility = "";
+        tip = pr;
+        left -= b.s.len;
+      });
+      if (tip) {
+        branchDot.setAttribute("cx", tip.x.toFixed(2));
+        branchDot.setAttribute("cy", tip.y.toFixed(2));
+        branchDot.setAttribute("opacity", "1");
+        branchPinEls.forEach(bp => {
+          if (Math.hypot(bp.x - tip.x, bp.y - tip.y) < 4) bp.el.style.opacity = "1";
+        });
+      }
+    }
+
+    function finish() {
+      land();
+      if (viewportEl) viewportEl.classList.remove("flying");
+      branchSamples.forEach(b => { b.el.setAttribute("d", b.d); b.el.style.visibility = ""; });
+      branchPinEls.forEach(b => { b.el.style.opacity = "1"; });
+      branchLabelEls.forEach(el => { el.style.opacity = "1"; });
+      tipDot.remove();
+      branchDot.remove();
+      scalePins(pinEls, route.frame[2]);
+      setViewBox(route.frame);
+      animId = null;
+    }
+
     function tick(now) {
       const elapsed = now - t0;
 
-      if (elapsed < holdOrigin) {
-        baseLine.style.strokeDashoffset = `${totalLen}`;
+      if (elapsed < tFly) {
         setViewBox(startVB);
         scalePins(pinEls, 240);
-      } else if (elapsed < holdOrigin + flyMs) {
-        const flyRaw = Math.min(1, (elapsed - holdOrigin) / flyMs);
-        const flyEase = flyRaw < 0.5 ? 2 * flyRaw * flyRaw : 1 - Math.pow(-2 * flyRaw + 2, 2) / 2;
-        const u = flyRaw * 0.72 + flyEase * 0.28;
+      } else if (elapsed < tLand) {
+        const flyRaw = Math.min(1, (elapsed - tFly) / flyMs);
+        const u = flyRaw * 0.72 + easeInOut(flyRaw) * 0.28;
         const curLen = totalLen * u;
-        baseLine.style.strokeDashoffset = `${totalLen - curLen}`;
-
-        const pt = baseLine.getPointAtLength ? baseLine.getPointAtLength(curLen) : { x: ox + (dx - ox) * u, y: oy + (dy - oy) * u };
-        tipDot.setAttribute("cx", pt.x.toFixed(1));
-        tipDot.setAttribute("cy", pt.y.toFixed(1));
+        const pr = arcPrefix(mainArc, curLen);
+        growLine.setAttribute("d", pr.d);
+        tipDot.setAttribute("cx", pr.x.toFixed(2));
+        tipDot.setAttribute("cy", pr.y.toFixed(2));
 
         let legIdx = 0;
         for (let i = 0; i < stopLens.length - 1; i++) {
@@ -1915,8 +2034,8 @@ HTML_TEMPLATE = """<!doctype html>
         const legFrac = Math.min(1, Math.max(0, (curLen - stopLens[legIdx]) / legLen));
         const targetW = 240 + Math.sin(Math.PI * legFrac) * Math.min(145, legLen * 0.42);
 
-        camX += (pt.x - camX) * 0.16;
-        camY += (pt.y - camY) * 0.16;
+        camX += (pr.x - camX) * 0.16;
+        camY += (pr.y - camY) * 0.16;
         camW += (targetW - camW) * 0.12;
         endVB = clampCamera(camX, camY, camW);
         setViewBox(endVB);
@@ -1925,42 +2044,33 @@ HTML_TEMPLATE = """<!doctype html>
         pinEls.forEach((g, idx) => {
           if (curLen >= stopLens[idx] - 5) g.style.opacity = "1";
         });
-      } else if (elapsed < holdOrigin + flyMs + holdDest) {
-        baseLine.style.strokeDashoffset = "0";
-        dashOverlay.style.opacity = "1";
-        tipDot.setAttribute("opacity", "0");
-        pinEls.forEach(g => { g.style.opacity = "1"; });
+      } else if (elapsed < tPull) {
+        land();
         camX += (dx - camX) * 0.18;
         camY += (dy - camY) * 0.18;
         camW += (240 - camW) * 0.15;
         endVB = clampCamera(camX, camY, camW);
         setViewBox(endVB);
         scalePins(pinEls, camW);
-      } else if (elapsed < holdOrigin + flyMs + holdDest + pullOutMs) {
+      } else if (elapsed < tBranch) {
+        land();
         if (!pulledOut) {
           pulledOut = true;
           if (viewportEl) viewportEl.classList.remove("flying");
-          secLayer.style.opacity = "1";
-          baseLine.style.strokeDasharray = "none";
-          dashOverlay.style.opacity = "1";
-          tipDot.setAttribute("opacity", "0");
-          pinEls.forEach(g => { g.style.opacity = "1"; });
         }
-        const pRaw = (elapsed - (holdOrigin + flyMs + holdDest)) / pullOutMs;
+        const pRaw = (elapsed - tPull) / pullOutMs;
         const pEase = pRaw < 0.5 ? 4 * pRaw * pRaw * pRaw : 1 - Math.pow(-2 * pRaw + 2, 3) / 2;
         const curVB = lerpVB(endVB, route.frame, pEase);
         setViewBox(curVB);
         scalePins(pinEls, curVB[2]);
-      } else {
-        if (viewportEl) viewportEl.classList.remove("flying");
-        secLayer.style.opacity = "1";
-        baseLine.style.strokeDasharray = "none";
-        dashOverlay.style.opacity = "1";
-        pinEls.forEach(g => { g.style.opacity = "1"; });
-        if (tipDot.parentNode) tipDot.remove();
-        scalePins(pinEls, route.frame[2]);
+      } else if (elapsed < tEnd) {
         setViewBox(route.frame);
-        animId = null;
+        scalePins(pinEls, route.frame[2]);
+        branchLabelEls.forEach(el => { el.style.opacity = "1"; });
+        const bRaw = Math.min(1, (elapsed - tBranch) / branchMs);
+        drawBranches(branchTotal * easeInOut(bRaw));
+      } else {
+        finish();
         return;
       }
 
@@ -1974,16 +2084,8 @@ HTML_TEMPLATE = """<!doctype html>
   });
   document.getElementById("replayBtn").addEventListener("click", () => renderRoute(currentKey, true));
   document.getElementById("resetViewBtn").addEventListener("click", () => {
-    if (animId) { cancelAnimationFrame(animId); animId = null; }
-    if (viewportEl) viewportEl.classList.remove("flying");
-    secLayer.style.opacity = "1";
-    const paths = activeLayer.querySelectorAll("path");
-    if (paths[0]) { paths[0].style.strokeDasharray = "none"; paths[0].style.strokeDashoffset = "0"; }
-    if (paths[1]) paths[1].style.opacity = "1";
-    const dot = document.getElementById("flyTipDot");
-    if (dot) dot.remove();
+    renderRoute(currentKey, false);
     const allPins = Array.from(pinsLayer.querySelectorAll(".route-pin"));
-    allPins.forEach(g => { g.style.opacity = "1"; });
     scalePins(allPins, 1200);
     setViewBox([0, 0, 1200, 600]);
   });
