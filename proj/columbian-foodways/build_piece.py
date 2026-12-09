@@ -1590,10 +1590,14 @@ HTML_TEMPLATE = """<!doctype html>
       branches: [
         [[-96.1, 19.2], [6.7, 0.3]]
       ],
+      branchPins: [
+        [-96.1, 19.2]
+      ],
       branchLabels: [
         { lon: -50, lat: 14, label: "Maize (Mesoamerica)" }
       ],
-      branchNote: "Direct branch: Maize from Mesoamerica → São Tomé"
+      branchNote: "Direct branch: Maize from Mesoamerica → São Tomé",
+      followBranches: true
     }
   };
 
