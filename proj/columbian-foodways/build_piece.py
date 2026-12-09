@@ -46,7 +46,7 @@ HTML_TEMPLATE = """<!doctype html>
 
   body {
     margin: 0;
-    background: #DDD2B8;
+    background: var(--paper);
     color: var(--ink);
     font-family: var(--serif);
     font-size: 19px;
@@ -60,36 +60,102 @@ HTML_TEMPLATE = """<!doctype html>
     inset: 0;
     pointer-events: none;
     z-index: 999;
-    opacity: 0.045;
+    opacity: 0.04;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
   }
 
-  .folio-sheet {
+  /* Sticky Voyage Navigation & Reading Progress Rail */
+  .voyage-rail {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    background: rgba(244, 236, 216, 0.96);
+    backdrop-filter: blur(6px);
+    border-bottom: 1.5px solid var(--ink);
+    font-family: var(--sans);
+  }
+  .voyage-inner {
     max-width: 1120px;
-    margin: 26px auto;
-    background: radial-gradient(ellipse at center, #F7F0DE 0%, var(--paper) 74%, #EAE0C6 100%);
-    border: 2px solid var(--ink);
-    padding: 8px;
-    box-shadow: 0 18px 46px rgba(31, 25, 18, 0.24), inset 0 0 60px rgba(120, 96, 62, 0.12);
-    position: relative;
+    margin: 0 auto;
+    padding: 8px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .voyage-inner::-webkit-scrollbar { display: none; }
+  .voyage-brand {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--forest);
+    white-space: nowrap;
+  }
+  .voyage-links {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+  .voyage-links a {
+    text-decoration: none;
+    color: var(--ink-soft);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 4px 9px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  }
+  .voyage-links a:hover { color: var(--ink); border-color: var(--rule); }
+  .voyage-links a.active {
+    background: var(--vermilion);
+    border-color: var(--vermilion);
+    color: #FFF9EE;
+  }
+  .voyage-progress-track {
+    height: 3px;
+    background: rgba(31, 25, 18, 0.12);
+    width: 100%;
+  }
+  .voyage-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--vermilion);
+    transition: width 0.08s linear;
   }
 
-  .folio-inner {
-    border: 1px solid var(--rule);
-    padding: 30px 44px 48px;
+  /* Full-Bleed Alternating Expedition Bands */
+  .band {
+    width: 100%;
+    padding: 48px 24px 56px;
+    position: relative;
+    border-bottom: 1px solid var(--rule);
+  }
+  .band.paper {
+    background: radial-gradient(ellipse at top, #F7F0DE 0%, var(--paper) 75%, #EDE2C8 100%);
+  }
+  .band.alt {
+    background: #EAE0C8;
+  }
+  .band-inner {
+    max-width: 1120px;
+    margin: 0 auto;
     position: relative;
   }
-
-  /* Corner copperplate registration marks */
-  .folio-inner::before, .folio-inner::after {
+  .band-inner::before, .band-inner::after {
     content: "✦";
     position: absolute;
-    font-size: 14px;
+    font-size: 13px;
     color: var(--saffron);
     line-height: 1;
+    top: -18px;
   }
-  .folio-inner::before { top: 8px; left: 10px; }
-  .folio-inner::after { top: 8px; right: 10px; }
+  .band-inner::before { left: 0; }
+  .band-inner::after { right: 0; }
 
   /* Typography & Editorial Hierarchy */
   .kicker {
@@ -153,12 +219,12 @@ HTML_TEMPLATE = """<!doctype html>
     font-weight: 700;
   }
   p { margin: 0 0 14px; }
-  .prose-col { max-width: 72ch; }
+  .prose-col { max-width: 68ch; }
 
   section.plate {
-    margin-top: 44px;
-    padding-top: 30px;
-    border-top: 2px solid var(--ink);
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
     position: relative;
   }
   .plate-head {
@@ -168,9 +234,11 @@ HTML_TEMPLATE = """<!doctype html>
     flex-wrap: wrap;
     gap: 10px;
     margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid var(--ink);
   }
 
-  /* Botanical Specimen Triptych */
+  /* Botanical Specimen Triptych with Archival Plates */
   .triptych {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -180,12 +248,20 @@ HTML_TEMPLATE = """<!doctype html>
   .specimen {
     border: 1px solid var(--ink);
     background: var(--paper-card);
-    padding: 13px 15px;
+    padding: 12px 14px;
     display: grid;
-    grid-template-columns: 56px 1fr;
-    gap: 12px;
+    grid-template-columns: 68px 1fr;
+    gap: 13px;
     align-items: center;
     box-shadow: inset 0 0 0 3px var(--paper-card), inset 0 0 0 4px var(--rule-light);
+  }
+  .specimen img {
+    width: 68px;
+    height: 88px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--rule);
+    background: #EFE7D1;
   }
   .specimen .latin {
     font-style: italic;
@@ -295,37 +371,159 @@ HTML_TEMPLATE = """<!doctype html>
   }
   .atlas-legend span { display: inline-flex; align-items: center; gap: 5px; }
 
-  /* Sober Human-Cost Strip */
-  .human-strip {
-    margin: 28px 0 10px;
-    border-top: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
-    background: rgba(232, 222, 195, 0.45);
-    padding: 20px 24px;
+  /* Full-Viewport Dark-Ink Dramatic Toll Interlude */
+  .band.toll-band {
+    background: radial-gradient(circle at 50% 42%, #251E18 0%, #161310 68%, #0E0C0A 100%);
+    color: #F5EFE2;
+    min-height: 82vh;
+    display: flex;
+    align-items: center;
+    padding: 72px 24px;
+    border-top: 2px solid #2C241B;
+    border-bottom: 2px solid #2C241B;
   }
-  .human-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 22px;
-    margin-top: 10px;
+  .toll-band .band-inner::before, .toll-band .band-inner::after {
+    color: #D8B26E;
   }
-  .human-stat {
-    border-left: 3px solid var(--ink-soft);
-    padding-left: 14px;
+  .toll-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 1px solid rgba(216, 178, 110, 0.35);
+    padding-bottom: 10px;
+    margin-bottom: 22px;
   }
-  .human-stat .big {
-    font-size: 27px;
+  .toll-kicker {
+    font-family: var(--sans);
+    font-size: 12px;
     font-weight: 700;
-    line-height: 1.15;
-    color: var(--ink);
-    margin-bottom: 4px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #D8B26E;
   }
-  .human-stat p {
+  .toll-plate-num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 16px;
+    font-weight: 600;
+    color: #D8B26E;
+  }
+  .toll-band h2 {
+    color: #F5EFE2;
+    font-size: clamp(32px, 4.5vw, 50px);
+    max-width: 24ch;
+    margin: 0 0 16px;
+  }
+  .toll-lede {
+    font-size: 20px;
+    line-height: 1.56;
+    color: #E6DCC6;
+    max-width: 68ch;
+    margin-bottom: 34px;
+  }
+  .toll-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    margin-bottom: 28px;
+  }
+  .toll-stat {
+    border-left: 3px solid #D8B26E;
+    padding: 6px 0 6px 20px;
+  }
+  .toll-stat .big {
+    font-size: clamp(28px, 3.2vw, 38px);
+    font-weight: 700;
+    line-height: 1.12;
+    color: #E06B58;
+    margin-bottom: 8px;
+  }
+  .toll-stat p {
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.52;
+    color: #E6DCC6;
+    margin: 0;
+  }
+  .reverse-strip {
+    background: rgba(255, 248, 232, 0.06);
+    border: 1px solid rgba(216, 178, 110, 0.35);
+    padding: 18px 22px;
+  }
+  .reverse-strip .rev-label {
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #D8B26E;
+    display: block;
+    margin-bottom: 5px;
+  }
+  .reverse-strip p {
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.5;
+    color: #F5EFE2;
+    margin: 0;
+  }
+
+  /* Sumptuous Before & After Dish Photo Diptychs */
+  .photo-diptych {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin: 20px 0 24px;
+  }
+  .dish-card {
+    margin: 0;
+    background: var(--paper-card);
+    border: 1px solid var(--ink);
+    padding: 7px;
+    box-shadow: 0 6px 18px rgba(31, 25, 18, 0.1);
+  }
+  .dish-media {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #231C15;
+    border: 1px solid var(--rule);
+  }
+  .dish-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .dish-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 10px;
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: #FAF4E6;
+    background: var(--forest);
+    border: 1px solid rgba(250, 244, 230, 0.45);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  }
+  .dish-badge.after {
+    background: var(--vermilion);
+  }
+  .dish-card figcaption {
+    padding: 9px 6px 4px;
     font-family: var(--sans);
     font-size: 13.5px;
-    line-height: 1.44;
+    line-height: 1.42;
     color: var(--ink-soft);
-    margin: 0;
+  }
+  .dish-card figcaption strong {
+    color: var(--ink);
   }
 
   /* Grids, Cards & Ledgers */
@@ -548,9 +746,10 @@ HTML_TEMPLATE = """<!doctype html>
   }
 
   @media (max-width: 860px) {
-    .folio-sheet { margin: 0; border-left: 0; border-right: 0; padding: 4px; }
-    .folio-inner { padding: 20px 16px 34px; }
-    .triptych, .human-grid, .two-col, .three-col, .before-after, .sources-grid {
+    .voyage-inner { padding: 8px 14px; }
+    .band { padding: 34px 16px 42px; }
+    .band.toll-band { padding: 52px 16px; min-height: auto; }
+    .triptych, .toll-grid, .photo-diptych, .two-col, .three-col, .before-after, .sources-grid {
       grid-template-columns: 1fr;
     }
     .ba-half:first-child { border-right: 0; border-bottom: 1px solid var(--rule); }
@@ -574,20 +773,40 @@ HTML_TEMPLATE = """<!doctype html>
 
   @media print {
     body { background: #FFF; font-size: 11pt; }
-    .paper-grain { display: none; }
-    .folio-sheet { margin: 0; border: 1px solid #000; box-shadow: none; background: #FFF; max-width: none; }
+    .paper-grain, .voyage-rail { display: none; }
+    .band, .band.toll-band { background: #FFF !important; color: #000 !important; min-height: auto; padding: 18pt 0; border-bottom: 1px solid #000; }
+    .toll-band h2, .toll-lede, .toll-stat p, .reverse-strip p { color: #000 !important; }
+    .toll-stat .big, .toll-kicker, .toll-plate-num, .reverse-strip .rev-label { color: #333 !important; }
     .atlas-controls, .action-btn { display: none; }
     .atlas-viewport svg, .atlas-viewport.flying svg { transform: none; }
     section.plate { break-inside: avoid-page; }
-    .ledger-box, .myth-check, .before-after { break-inside: avoid; }
+    .ledger-box, .myth-check, .before-after, .dish-card { break-inside: avoid; }
   }
 </style>
 </head>
 <body>
 <div class="paper-grain" aria-hidden="true"></div>
 
-<div class="folio-sheet">
-  <div class="folio-inner">
+<nav class="voyage-rail" aria-label="Chapter progress">
+  <div class="voyage-inner">
+    <span class="voyage-brand">ProofEr · After 1492</span>
+    <div class="voyage-links">
+      <a href="#hero" class="active">Atlas</a>
+      <a href="#toll">The Toll</a>
+      <a href="#sweep">Sweep</a>
+      <a href="#ireland">Ireland</a>
+      <a href="#italy">Italy</a>
+      <a href="#west-africa">West Africa</a>
+      <a href="#india">India</a>
+      <a href="#thailand">Thailand</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </div>
+  <div class="voyage-progress-track"><div class="voyage-progress-bar" id="voyageProgress"></div></div>
+</nav>
+
+<div class="band paper" id="hero">
+  <div class="band-inner">
 
     <header class="folio-topbar">
       <span class="kicker">ProofEr · Geographic Foodways Atlas</span>
@@ -599,14 +818,10 @@ HTML_TEMPLATE = """<!doctype html>
       Before 1492, Ireland lived on oats and fermented dairy; Italy layered pasta with butter, cheese, and cinnamon; West Africa seasoned stews with grains of paradise; India leaned on black pepper and sour tamarind; and Thailand burned with peppercorns, galangal, and prickly ash. Every “timeless” national icon below arrived by boat.
     </p>
 
-    <!-- Botanical Specimen Triptych -->
+    <!-- Botanical Specimen Triptych (PD Archival Plates) -->
     <div class="triptych" aria-label="Three flagship New World crops">
       <div class="specimen">
-        <svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
-          <circle cx="27" cy="27" r="25" fill="#FAF4E6" stroke="#1C4A33" stroke-width="1.3"/>
-          <ellipse cx="27" cy="28" rx="15" ry="10.5" fill="#C4AD82" stroke="#1F1912" stroke-width="1.2"/>
-          <circle cx="20" cy="26" r="1.4" fill="#1F1912"/><circle cx="28" cy="31" r="1.4" fill="#1F1912"/><circle cx="34" cy="25" r="1.4" fill="#1F1912"/>
-        </svg>
+        <img src="assets/columbian-foodways/plate-potato.jpg" alt="16th–17th century Rijksmuseum botanical watercolor of Solanum tuberosum (potato plant)" loading="eager">
         <div>
           <span class="latin">Solanum tuberosum</span>
           <strong>Andean Potato</strong>
@@ -615,24 +830,16 @@ HTML_TEMPLATE = """<!doctype html>
       </div>
 
       <div class="specimen">
-        <svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
-          <circle cx="27" cy="27" r="25" fill="#FAF4E6" stroke="#82440A" stroke-width="1.3"/>
-          <circle cx="27" cy="30" r="12.5" fill="#C9781C" stroke="#1F1912" stroke-width="1.2"/>
-          <path d="M22,18 L27,12 L32,18 L27,20 Z" fill="#1C4A33"/>
-        </svg>
+        <img src="assets/columbian-foodways/plate-tomato.jpg" alt="19th-century Wellcome Collection chromolithograph of Solanum lycopersicum (tomatoes)" loading="eager">
         <div>
           <span class="latin">Solanum lycopersicum</span>
-          <strong>Golden Tomato</strong>
-          <span>Wild Peru/Ecuador, domesticated Mesoamerica → Mattioli 1544 → Cavalcanti pasta sauce 1839.</span>
+          <strong>Tomato</strong>
+          <span>Wild Peru/Ecuador, dom. Mesoamerica → Mattioli 1544 (<em>pomi d'oro</em>) → Cavalcanti pasta sauce 1839.</span>
         </div>
       </div>
 
       <div class="specimen">
-        <svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
-          <circle cx="27" cy="27" r="25" fill="#FAF4E6" stroke="#942B1A" stroke-width="1.3"/>
-          <path d="M29,15 C37,19 36,36 22,42 C26,32 25,22 29,15 Z" fill="#942B1A" stroke="#1F1912" stroke-width="1.2"/>
-          <path d="M28,15 L26,10" stroke="#1C4A33" stroke-width="2"/>
-        </svg>
+        <img src="assets/columbian-foodways/plate-chili.jpg" alt="1897 Köhler's Medizinal-Pflanzen botanical plate of Capsicum annuum (chili pepper)" loading="eager">
         <div>
           <span class="latin">Capsicum spp.</span>
           <strong>Chili Pepper</strong>
@@ -695,39 +902,48 @@ HTML_TEMPLATE = """<!doctype html>
           <span><svg width="20" height="8" viewBox="0 0 20 8"><line x1="0" y1="4" x2="20" y2="4" stroke="#82440A" stroke-width="2" stroke-dasharray="4 3"/></svg>Pacific Galleon / Branch</span>
         </div>
       </div>
+    </div><!-- /.atlas-box -->
+
+  </div>
+</div><!-- /.band#hero -->
+
+<!-- BAND 2: FULL-VIEWPORT DARK-INK DRAMATIC TOLL INTERLUDE -->
+<section class="band toll-band" id="toll" aria-label="Human cost of the Columbian Exchange and reverse Old-to-New crop flow">
+  <div class="band-inner">
+    <div class="toll-head">
+      <span class="toll-kicker">Before We Talk About Dinner · The Price of the Crossing</span>
+      <span class="toll-plate-num">Folio II · The Human Toll</span>
+    </div>
+    <h2>Those ships never carried seeds alone.</h2>
+    <p class="toll-lede">
+      Tracing how a chili pepper reached Bangkok or a potato reached County Cork is an astonishing culinary detective story—yet the same oceanic circuits triggered the largest demographic catastrophe in human history and forcibly tore millions of Africans across the Atlantic in chains.
+    </p>
+
+    <div class="toll-grid">
+      <div class="toll-stat">
+        <div class="big">~54–60.5M → 80%–95% loss</div>
+        <p><strong>Indigenous Americas collapse (1492–1650):</strong> Scholarly consensus places the 1492 hemisphere population around 53.9M–60.5M (wider estimates span 8M–112M+), falling roughly 80%–95% over 150 years from virgin-soil epidemics compounded by conquest and forced labor (Denevan 1992; Koch et al. 2019).</p>
+      </div>
+      <div class="toll-stat">
+        <div class="big">12.52M embarked · 1.82M died at sea</div>
+        <p><strong>Transatlantic slave trade (1501–1867):</strong> SlaveVoyages documents 12,521,337 Africans embarked and 10,702,656 disembarked (~14.5% Middle Passage mortality), excluding deaths during inland capture, coastal marches, and post-arrival "seasoning" (Eltis &amp; Richardson 2010).</p>
+      </div>
     </div>
 
-    <!-- PLATE 2: SOBER FRAMING STRIP -->
-    <aside class="human-strip" aria-label="Human cost of the Columbian Exchange and reverse Old-to-New crop flow">
-      <div class="plate-head">
-        <span class="kicker">Before We Talk About Dinner · The Price of the Crossing</span>
-        <span class="plate-num">Folio II · Context</span>
-      </div>
-      <p class="prose-col" style="margin-bottom:8px;">
-        Tracing how a chili pepper reached Bangkok or a potato reached County Cork is an astonishing culinary detective story, yet those ships never carried seeds alone: the same Atlantic crossing triggered the largest demographic catastrophe in human history and forcibly tore millions of Africans from their homes. Meanwhile, the biological traffic ran both ways.
-      </p>
-      <div class="human-grid">
-        <div class="human-stat">
-          <div class="big">~54–60.5M → 80–95% loss</div>
-          <p><strong>Indigenous Americas collapse (1492–1650):</strong> Scholarly consensus places the 1492 population around 53.9M–60.5M (wider estimates span 8M–112M+), falling roughly 80%–95% over 150 years from virgin-soil epidemics compounded by conquest and forced labor (Denevan 1992; Koch et al. 2019).</p>
-        </div>
-        <div class="human-stat">
-          <div class="big">12.52M embarked · 1.82M died at sea</div>
-          <p><strong>Transatlantic slave trade (1501–1867):</strong> SlaveVoyages documents 12,521,337 Africans embarked and 10,702,656 disembarked (~14.5% Middle Passage mortality), excluding deaths during capture, coastal marches, and post-arrival "seasoning" (Eltis &amp; Richardson 2010).</p>
-        </div>
-        <div class="human-stat">
-          <div class="big">The Reverse Flow (Old → New)</div>
-          <p><strong>Five Old World remakes of the Americas:</strong> Sugarcane (Hispaniola 1493, Brazil 1532), wheat (1493, Mexico 1520s), cattle &amp; pigs (1493, Mexico 1521), rice (<em>O. sativa</em> &amp; African <em>O. glaberrima</em>, Brazil 1530s–50s, Carolina 1690s), and coffee (Suriname 1718, Brazil 1727).</p>
-        </div>
-      </div>
-    </aside>
+    <div class="reverse-strip">
+      <span class="rev-label">Meanwhile · The Reverse Flow (Old World → New World)</span>
+      <p><strong>Five Old World staples remade American landscapes:</strong> Sugarcane (Hispaniola 1493, Brazil 1532), wheat (1493, Mexico 1520s), cattle &amp; pigs (1493, Mexico 1521), rice (<em>O. sativa</em> &amp; African <em>O. glaberrima</em>, Brazil 1530s–50s, Carolina 1690s), and coffee (Suriname 1718, Brazil 1727).</p>
+    </div>
+  </div>
+</section>
 
-    <!-- PLATE 3: CONTINENTAL SWEEP -->
-    <section class="plate" id="sweep">
-      <div class="plate-head">
-        <span class="kicker">Plate I · Europe, Africa &amp; Asia Overview</span>
-        <span class="plate-num">The Planetary Pantry Swap</span>
-      </div>
+<!-- BAND 3: CONTINENTAL SWEEP -->
+<section class="band paper plate" id="sweep">
+  <div class="band-inner">
+    <div class="plate-head">
+      <span class="kicker">Plate I · Europe, Africa &amp; Asia Overview</span>
+      <span class="plate-num">The Planetary Pantry Swap</span>
+    </div>
       <h2>Roughly two-thirds of the world’s calories now come from somewhere else.</h2>
       <p class="prose-col">
         When Khoury and colleagues (2016) tracked 151 crops across 177 countries between 1961 and 2011, they found that <strong>65.8% (±1.8%)</strong> of national food-supply calories came from "foreign crops" domesticated outside the region where they are eaten—not all from the Americas, of course, since Old World wheat and rice also traveled globally, yet American staples account for astonishing regional pillars across Europe, Africa, and Asia.
@@ -795,18 +1011,37 @@ HTML_TEMPLATE = """<!doctype html>
         <span class="wax-seal">Myth Checked</span>
         <p><strong>"Europe embraced New World crops immediately after 1492." — Debunked.</strong> While maize, squash, and beans entered Mediterranean and Ottoman farms quickly in the early 1500s, potatoes (Canaries c. 1562–67) and tomatoes (Italy 1544) met <strong>150 to 250 years</strong> of botanical suspicion and peasant resistance before famines and culinary reinvention turned them into staples.</p>
       </div>
-    </section>
+  </div>
+</section>
 
-    <!-- PLATE 4: IRELAND BEFORE THE POTATO -->
-    <section class="plate" id="ireland">
-      <div class="plate-head">
-        <span class="kicker">Plate II · Spotlight 1 · Ireland</span>
-        <span class="plate-num">Before &amp; After ~1590</span>
-      </div>
-      <h2>What did the Irish eat before potatoes? Oats, barley, and rivers of <em>bánbhia</em>.</h2>
-      <p class="prose-col">
-        English colonial writers like Gerald of Wales (c. 1188) and Fynes Moryson (1617) loved painting Gaelic Ireland as a wandering cattle camp devoid of farming; 7th- and 8th-century Old Irish law tracts prove otherwise. Pre-potato Ireland ran on a twin engine of <strong>tillage (oats and barley)</strong> and <strong><em>bánbhia</em> ("white meats")</strong>—fresh milk, buttermilk, whey, salted butter, aged cheeses, and Moryson’s prized sour curds (<em>bainne clabair</em>, anglicized as "bonaclabbe"). Live cattle were walking dairy banks too valuable to slaughter routinely for beef, save for feasts or wartime crisis bleeding; everyday kitchens paired griddle oatcakes and stirabout porridge with pork, mutton, kale (<em>cál</em>), dulse seaweed, salmon, and hazelnuts—while still enduring a tense summer lean stretch called <strong>"Hungry July"</strong> before the August harvest.
-      </p>
+<!-- BAND 4: IRELAND BEFORE THE POTATO -->
+<section class="band alt plate" id="ireland">
+  <div class="band-inner">
+    <div class="plate-head">
+      <span class="kicker">Plate II · Spotlight 1 · Ireland</span>
+      <span class="plate-num">Before &amp; After ~1590</span>
+    </div>
+    <h2>What did the Irish eat before potatoes? Oats, barley, and rivers of <em>bánbhia</em>.</h2>
+    <p class="prose-col">
+      English colonial writers like Gerald of Wales (c. 1188) and Fynes Moryson (1617) loved painting Gaelic Ireland as a wandering cattle camp devoid of farming; 7th- and 8th-century Old Irish law tracts prove otherwise. Pre-potato Ireland ran on a twin engine of <strong>tillage (oats and barley)</strong> and <strong><em>bánbhia</em> ("white meats")</strong>—fresh milk, buttermilk, whey, salted butter, aged cheeses, and Moryson’s prized sour curds (<em>bainne clabair</em>, anglicized as "bonaclabbe"). Live cattle were walking dairy banks too valuable to slaughter routinely for beef, save for feasts or wartime crisis bleeding; everyday kitchens paired griddle oatcakes and stirabout porridge with pork, mutton, kale (<em>cál</em>), dulse seaweed, salmon, and hazelnuts—while still enduring a tense summer lean stretch called <strong>"Hungry July"</strong> before the August harvest.
+    </p>
+
+    <div class="photo-diptych" aria-label="Before and after 1492 food comparison: Ireland">
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/ireland-oats-dairy.jpg" alt="Editorial illustration of pre-potato Irish oat stirabout porridge, barley flatbreads, cultured butter, curds, and buttermilk" loading="eager">
+          <span class="dish-badge">Before 1492</span>
+        </div>
+        <figcaption><strong>Oats, Barley &amp; <em>Bánbhia</em> ("White Meats"):</strong> Unbolted oat stirabout, griddle flatbreads, cultured butter, sour curds, and salted buttermilk. <em>(Editorial illustration)</em></figcaption>
+      </figure>
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/ireland-potatoes.jpg" alt="Close-up color photograph of a freshly halved Maris Piper potato on wood" loading="eager">
+          <span class="dish-badge after">After ~1590</span>
+        </div>
+        <figcaption><strong>Andean Tubers Overtake the Acre:</strong> One statute acre yielded ~3× the calories of oats, letting ~3M people subsist almost solely on Lumper potatoes + buttermilk by 1841. <em>(Ben Harris / CC0)</em></figcaption>
+      </figure>
+    </div>
 
       <div class="before-after">
         <div class="ba-half">
@@ -894,18 +1129,37 @@ HTML_TEMPLATE = """<!doctype html>
           </div>
         </div>
       </div>
-    </section>
+  </div>
+</section>
 
-    <!-- PLATE 5: ITALY BEFORE THE TOMATO -->
-    <section class="plate" id="italy">
-      <div class="plate-head">
-        <span class="kicker">Plate III · Spotlight 2 · Italy</span>
-        <span class="plate-num">295 Years Without Red Sauce</span>
-      </div>
-      <h2>Before tomatoes, Italian pasta was sweet, spiced, and white—and pizza was slathered in lard.</h2>
-      <p class="prose-col">
-        Open a Renaissance Italian cookbook and you will think you wandered into the wrong century: in the Angevin court’s <em>Liber de Coquina</em> (c. 1304–1314), boiled pasta squares were layered with grated cheese and Eastern spices and speared with a wooden skewer; a century and a half later, Maestro Martino (c. 1464–1465) and papal chef Bartolomeo Scappi (1570) dressed pasta in <strong>butter, aged cheese, sugar, and cinnamon</strong>, while meats and fish wore <em>agrodolce</em> (sweet-and-sour), unripe-grape <em>agresto</em>, green herb <em>salsa verde</em>, or pounded garlic-almond-walnut emulsions. Early Neapolitan street pizza—<strong><em>pizza mastunicola</em></strong>—was white, topped with pork lard (<em>strutto</em>), sheep’s cheese, black pepper, and basil.
-      </p>
+<!-- BAND 5: ITALY BEFORE THE TOMATO -->
+<section class="band paper plate" id="italy">
+  <div class="band-inner">
+    <div class="plate-head">
+      <span class="kicker">Plate III · Spotlight 2 · Italy</span>
+      <span class="plate-num">295 Years Without Red Sauce</span>
+    </div>
+    <h2>Before tomatoes, Italian pasta was sweet, spiced, and white—and pizza was slathered in lard.</h2>
+    <p class="prose-col">
+      Open a Renaissance Italian cookbook and you will think you wandered into the wrong century: in the Angevin court’s <em>Liber de Coquina</em> (c. 1304–1314), boiled pasta squares were layered with grated cheese and Eastern spices and speared with a wooden skewer; a century and a half later, Maestro Martino (c. 1464–1465) and papal chef Bartolomeo Scappi (1570) dressed pasta in <strong>butter, aged cheese, sugar, and cinnamon</strong>, while meats and fish wore <em>agrodolce</em> (sweet-and-sour), unripe-grape <em>agresto</em>, green herb <em>salsa verde</em>, or pounded garlic-almond-walnut emulsions. Early Neapolitan street pizza—<strong><em>pizza mastunicola</em></strong>—was white, topped with pork lard (<em>strutto</em>), sheep’s cheese, black pepper, and basil.
+    </p>
+
+    <div class="photo-diptych" aria-label="Before and after 1492 food comparison: Italy">
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/italy-white-pasta.jpg" alt="Close-up photograph of glossy white pasta dressed solely in melted cheese emulsion and cracked black pepper" loading="eager">
+          <span class="dish-badge">Before 1492</span>
+        </div>
+        <figcaption><strong>White Emulsions, Cheese &amp; Spice:</strong> Before red sauce, Italian pasta wore aged cheese, butter, sugar, cinnamon, and Old World pepper like modern <em>cacio e pepe</em>. <em>(Der Zahir / CC BY-SA 4.0)</em></figcaption>
+      </figure>
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/italy-pomodoro.jpg" alt="Vibrant close-up photograph of spaghetti topped with rich crimson tomato sauce and grated cheese" loading="eager">
+          <span class="dish-badge after">After 1839</span>
+        </div>
+        <figcaption><strong>Naples’ 295-Year Twist:</strong> Two centuries after Mattioli (1544), Cavalcanti’s 1839 Neapolitan cookbook finally paired reduced tomatoes with pasta—forever rewriting Italian cuisine. <em>(10Rosso / CC BY 2.0)</em></figcaption>
+      </figure>
+    </div>
 
       <div class="two-col">
         <div class="ledger-box">
@@ -955,18 +1209,37 @@ HTML_TEMPLATE = """<!doctype html>
           </details>
         </div>
       </div>
-    </section>
+  </div>
+</section>
 
-    <!-- PLATE 6: WEST AFRICA & THE ATLANTIC EXCHANGE -->
-    <section class="plate" id="west-africa">
-      <div class="plate-head">
-        <span class="kicker">Plate IV · Spotlight 3 · West Africa</span>
-        <span class="plate-num">The Two-Way Atlantic Crossing</span>
-      </div>
-      <h2>Maize raced inland in the 1500s; toxic bitter cassava waited 300 years for the interior.</h2>
-      <p class="prose-col">
-        Before European caravels anchored off Elmina, West Africa was already an independent agricultural powerhouse: Niger-basin <strong>yams</strong>, 3,000-year-old <strong>African rice (<em>Oryza glaberrima</em>)</strong>, <strong>pearl millet</strong>, <strong>sorghum</strong>, 6-week <strong>fonio</strong>, cowpeas, Bambara groundnuts, oil palm, okra, egusi seeds, and two fiery native peppers—<strong>grains of paradise (<em>Aframomum melegueta</em>)</strong> and <strong>Benin pepper (<em>Piper guineense</em> / <em>uziza</em>)</strong>. Because Portuguese ships ran directly between Brazil and West/Central African ports—entangled directly with the provisioning of coastal forts and slave ships—American crops hit the Guinea coast faster than almost anywhere in Europe, though their local adoption split dramatically in speed.
-      </p>
+<!-- BAND 6: WEST AFRICA & THE ATLANTIC EXCHANGE -->
+<section class="band alt plate" id="west-africa">
+  <div class="band-inner">
+    <div class="plate-head">
+      <span class="kicker">Plate IV · Spotlight 3 · West Africa</span>
+      <span class="plate-num">The Two-Way Atlantic Crossing</span>
+    </div>
+    <h2>Maize raced inland in the 1500s; toxic bitter cassava waited 300 years for the interior.</h2>
+    <p class="prose-col">
+      Before European caravels anchored off Elmina, West Africa was already an independent agricultural powerhouse: Niger-basin <strong>yams</strong>, 3,000-year-old <strong>African rice (<em>Oryza glaberrima</em>)</strong>, <strong>pearl millet</strong>, <strong>sorghum</strong>, 6-week <strong>fonio</strong>, cowpeas, Bambara groundnuts, oil palm, okra, egusi seeds, and two fiery native peppers—<strong>grains of paradise (<em>Aframomum melegueta</em>)</strong> and <strong>Benin pepper (<em>Piper guineense</em> / <em>uziza</em>)</strong>. Because Portuguese ships ran directly between Brazil and West/Central African ports—entangled directly with the provisioning of coastal forts and slave ships—American crops hit the Guinea coast faster than almost anywhere in Europe, though their local adoption split dramatically in speed.
+    </p>
+
+    <div class="photo-diptych" aria-label="Before and after 1492 food comparison: West Africa">
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/wafrica-yam-grains.jpg" alt="Color photograph of white Nigerian pounded yam alongside green leafy egusi soup" loading="eager">
+          <span class="dish-badge">Before 1492</span>
+        </div>
+        <figcaption><strong>Indigenous Yams, Melon Seeds &amp; Palm Greens:</strong> West African forest agriculture already anchored rich pounded yam (<em>iyan</em>) and <em>egusi</em> melon-seed stews seasoned with native peppers. <em>(Kambai Akau / CC BY-SA 4.0)</em></figcaption>
+      </figure>
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/wafrica-jollof-cassava.jpg" alt="Vibrant color photograph of West African Jollof rice served with crimson chili-tomato pepper sauce" loading="eager">
+          <span class="dish-badge after">After ~1850s</span>
+        </div>
+        <figcaption><strong>Red-Gold Remixes Along the Coast:</strong> Iconic West African Jollof rice fuses centuries-old Senegal/Niger rice traditions with New World tomatoes and <em>Capsicum</em> stews. <em>(Noahalorwu / CC BY-SA 4.0)</em></figcaption>
+      </figure>
+    </div>
 
       <div class="two-col">
         <div class="ledger-box">
@@ -1016,18 +1289,37 @@ HTML_TEMPLATE = """<!doctype html>
         <span class="wax-seal">Myth Checked</span>
         <p><strong>"Cassava replaced yams across all of West Africa in the 1500s." — Debunked.</strong> Cassava spread early in Portuguese Kongo/Angola (late 1500s–1600s), yet proud yam-growing West African interiors resisted it until the <strong>19th and early 20th centuries</strong>—surging in Lower Niger Igboland after the <strong>1918–1919 influenza pandemic</strong> labor shock (Alpern 1992; Ohadike 1981).</p>
       </div>
-    </section>
+  </div>
+</section>
 
-    <!-- PLATE 7: INDIA BEFORE CHILI, POTATO & TOMATO -->
-    <section class="plate" id="india">
-      <div class="plate-head">
-        <span class="kicker">Plate V · Spotlight 4 · India</span>
-        <span class="plate-num">Goa 1510* → Modern Curries</span>
-      </div>
-      <h2>Medieval Indian cooks built heat from black and long pepper—and waited centuries for potatoes and tomatoes.</h2>
-      <p class="prose-col">
-        Before Vasco da Gama reached Calicut (1498) and Afonso de Albuquerque seized <strong>Goa (1510)</strong>, Indian royal and temple kitchens—from the Chalukya <em>Manasollasa</em> (c. 1130 CE) to the Sultanate <em>Ni'matnama</em> (c. 1500) and even Akbar’s late-16th-century <em>Ain-i-Akbari</em> (c. 1590)—knew zero chilies, tomatoes, potatoes, or cashews. Heat came from Malabar <strong>black pepper (<em>maricha</em>)</strong>, fragrant <strong>long pepper (<em>pippali</em>)</strong>, ginger, mustard, and asafoetida (<em>hing</em>); sourness came from <strong>tamarind, <em>kokum</em>, dried mango (<em>amchur</em>), sour yogurt, and pomegranate seeds (<em>anardana</em>)</strong>; gravies thickened with almonds, white poppy seeds (<em>posto</em>), coconut, and lentil flours; and starchy tubers meant <strong><em>suran</em> (elephant foot yam)</strong> and <strong><em>arbi</em> (taro)</strong>.
-      </p>
+<!-- BAND 7: INDIA BEFORE CHILI, POTATO & TOMATO -->
+<section class="band paper plate" id="india">
+  <div class="band-inner">
+    <div class="plate-head">
+      <span class="kicker">Plate V · Spotlight 4 · India</span>
+      <span class="plate-num">Goa 1510* → Modern Curries</span>
+    </div>
+    <h2>Medieval Indian cooks built heat from black and long pepper—and waited centuries for potatoes and tomatoes.</h2>
+    <p class="prose-col">
+      Before Vasco da Gama reached Calicut (1498) and Afonso de Albuquerque seized <strong>Goa (1510)</strong>, Indian royal and temple kitchens—from the Chalukya <em>Manasollasa</em> (c. 1130 CE) to the Sultanate <em>Ni'matnama</em> (c. 1500) and even Akbar’s late-16th-century <em>Ain-i-Akbari</em> (c. 1590)—knew zero chilies, tomatoes, potatoes, or cashews. Heat came from Malabar <strong>black pepper (<em>maricha</em>)</strong>, fragrant <strong>long pepper (<em>pippali</em>)</strong>, ginger, mustard, and asafoetida (<em>hing</em>); sourness came from <strong>tamarind, <em>kokum</em>, dried mango (<em>amchur</em>), sour yogurt, and pomegranate seeds (<em>anardana</em>)</strong>; gravies thickened with almonds, white poppy seeds (<em>posto</em>), coconut, and lentil flours; and starchy tubers meant <strong><em>suran</em> (elephant foot yam)</strong> and <strong><em>arbi</em> (taro)</strong>.
+    </p>
+
+    <div class="photo-diptych" aria-label="Before and after 1492 food comparison: India">
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/india-pre-chili-spices.jpg" alt="Close-up photograph of whole dried Indian long pepper (pippali / Piper longum) spikes" loading="eager">
+          <span class="dish-badge">Before 1492</span>
+        </div>
+        <figcaption><strong><em>Pippali</em> (Long Pepper) &amp; Native Souring:</strong> Whole dried <em>Piper longum</em> spikes and Malabar black pepper supplied royal Indian pungency alongside tamarind and ginger—long before chilies existed. <em>(Gaurav Dhwaj Khadka / CC BY-SA 4.0)</em></figcaption>
+      </figure>
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/india-vindaloo.jpg" alt="Color photograph of rich brick-red vindaloo curry served with steamed white basmati rice and naan" loading="eager">
+          <span class="dish-badge after">After 1580s</span>
+        </div>
+        <figcaption><strong>Fiery Red Indo-Portuguese Alchemy:</strong> Chilies democratized heat in Goa after the 1580s, turning Portuguese sailors’ garlic-vinegar pork into crimson <em>vindaloo</em>. <em>(JIP / CC BY-SA 3.0)</em></figcaption>
+      </figure>
+    </div>
 
       <div class="two-col">
         <div class="ledger-box">
@@ -1066,18 +1358,37 @@ HTML_TEMPLATE = """<!doctype html>
           </div>
         </div>
       </div>
-    </section>
+  </div>
+</section>
 
-    <!-- PLATE 8: THAILAND BEFORE THE CHILI PEPPER (CLIMAX) -->
-    <section class="plate" id="thailand">
-      <div class="plate-head">
-        <span class="kicker">Plate VI · Spotlight 5 (Climax) · Thailand</span>
-        <span class="plate-num">Before &amp; After 1516* / 1854</span>
-      </div>
-      <h2>What did <em>Thai food</em> taste like before the chili pepper?</h2>
-      <p class="prose-col">
-        Here is the answer to the riddle: pre-chili Sukhothai (1238–1438) and early Ayutthaya kitchens were <em>never</em> bland. As King Ramkhamhaeng’s 1292 stele boasted (<em>"In the water there are fish, in the fields there is rice"</em>), Siamese cooks already mastered the tightrope of sour <strong>tamarind, lime, and <em>makrut</em></strong>, sweet <strong>palm sugar</strong>, rich <strong>coconut milk</strong>, and deep umami from <strong>fermented fish (<em>pla ra</em>), fish sauce (<em>nam pla</em>), and shrimp paste (<em>kapi</em>)</strong>—driving their heat with an arsenal of nine Old World aromatics: <strong>black pepper (<em>Piper nigrum</em>), long pepper (<em>dipli</em>), galangal (<em>kha</em>), ginger (<em>khing</em>), fingerroot (<em>krachai</em>), garlic, shallots, holy basil, and northern citrus-numbing <em>makwaen</em> prickly ash</strong>. You can still taste that world today in chili-free <em>kaeng liang</em>, a peppercorn-and-rhizome vegetable broth.
-      </p>
+<!-- BAND 8: THAILAND BEFORE THE CHILI PEPPER (CLIMAX) -->
+<section class="band alt plate" id="thailand">
+  <div class="band-inner">
+    <div class="plate-head">
+      <span class="kicker">Plate VI · Spotlight 5 (Climax) · Thailand</span>
+      <span class="plate-num">Before &amp; After 1516* / 1854</span>
+    </div>
+    <h2>What did <em>Thai food</em> taste like before the chili pepper?</h2>
+    <p class="prose-col">
+      Here is the answer to the riddle: pre-chili Sukhothai (1238–1438) and early Ayutthaya kitchens were <em>never</em> bland. As King Ramkhamhaeng’s 1292 stele boasted (<em>"In the water there are fish, in the fields there is rice"</em>), Siamese cooks already mastered the tightrope of sour <strong>tamarind, lime, and <em>makrut</em></strong>, sweet <strong>palm sugar</strong>, rich <strong>coconut milk</strong>, and deep umami from <strong>fermented fish (<em>pla ra</em>), fish sauce (<em>nam pla</em>), and shrimp paste (<em>kapi</em>)</strong>—driving their heat with an arsenal of nine Old World aromatics: <strong>black pepper (<em>Piper nigrum</em>), long pepper (<em>dipli</em>), galangal (<em>kha</em>), ginger (<em>khing</em>), fingerroot (<em>krachai</em>), garlic, shallots, holy basil, and northern citrus-numbing <em>makwaen</em> prickly ash</strong>. You can still taste that world today in chili-free <em>kaeng liang</em>, a peppercorn-and-rhizome vegetable broth.
+    </p>
+
+    <div class="photo-diptych" aria-label="Before and after 1492 food comparison: Thailand">
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/thailand-pre-chili-aromatics.jpg" alt="Fresh bundles of bright white galangal rhizomes, glossy kaffir lime leaves, and herbs at a Thai market" loading="eager">
+          <span class="dish-badge">Before 1516*</span>
+        </div>
+        <figcaption><strong>Galangal, <em>Makrut</em> Lime &amp; Peppercorn Fire:</strong> Sukhothai and Ayutthaya kitchens built blazing aromatic broths from galangal, ginger, fingerroot, holy basil, <em>makrut</em>, and peppercorns. <em>(PattayaPatrol / CC BY-SA 4.0)</em></figcaption>
+      </figure>
+      <figure class="dish-card">
+        <div class="dish-media">
+          <img src="assets/columbian-foodways/thailand-som-tam.jpg" alt="Color photograph of Thai som tam green papaya salad with shredded papaya, red bird's-eye chilies, tomatoes, and roasted peanuts" loading="eager">
+          <span class="dish-badge after">After ~1854–1950s</span>
+        </div>
+        <figcaption><strong>Four Continents in One Mortar (<em>Som Tam Thai</em>):</strong> Shredded Mesoamerican green papaya, red tomatoes, Bolivian peanuts, and fiery <em>Capsicum</em> chilies—pounded in Thai street stalls since the mid-20th century. <em>(lazy fri13th / CC BY 2.0)</em></figcaption>
+      </figure>
+    </div>
 
       <div class="two-col">
         <div class="ledger-box">
@@ -1142,15 +1453,17 @@ HTML_TEMPLATE = """<!doctype html>
         <span class="wax-seal">Myth Checked</span>
         <p><strong>"Thai food was mild before chilies—and <em>som tam</em> is centuries old." — Both debunked.</strong> Pre-1500s Siam used black pepper, long pepper, northern <em>makwaen</em>, and fiery rhizomes. Meanwhile, all four signature ingredients of <em>som tam Thai</em> are New World immigrants; only sour-fruit mortar pounding (<em>tam som</em>) is ancient, green papaya salad is absent from Rama II (c. 1800) and Bangkok cookbooks (1890, 1908), and it surged in Bangkok during the <strong>1950s–1960s</strong> after the <strong>1955–1957 Mittraphap Highway</strong> linked Isan to the capital.</p>
       </div>
-    </section>
+  </div>
+</section>
 
-    <!-- PLATE 9: SOURCES & ABOUT THESE NUMBERS -->
-    <section class="plate" id="sources">
-      <div class="plate-head">
-        <span class="kicker">Plate VII · Sources &amp; Methodology</span>
-        <span class="plate-num">About These Numbers</span>
-      </div>
-      <h2>Sources &amp; "About These Numbers"</h2>
+<!-- BAND 9: SOURCES & ABOUT THESE NUMBERS -->
+<section class="band paper plate" id="sources">
+  <div class="band-inner">
+    <div class="plate-head">
+      <span class="kicker">Plate VII · Sources &amp; Methodology</span>
+      <span class="plate-num">About These Numbers</span>
+    </div>
+    <h2>Sources &amp; "About These Numbers"</h2>
       <div class="sources-grid">
         <div>
           <h3>How uncertainty &amp; caveats are handled</h3>
@@ -1167,7 +1480,7 @@ HTML_TEMPLATE = """<!doctype html>
             <strong>4 · Global foreign-crop share caveat:</strong> Khoury et al.’s (2016) <strong>65.8% (±1.8%)</strong> measures reliance on <em>all</em> foreign crop regions combined, not Americas-only crops.
           </p>
           <p>
-            <strong>5 · Open licenses:</strong> Typography uses <em>EB Garamond</em> and <em>Source Sans 3</em> (SIL Open Font License 1.1), embedded offline. World coastlines derive from Natural Earth 1:10m Admin-0 Countries (public domain).
+            <strong>5 · Open licenses &amp; imagery:</strong> Typography uses <em>EB Garamond</em> and <em>Source Sans 3</em> (SIL Open Font License 1.1), embedded offline. World coastlines derive from Natural Earth 1:10m Admin-0 Countries (public domain). Botanical hero plates derive from the Rijksmuseum (<code>CC0</code>), Wellcome Collection (<code>CC BY 4.0</code>), and Köhler’s <em>Medizinal-Pflanzen</em> (1897, public domain). Dish &amp; spice photographs are <code>CC0</code> / <code>CC BY</code> / <code>CC BY-SA</code> works from Wikimedia Commons (Ben Harris, Der Zahir, 10Rosso, Kambai Akau, Noahalorwu, Gaurav Dhwaj Khadka, JIP, PattayaPatrol, lazy fri13th); the pre-potato Irish oats &amp; <em>bánbhia</em> panel is a bespoke editorial illustration rather than archival documentation. Full URLs and licensing details live in <code>proj/columbian-foodways/img/rights.md</code>.
           </p>
         </div>
 
@@ -1183,10 +1496,8 @@ HTML_TEMPLATE = """<!doctype html>
           </ul>
         </div>
       </div>
-    </section>
-
   </div>
-</div>
+</section>
 
 <script>
 (function() {
@@ -1679,6 +1990,34 @@ HTML_TEMPLATE = """<!doctype html>
 
   // Initial static frame of Route 1 (Chili -> Goa & Thailand) framed clearly on load
   renderRoute("chili", false);
+})();
+</script>
+<script>
+(function() {
+  const bar = document.getElementById("voyageProgress");
+  const links = Array.from(document.querySelectorAll(".voyage-links a"));
+  const sections = links.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+
+  function updateProgress() {
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+    if (bar) bar.style.width = pct.toFixed(1) + "%";
+  }
+  window.addEventListener("scroll", updateProgress, { passive: true });
+  window.addEventListener("resize", updateProgress);
+  updateProgress();
+
+  if ("IntersectionObserver" in window && sections.length) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const id = "#" + e.target.id;
+          links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === id));
+        }
+      });
+    }, { rootMargin: "-25% 0px -60% 0px" });
+    sections.forEach(s => obs.observe(s));
+  }
 })();
 </script>
 </body>

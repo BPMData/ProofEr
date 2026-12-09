@@ -1,1 +1,1 @@
-{"ts": 1796403043.469364, "sha256": "38fa8331ead4718f3d73b6520488d6a46a7a808be32a4c9462ce2064a3de0f7e", "cmd": "python3 tools/check_offline.py && npx prettier --check index.html"}
+{"ts": 1796851721.3173811, "sha256": "25c7a56a98552a8eee9ddc8bb6d2404a2048c7a380fac0ab76984e9f55b214d5", "cmd": "npx prettier --check proj/columbian-foodways/ index.html && python3 tools/check_offline.py"}

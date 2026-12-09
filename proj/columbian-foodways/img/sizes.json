@@ -1,0 +1,223 @@
+{
+  "india-pre-chili-spices": {
+    "full": {
+      "h": 1050,
+      "kb": 291,
+      "w": 1400
+    },
+    "src": {
+      "file": "india-pre-chili-spices.jpg",
+      "h": 3024,
+      "w": 4032
+    },
+    "thumb": {
+      "h": 480,
+      "kb": 64,
+      "w": 640
+    }
+  },
+  "india-vindaloo": {
+    "full": {
+      "h": 1050,
+      "kb": 169,
+      "w": 1400
+    },
+    "src": {
+      "file": "india-vindaloo.jpg",
+      "h": 3024,
+      "w": 4032
+    },
+    "thumb": {
+      "h": 480,
+      "kb": 42,
+      "w": 640
+    }
+  },
+  "ireland-oats-dairy": {
+    "full": {
+      "h": 756,
+      "kb": 200,
+      "w": 1344
+    },
+    "src": {
+      "file": "ireland-oats-dairy.jpg",
+      "h": 756,
+      "w": 1344
+    },
+    "thumb": {
+      "h": 360,
+      "kb": 43,
+      "w": 640
+    }
+  },
+  "ireland-potatoes": {
+    "full": {
+      "h": 937,
+      "kb": 98,
+      "w": 1400
+    },
+    "src": {
+      "file": "ireland-potatoes.jpg",
+      "h": 2592,
+      "w": 3872
+    },
+    "thumb": {
+      "h": 428,
+      "kb": 19,
+      "w": 640
+    }
+  },
+  "italy-pomodoro": {
+    "full": {
+      "h": 1050,
+      "kb": 209,
+      "w": 1400
+    },
+    "src": {
+      "file": "italy-pomodoro.jpg",
+      "h": 1704,
+      "w": 2272
+    },
+    "thumb": {
+      "h": 480,
+      "kb": 44,
+      "w": 640
+    }
+  },
+  "italy-white-pasta": {
+    "full": {
+      "h": 931,
+      "kb": 81,
+      "w": 1400
+    },
+    "src": {
+      "file": "italy-white-pasta.jpg",
+      "h": 2000,
+      "w": 3008
+    },
+    "thumb": {
+      "h": 426,
+      "kb": 22,
+      "w": 640
+    }
+  },
+  "plate-chili": {
+    "full": {
+      "h": 1400,
+      "kb": 275,
+      "w": 1131
+    },
+    "src": {
+      "file": "plate-chili.jpg",
+      "h": 3132,
+      "w": 2530
+    },
+    "thumb": {
+      "h": 640,
+      "kb": 65,
+      "w": 517
+    }
+  },
+  "plate-potato": {
+    "full": {
+      "h": 1400,
+      "kb": 186,
+      "w": 1050
+    },
+    "src": {
+      "file": "plate-potato.jpg",
+      "h": 4494,
+      "w": 3372
+    },
+    "thumb": {
+      "h": 640,
+      "kb": 35,
+      "w": 480
+    }
+  },
+  "plate-tomato": {
+    "full": {
+      "h": 1400,
+      "kb": 710,
+      "w": 874
+    },
+    "src": {
+      "file": "plate-tomato.jpg",
+      "h": 3402,
+      "w": 2125
+    },
+    "thumb": {
+      "h": 640,
+      "kb": 438,
+      "w": 400
+    }
+  },
+  "thailand-pre-chili-aromatics": {
+    "full": {
+      "h": 933,
+      "kb": 163,
+      "w": 1400
+    },
+    "src": {
+      "file": "thailand-pre-chili-aromatics.jpg",
+      "h": 3712,
+      "w": 5568
+    },
+    "thumb": {
+      "h": 427,
+      "kb": 44,
+      "w": 640
+    }
+  },
+  "thailand-som-tam": {
+    "full": {
+      "h": 1050,
+      "kb": 183,
+      "w": 1400
+    },
+    "src": {
+      "file": "thailand-som-tam.jpg",
+      "h": 3024,
+      "w": 4032
+    },
+    "thumb": {
+      "h": 480,
+      "kb": 46,
+      "w": 640
+    }
+  },
+  "wafrica-jollof-cassava": {
+    "full": {
+      "h": 927,
+      "kb": 149,
+      "w": 1400
+    },
+    "src": {
+      "file": "wafrica-jollof-cassava.jpg",
+      "h": 3264,
+      "w": 4928
+    },
+    "thumb": {
+      "h": 424,
+      "kb": 35,
+      "w": 640
+    }
+  },
+  "wafrica-yam-grains": {
+    "full": {
+      "h": 933,
+      "kb": 88,
+      "w": 1400
+    },
+    "src": {
+      "file": "wafrica-yam-grains.jpg",
+      "h": 4724,
+      "w": 7087
+    },
+    "thumb": {
+      "h": 427,
+      "kb": 26,
+      "w": 640
+    }
+  }
+}
