@@ -45,11 +45,11 @@ description: >-
 
 ## Step 3 — Bespoke AI Splash Fallback (Strict Boundary)
 Use Antigravity's native `image-generator` subagent **only after** searching PD archives and **only** on rows tagged `[AI SPLASH FALLBACK OK]`:
-- **Allowed:** Editorial splash illustrations—conceptual openers, visual metaphors, or period industrial/culinary vignettes (e.g., an old-timey confectioner churning a vat of bubblegum)—rendered in a flat-ink editorial illustration style rather than fake historical photography.
-  - **Editorial illustration prompt rules (drawn from sibling repo `BET-E`'s `midcentury-illustrated` style):**
-    - Lock to 3–4 flat gouache / screenprint / ink-crosshatch colours matching the piece's palette on warm matte cream paper (`NOT photorealistic, NOT a photograph, NOT 3D, NOT modern digital vector clipart`).
-    - Ask for `full-bleed edge-to-edge` art with `no text, no captions, no labels, no book pages, no borders` (never say `"scanned from a book page"` or `"vintage magazine page"`, which causes baked-in gutters and gibberish type).
-    - Generate one splash at a time through a single `image-generator` subagent, visually inspect the output (`read_file` on the generated path), and regenerate if you spot garbled text, extra limbs/hands, or unintended borders. Never invoke external OpenRouter keys unless explicitly authorized.
+- **Allowed:** Bespoke editorial splash art—conceptual openers, visual metaphors, or imagined period scenes (e.g., an old-timey confectioner churning a vat of bubblegum)—tailored to **the piece's own aesthetic** in `brief.md` and `layout.md` (woodcut, engraving, painted plate, screenprint/gouache, poster illustration, etc.—never force every piece into one house look).
+  - **Prompt hygiene (general craft lessons from sibling repo `BET-E`):**
+    - Match the piece's palette and medium directly, and **never fake archival photography or historical artifacts** (keep generated splashes unmistakably editorial illustration, not faux vintage photos).
+    - Ask for clean `full-bleed edge-to-edge` artwork with `no text, no captions, no labels, no book gutters, no borders` (avoid phrases like `"scanned from a book page"` or `"vintage magazine page"`, which induce fake margins and gibberish lettering).
+    - Generate one splash at a time through a single `image-generator` subagent, visually inspect the output (`read_file`), and regenerate if you spot garbled lettering, extra hands/limbs, or unintended borders. Never invoke external OpenRouter keys unless explicitly authorized.
 - **Strictly Forbidden (zero exceptions):**
   - Never use AI to recreate, approximate, or "replace" a real painting, artwork, sculpture, famous monument, landmark, map, manuscript, newspaper clipping, historical photograph, or named historical person.
   - Never use AI for human-trauma, famine, war, atrocity, or documentary victim imagery (`CRAFT.md` §8).
