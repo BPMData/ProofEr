@@ -3,7 +3,7 @@
   "proj/columbian-foodways/stills/concept-b-botanical-herbarium.png": 1796230402.814924,
   "proj/columbian-foodways/stills/concept-c-port-dispatch.png": 1796230403.005068,
   "proj/columbian-foodways/stills/still-thailand-dense.png": 1796230381.556854,
-  "proj/columbian-foodways/qa/hero_desktop.png": 1796242510.260355,
+  "proj/columbian-foodways/qa/hero_desktop.png": 1796851706.5598102,
   "_sha256_pngs": {
     "5faa344e93f08d662a0c4250cebcd75e20f6370803a86328ff7cc57273abd2ea": [
       "proj/columbian-foodways/qa/hero_desktop.png",
@@ -35,11 +35,27 @@
       "proj/columbian-foodways/qa/flyover_cape_check.png",
       "proj/columbian-foodways/qa/desktop.png",
       "proj/columbian-foodways/qa/phone.png"
+    ],
+    "c2d62a1de03a4ca1341ebc60f7b00cd3ed50482b7aa41bba5a68c77fb6490772": [
+      "proj/columbian-foodways/qa/hero_desktop.png",
+      "proj/columbian-foodways/qa/toll_band.png",
+      "proj/columbian-foodways/qa/desktop.png"
+    ],
+    "25c7a56a98552a8eee9ddc8bb6d2404a2048c7a380fac0ab76984e9f55b214d5": [
+      "proj/columbian-foodways/qa/hero_desktop.png",
+      "proj/columbian-foodways/qa/toll_band.png",
+      "proj/columbian-foodways/qa/italy_diptych.png",
+      "proj/columbian-foodways/qa/thailand_diptych.png",
+      "proj/columbian-foodways/qa/desktop.png",
+      "proj/columbian-foodways/qa/phone.png"
     ]
   },
-  "proj/columbian-foodways/qa/desktop.png": 1796242512.776835,
-  "proj/columbian-foodways/qa/phone.png": 1796242514.221173,
+  "proj/columbian-foodways/qa/desktop.png": 1796851714.53809,
+  "proj/columbian-foodways/qa/phone.png": 1796851715.607393,
   "proj/columbian-foodways/qa/print_check.png": 1796239462.859833,
   "proj/columbian-foodways/qa/atlas_check.png": 1796239496.70735,
-  "proj/columbian-foodways/qa/flyover_cape_check.png": 1796242510.9183822
+  "proj/columbian-foodways/qa/flyover_cape_check.png": 1796242510.9183822,
+  "proj/columbian-foodways/qa/toll_band.png": 1796851707.849319,
+  "proj/columbian-foodways/qa/italy_diptych.png": 1796851708.810902,
+  "proj/columbian-foodways/qa/thailand_diptych.png": 1796851709.8005838
 }
