@@ -1,11 +1,15 @@
 # STATUS: holocaust-by-country
 
 - **Page:** published, `pieces/holocaust-by-country.html` (pre-ProofEr; unchanged).
-- **Motion essay:** Stage `concepts` (Dec 7; was `figures` Dec 1). `figures.md` records the page's figures, extracted by script (22
+- **Motion essay:** Stage `research` (Dec 7: back from concepts for the takeaway's second layer; budget now standard). `figures.md` records the page's figures, extracted by script (22
   countries + totals from two tables, country-panel numbers quoted as published, footer numbers). One light
   spot-check: totals and Poland match; source sites were blocked by the network, so the rest went unchecked.
-- **Kit:** EOMD kit v0.4.0 synced into `vendor/eomd-kit/` (Dec 7; engine, scenes, transitions, portrait layouts,
+- **Kit:** EOMD kit v0.5.0 synced into `vendor/eomd-kit/` (Dec 7; GPU letter-by-letter type, engine, scenes, transitions, portrait layouts,
   text tracks, drone bed, sources chapter). Next: outline/storyboard, then concepts and stills. Motion-essay
   questions answered Dec 1 (`brief.md`); open: which countries, the closing takeaway's wording, loudness target.
 - **Note:** 12 country-panel numbers (Poland, Bohemia-Moravia, Latvia, Yugoslavia) have no linked panel source; the
   page cites USHMM, Yad Vashem and others generally. Marked *client-verified* in `figures.md`.
+- **Round 2 research (Dec 7):** why governments that could choose chose so differently. Prompts in
+  `research/prompts.md`; 4 Sonnet workers (W1 comparative/Fein, W2 Romania/Slovakia/Croatia, W3 Bulgaria/Italy/
+  Finland/Denmark, W4 Hungary + timing) writing to `research/workers/pass1/`; Bryan runs `research/chatgpt-prompt.md`
+  (what shaped prewar antisemitism) in ChatGPT deep research.
