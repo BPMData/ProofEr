@@ -1,0 +1,155 @@
+{
+  "id": "G01_reconcile_and_modern_scale",
+  "angle": "reconcile_and_scale",
+  "findings": [
+    {
+      "claim": "The 'pewter-plate lead poisoning' explanation for early European and American resistance to tomatoes is a debunked modern urban legend, not a documented historical cause.",
+      "value_or_range": "Debunked urban legend (0 verified contemporary primary accounts)",
+      "unit": "historical consensus",
+      "sources": [
+        "David Gentilcore (2010), Pomodoro! A History of the Tomato in Italy (Columbia University Press)",
+        "Andrew F. Smith (1994), The Tomato in America: Early History, Culture, and Cookery (University of South Carolina Press)"
+      ],
+      "disagreements_or_caveats": "Popularized in modern media (notably K. Annabelle Smith, 2013, Smithsonian Magazine), which conflated two real facts: (1) early pewter alloys contained lead and acidic foods (tomato pH ~4.0-4.6) can accelerate lead leaching on prolonged contact, and (2) elites in Northern Europe feared tomatoes. However, exhaustive archival surveys by Smith (1994) and Gentilcore (2010) find no contemporary accounts blaming pewter-leached lead. Toxicologically, lead poisoning is chronic/cumulative rather than an acute single-meal event; elites ate far more common acidic items (wine, vinegar, fruit sauces) off pewter without blaming them; real lead poisoning among elites came primarily from lead-glazed ceramics, lead-lined wine vats, pipes, and lead acetate wine sweeteners. Actual historical resistance stemmed from Solanaceae (nightshade) toxicity associations (Pietro Andrea Mattioli 1544; John Gerard 1597 Herball) and Galenic humoral medicine ('cold and moist', generating melancholy humors).",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Global share of national food supplies and agricultural production derived from 'foreign crops' (domesticated outside the region of consumption) in Khoury et al. (2016).",
+      "value_or_range": "65.8% (±1.8%) of calories; 66.6% of protein; 73.7% of fat; 68.7% of food weight (68.7% overall supply mean; 69.3% of crop production)",
+      "unit": "% of national food supply / production",
+      "sources": [
+        "Khoury, C. K. et al. (2016), 'Origins of food crops connect countries worldwide', Proceedings of the Royal Society B, 283(1832): 20160792",
+        "Alliance of Bioversity International & CIAT / Crop Trust summary of Khoury et al. (2016)"
+      ],
+      "disagreements_or_caveats": "Analyzed 151 crops across 177 countries (98.5% of world population) over 1961-2011. Caveat: These headline numbers measure total 'foreign-origin' reliance (all non-local Vavilovian regions combined), not exclusively Americas-origin crops. Reliance varies sharply by geography: regions distant from ancient centers of diversity (Northern Europe, North America, Australasia, southern Africa) depend on foreign crops for ~70%-90%+ of calories, whereas countries inside major centers of diversity (e.g., Bangladesh in South Asia, Niger in West Africa) show ~20% foreign-crop calorie reliance.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Exact aggregate percentage of calories in Europe, Sub-Saharan Africa, and Asia derived specifically from Americas-origin crops in Khoury et al. (2016).",
+      "value_or_range": "Not reported as single continent-to-continent aggregate percentages in main text (available only at country/region-of-diversity matrix level in Supplementary Table S3 / Dryad dataset)",
+      "unit": "% of regional kcal/capita/day",
+      "sources": [
+        "Khoury, C. K. et al. (2016), Proceedings of the Royal Society B, 283(1832): 20160792 (and Electronic Supplementary Material Table S3)"
+      ],
+      "disagreements_or_caveats": "Main-text results emphasize overall foreign-crop reliance (65.8% calories globally) and illustrative national examples (e.g., Mexico >48% calories from Central American/Mexican native crops). Exact aggregated Americas->Europe, Americas->Asia, and Americas->Sub-Saharan Africa calorie shares require direct computation from Supplementary Table S3 / Dryad data files and cannot be cited as exact region-wide summary percentages from the paper's narrative alone.",
+      "confidence": "LOW CONFIDENCE"
+    },
+    {
+      "claim": "China and Asia's share of global potato (Solanum tuberosum) production (2022-2023 FAOSTAT).",
+      "value_or_range": "China: 24.3%-25.5% (~92.4-95.6M t in 2022; ~93.5M t in 2023 out of ~375.9-386.7M t world); Asia total: ~45%-46% (~175.8M t in 2023)",
+      "unit": "% of global production (metric tonnes)",
+      "sources": [
+        "FAOSTAT Crops and Livestock Products database (2022-2023)",
+        "FAO / Potato industry statistical syntheses citing FAOSTAT 2023 release"
+      ],
+      "disagreements_or_caveats": "Minor differences (~383.0M t vs. ~386.7M t world total in 2023) reflect routine FAOSTAT annual revisions and provisional vs. finalized national reporting.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "China's share of global sweet potato (Ipomoea batatas) production (FAOSTAT).",
+      "value_or_range": "51%-55% (China ~46-52M tonnes out of ~85-92M tonnes global; some reporting cycles cite up to ~102M t global)",
+      "unit": "% of global production (metric tonnes)",
+      "sources": [
+        "FAOSTAT Crops and Livestock Products database",
+        "Peer-reviewed sweet potato reviews citing FAOSTAT (MDPI; Frontiers in Plant Science)"
+      ],
+      "disagreements_or_caveats": "China remains >50% of world output, though its share has gradually declined from >75%-80% in earlier decades as Sub-Saharan African production (Malawi, Nigeria, Tanzania) expanded.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "India's and Asia's share of global dry and green chili/pepper production (FAOSTAT).",
+      "value_or_range": "Dry chillies & peppers: India ~35%-48% (~1.87-2.04M t in 2022; ~1.90-2.78M t in 2023 out of ~5.0-5.82M t world). Green chillies & peppers: China ~38%-40% (~16.0-17.3M t), India ~11%-13% (~5.3M t), Asia >75% (out of ~44-45M t world)",
+      "unit": "% of global production (metric tonnes)",
+      "sources": [
+        "FAOSTAT ('Chillies and peppers, dry' and 'Chillies and peppers, green')",
+        "CABI Digital Library / Oxford University Press citations of FAOSTAT 2022-2023 data"
+      ],
+      "disagreements_or_caveats": "FAOSTAT splits Capsicum and Pimenta into 'green' (fresh vegetable) and 'dry' (spice). India's 2023 dry chili figure varies between ~1.90M t (earlier FAO dissemination) and ~2.78M t (revised/national horticulture alignment), creating the 35%-48% share span. Note also that FAOSTAT groups Pimenta spp. (allspice) with Capsicum in this item, though Capsicum dominates volume.",
+      "confidence": "MEDIUM-HIGH"
+    },
+    {
+      "claim": "Maize and cassava caloric contributions in Sub-Saharan Africa (SSA).",
+      "value_or_range": "Maize: >=30% of total calorie intake across large parts of SSA (>300 kcal/capita/day regional average; 30%-50% in East/Southern Africa). Cassava: 30%-55% of total daily calories in high-consumption Central/West African countries (e.g., 50%-55% in DRC & Republic of Congo; 30%-40% in Angola & Mozambique), primary calorie staple for ~65% of population in peak zones",
+      "unit": "% of total dietary energy supply (kcal/capita/day)",
+      "sources": [
+        "FAOSTAT Food Balance Sheets / FAO regional food security reports (SSA total DES ~2,545-2,583 kcal/capita/day)",
+        "Shiferaw, B. et al. (2011), 'Crops that feed the world 6. Past successes and future challenges to the role played by maize in global food security', Food Security / CGIAR-CIMMYT"
+      ],
+      "disagreements_or_caveats": "Reliance is sharply split geographically within SSA: maize dominates East and Southern Africa, while cassava dominates Central and parts of West Africa. Exact SSA-wide combined % for 2022-2023 requires summing FAOSTAT Food Balance Sheet country series; country-level ranges (30%-55%) are well documented.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pure capsaicin (Capsicum chili) Scoville Heat Unit (SHU) benchmark.",
+      "value_or_range": "16,000,000 SHU (pure capsaicin); 15,000,000 SHU (pure dihydrocapsaicin)",
+      "unit": "Scoville Heat Units (SHU)",
+      "sources": [
+        "Todd, P. H., Bensinger, M. G., & Biftu, T. (1977), 'Determination of pungency due to Capsicum by gas-liquid chromatography', Journal of Food Science",
+        "NIST / Peer-reviewed TRPV1 and analytical chemistry literature"
+      ],
+      "disagreements_or_caveats": "Analytically pure capsaicin crystals are the standard 16,000,000 SHU benchmark (~100% pure capsaicinoids; dihydrocapsaicin is ~15,000,000 SHU). Modern HPLC/GLC converts ppm of capsaicinoids to SHU using ~15-16 SHU per ppm depending on capsaicinoid composition.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pure piperine (Piper nigrum black pepper & Piper longum long pepper) comparative Scoville equivalent.",
+      "value_or_range": "100,000-200,000 SHU (most commonly cited at ~100,000 SHU, ~1% of capsaicin potency by weight)",
+      "unit": "Comparative Scoville Heat Units (SHU)",
+      "sources": [
+        "Govindarajan, V. S., & Stahl, W. H. (1977), 'Pepper—Chemistry, Technology, and Quality Evaluation', CRC Critical Reviews in Food Science and Nutrition, 9(2): 115-225",
+        "Govindarajan, V. S. (1979), 'Pungency: The Stimuli and Their Evaluation', ACS Symposium Series Vol. 115, pp. 53-91"
+      ],
+      "disagreements_or_caveats": "Wilbur Scoville's 1912 organoleptic test was designed solely for Capsicum capsaicinoids; non-capsaicinoid SHU values are comparative threshold conversions (~100x weaker than capsaicin, yielding ~100,000-160,000 SHU, with some references extending to 200,000 SHU). Whole peppercorns have far lower effective heat: P. nigrum contains ~2%-9% piperine by dry weight, while P. longum contains ~0.3%-2% piperine alongside secondary amides (piperlongumine, piperlonguminine, retrofractamides).",
+      "confidence": "MEDIUM"
+    },
+    {
+      "claim": "Pure [6]-gingerol and [6]-shogaol (Zingiber officinale ginger) Scoville equivalents.",
+      "value_or_range": "[6]-gingerol: 60,000-60,570 SHU (60,570 ± 2.43 SHU measured); [6]-shogaol: 150,000-160,000 SHU (150,000 ± 8.38 SHU measured)",
+      "unit": "Scoville Heat Units (SHU)",
+      "sources": [
+        "Narasimhan, S., & Govindarajan, V. S. (1978), 'Evaluation of spices and oleoresins. VI. Pungency of ginger components, gingerols and shogaols and quality', International Journal of Food Science & Technology (J. Food Technol.), 13(1): 31-36",
+        "Compound Chemistry / secondary food-chemistry summaries citing CFTRI sensory threshold assays"
+      ],
+      "disagreements_or_caveats": "Narasimhan & Govindarajan (1978) at CFTRI directly assayed TLC-purified gingerol (60,570 SHU) and shogaol (150,000 SHU), proving shogaols (formed by dehydrating gingerols during drying/cooking) are >2x as pungent as fresh-ginger gingerols. Later secondary tables commonly round these to 60,000 and 160,000 SHU.",
+      "confidence": "HIGH"
+    },
+    {
+      "claim": "Pure zingerone (cooked/stored ginger, Zingiber officinale) pungency benchmark.",
+      "value_or_range": "~50,000 SHU (unverified secondary estimate); peer-reviewed/flavor-chemistry aqueous sensory threshold 5-15 ppm (sweet-spicy), biting warmth ~80 ppm",
+      "unit": "SHU (estimated) / ppm sensory threshold",
+      "sources": [
+        "Narasimhan, S., & Govindarajan, V. S. (1978), International Journal of Food Science & Technology, 13(1): 31-36",
+        "Structural/TRPV1 cryo-EM and mutagenesis literature (PMC/eLife) & The Good Scents Company flavor threshold catalog"
+      ],
+      "disagreements_or_caveats": "Zingerone forms from retro-aldol cleavage of gingerols during prolonged cooking/storage. Because it lacks capsaicin's long hydrophobic aliphatic tail, its TRPV1 activation efficacy is drastically lower. While ~50,000 SHU appears in secondary tables, no rigorous peer-reviewed Scoville panel equivalent matching Narasimhan & Govindarajan's gingerol/shogaol assay was verified for pure zingerone; treat the 50,000 SHU figure as LOW CONFIDENCE.",
+      "confidence": "LOW CONFIDENCE"
+    },
+    {
+      "claim": "Pure [6]-paradol (West African grains of paradise / melegueta pepper, Aframomum melegueta) pungency benchmark.",
+      "value_or_range": "No direct peer-reviewed Scoville (SHU) value exists; human TRPV1 EC50 ≈ 0.7 µM (vs. 6-shogaol TRPV1 EC50 ≈ 0.2 µM)",
+      "unit": "EC50 (µM) at human TRPV1 receptor (SHU unmeasured)",
+      "sources": [
+        "Riera, C. E. et al. (2009), 'Compounds from Sichuan and Melegueta peppers activate, covalently and non-covalently, TRPA1 and TRPV1 channels', British Journal of Pharmacology, 157(8): 1398-1409",
+        "Connell, D. W., & Sutherland, M. D. (1969/1970), Australian Journal of Chemistry (isolation/naming of paradols)"
+      ],
+      "disagreements_or_caveats": "No peer-reviewed paper assigns a standardized Scoville Heat Unit value to pure 6-paradol. Pharmacologically, Riera et al. (2009) showed 6-paradol activates human TRPV1 non-covalently with EC50 ≈ 0.7 µM—about 3.5x less potent at TRPV1 than 6-shogaol (EC50 ≈ 0.2 µM), consistent with sensory descriptions of grains of paradise as smoother and more persistently throat-warming rather than sharply burning. Any SHU figure assigned to 6-paradol in popular sources would be an unverified extrapolation.",
+      "confidence": "LOW CONFIDENCE"
+    }
+  ],
+  "myths_checked": [
+    "MYTH DEBUNKED: 'Wealthy Europeans avoided tomatoes because tomato acidity leached lethal lead from pewter plates, causing acute poisoning.' Refuted by archival food historians (Andrew F. Smith 1994; David Gentilcore 2010) and toxicology/metallurgy: zero contemporary accounts blame pewter, lead poisoning is chronic rather than acute from one meal, elites ate far more common acidic foods/wine on pewter, and real resistance stemmed from Solanaceae nightshade associations (Mattioli 1544; Gerard 1597) and Galenic humoral medicine.",
+    "MYTH/CAVEAT CHECKED: 'Non-capsaicinoid spices have exact, standardized Scoville Heat Unit ratings like capsaicin.' Wilbur Scoville's 1912 scale was designed solely for Capsicum capsaicinoids. Pure gingerol (60,570 SHU) and shogaol (150,000 SHU) have CFTRI sensory-threshold equivalents (Narasimhan & Govindarajan 1978), and piperine has comparative conversions (~100,000-200,000 SHU), whereas zingerone (~50,000 SHU) is weakly sourced and 6-paradol has NO peer-reviewed SHU value (only TRPV1 EC50 ≈ 0.7 µM vs. 0.2 µM for 6-shogaol).",
+    "MYTH/CAVEAT CHECKED: 'Khoury et al. (2016) directly reports a single headline percentage for Americas-origin calories in Europe, Africa, and Asia.' Khoury et al. (2016) reports global mean reliance on ALL foreign crops (65.8% of calories, 68.7% overall supply mean), not a single Americas-only regional percentage in its main summary; continent-specific Americas shares require querying Supplementary Table S3 / Dryad data."
+  ],
+  "bibliography": [
+    "Gentilcore, D. (2010). Pomodoro! A History of the Tomato in Italy. New York: Columbia University Press.",
+    "Smith, A. F. (1994). The Tomato in America: Early History, Culture, and Cookery. Columbia: University of South Carolina Press.",
+    "Khoury, C. K., Achicanoy, H. A., Bjorkman, A. D., Navarro-Racines, C., Guarino, L., Flores-Palacios, X., Engels, J. M. M., Wiersema, J. H., Dempewolf, H., Sotelo, S., Ramírez-Villegas, J., Castañeda-Álvarez, N. P., Fowler, C., Jarvis, A., Rieseberg, L. H., & Struik, P. C. (2016). Origins of food crops connect countries worldwide. Proceedings of the Royal Society B, 283(1832): 20160792. DOI: 10.1098/rspb.2016.0792.",
+    "Food and Agriculture Organization of the United Nations (FAO). FAOSTAT Crops and Livestock Products & Food Balance Sheets (2022-2023 datasets: Potatoes; Sweet potatoes; Chillies and peppers, dry; Chillies and peppers, green; Sub-Saharan Africa Dietary Energy Supply).",
+    "Shiferaw, B., Prasanna, B. M., Hellin, J., & Bänziger, M. (2011). Crops that feed the world 6. Past successes and future challenges to the role played by maize in global food security. Food Security, 3(3): 307-327 (CGIAR/CIMMYT).",
+    "Todd, P. H., Bensinger, M. G., & Biftu, T. (1977). Determination of pungency due to Capsicum by gas-liquid chromatography. Journal of Food Science, 42(3): 660-665.",
+    "Narasimhan, S., & Govindarajan, V. S. (1978). Evaluation of spices and oleoresins. VI. Pungency of ginger components, gingerols and shogaols and quality. International Journal of Food Science & Technology (Journal of Food Technology), 13(1): 31-36. DOI: 10.1111/j.1365-2621.1978.tb00773.x.",
+    "Govindarajan, V. S., & Stahl, W. H. (1977). Pepper—chemistry, technology, and quality evaluation. CRC Critical Reviews in Food Science and Nutrition, 9(2): 115-225.",
+    "Govindarajan, V. S. (1979). Pungency: The stimuli and their evaluation. In J. C. Boudreau (Ed.), Food Taste Chemistry, ACS Symposium Series Vol. 115, pp. 53-91. Washington, D.C.: American Chemical Society.",
+    "Riera, C. E., Menozzi-Smarrito, C., Affolter, M., Michlig, S., Munari, C., Robert, F., Vogel, H., Simon, S. A., & le Coutre, J. (2009). Compounds from Sichuan and Melegueta peppers activate, covalently and non-covalently, TRPA1 and TRPV1 channels. British Journal of Pharmacology, 157(8): 1398-1409.",
+    "Connell, D. W., & Sutherland, M. D. (1969/1970). A re-examination of gingerol, shogaol, and zingerone, the pungent principles of ginger (Zingiber officinale Roscoe). Australian Journal of Chemistry, 22(5): 1033-1043."
+  ]
+}

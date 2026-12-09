@@ -1,0 +1,22 @@
+[
+  {
+    "id": "flavor_formula_deep",
+    "angle": "Published bubblegum flavor formulations (% composition of classic vs modern accords) & Fenaroli discrepancy resolution",
+    "prompt": "Find actual published model/textbook/patent formulas (% weight inside a bubblegum flavor concentrate, NOT just regulatory FEMA max limits) for classic American pink bubblegum flavor vs modern fruity/berry bubblegum flavor. Check patents (e.g. US patents for bubblegum flavorings), perfumery/flavorist textbooks (Fenaroli, Arctander, Wright, Reineccius), and food-chemistry papers. Also resolve: (1) Why Fenaroli/FEMA tables list conflicting chewing-gum values for ethyl acetate (50 vs 2,302 ppm) and furaneol (28 vs 1,000 ppm); (2) Whether early 1920s-1930s bubblegum flavorings relied on natural essential oils (wintergreen, clove, cinnamon/cassia, orange, lemon) + simple esters (isoamyl acetate, ethyl butyrate) vs modern synthetic nature-identical esters/lactones/glycidates; (3) What the actual ingredient lists (from official brand pages, Hershey/Tootsie/Concord/Wrigley/USDA FoodData Central) say for modern Dubble Bubble, Bazooka, Hubba Bubba, and a sugar-free bubblegum."
+  },
+  {
+    "id": "history_and_chicle_primary",
+    "angle": "Primary verification of 1928 batch size, $1.5M sales claim, 1929 chicle imports, and Mathews 2009 tree mortality",
+    "prompt": "Verify four disputed/low-confidence historical numbers from primary or independent authoritative sources: (1) Walter Diemer's 1928 Dubble Bubble batch size (why do some sources say 5 lb / 100 pieces and others say 300 lb? Check NYT Jan 12 1998, LA Times Jan 13 1998, AP Jan 1998, Smithsonian, Hagley/Fleer accounts to see if 5 lb was the test batch and 300 lb was the first factory/store batch or a true contradiction); (2) Whether the '$1.5 million first-year sales' claim has any primary 1929 source or reliable scholarly citation, or is uncorroborated folklore; (3) Exact U.S. annual chicle import tonnage/pounds in 1928-1930 from official U.S. Commerce / Tariff Commission / USDA / Statistical Abstract records (resolving 12-15M lbs vs '>35,000 tons'); (4) Verify Jennifer P. Mathews (2009) 'Chicle: The Chewing Gum of the Americas' and a second scholarly source (e.g. Michael Redclift 2004) on mid-1930s Mexican sapodilla tree mortality (>=25%?) and historical chicle prices/volumes."
+  },
+  {
+    "id": "rheology_and_film_thickness",
+    "angle": "Direct verification of Martinetti 2014 / Morgret 2008 bubble film thickness, strain hardening, and Blibber-Blubber mechanics",
+    "prompt": "Verify exact quantitative findings from Martinetti et al. (2014, Journal of Rheology 58(4):821-838), Morgret (2008, Northwestern PhD thesis 'Science-Based Design of High-Performance Bubblegum'), and related peer-reviewed chewing-gum rheology studies: (1) Exact measured or estimated bubble film thickness in micrometers just before rupture (1-3 um vs 10-50 um vs 1-100 um) and how thin-film interference colors relate to thickness; (2) Quantitative comparison between standard chewing gum vs bubble gum in biaxial/uniaxial extensional viscosity, strain-hardening behavior, and molecular-weight/PVAc requirements; (3) Physical/polymer explanation for why 1906 'Blibber-Blubber' popped and stuck to skin while 1928 Dubble Bubble stretched cleanly; (4) Verify exact Guinness World Record numbers for Chad Fell (2004) and Susan Montgomery Williams (1994) from two independent reputable sources."
+  },
+  {
+    "id": "manufacturing_and_spider_myth",
+    "angle": "1920s-1930s wrapping machine speeds and primary verification of 1977 Bubble Yum spider-eggs newspaper ad",
+    "prompt": "Verify two low-confidence historical items with primary/authoritative sources: (1) 1920s-1930s chewing/bubble gum cut-and-wrap machine speeds (Package Machinery Model K, Forgrove 22B, Forgrove 42) from Baker Perkins Historical Society, machinery patents, or confectionery engineering manuals, plus modern market size/share of bubblegum vs regular/sugar-free gum (e.g., US chewing gum vs bubble gum market share or sales); (2) Exact contemporary 1977 primary verification for the Life Savers 'Bubble Yum' spider-eggs urban legend rebuttal campaign: exact date and verbatim headline in The New York Times (was it March 29, 1977? 'Someone is telling your kids...' vs 'Somebody is telling very bad lies...'), contemporary Time/Newsweek/AP coverage, and whether the '$100,000 across 30-50 newspapers' figure has a verified contemporary source."
+  }
+]

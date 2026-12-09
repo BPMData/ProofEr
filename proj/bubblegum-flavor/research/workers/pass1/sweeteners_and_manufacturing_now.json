@@ -1,0 +1,224 @@
+{
+  "angle": "Comparative technical history of classic 1920s-1930s sugar bubblegum vs modern sugar-free bubblegum formulations and the shift from steam-jacketed batch kettle-rolling to continuous twin-screw extrusion and high-speed cut-and-wrap.",
+  "bibliography": [
+    "US Code of Federal Regulations, 21 CFR 172.615 (Chewing gum base), 172.800 (Acesulfame potassium), 172.804 (Aspartame), 172.831 (Sucralose), ecfr.gov",
+    "Hartel, R. W., von Elbe, J. H., & Hofberger, R. (2018). Confectionery Science and Technology (Ch. 14: Chewing and Bubble Gum, J. Mestres & D. Fritz). Springer.",
+    "Fritz, D. (2008). Formulation and Production of Chewing and Bubble Gum. Kennedy's Publications.",
+    "Jackson, E. B. (ed.). Sugar Confectionery Manufacture; Kirk-Othmer Encyclopedia of Chemical Technology; Ullmann's Encyclopedia of Industrial Chemistry.",
+    "Song, J. H., & Townsend, D. J. (1996). US Patent 5,543,160: Total chewing gum manufacture using high efficiency continuous mixing (Wm. Wrigley Jr. Company).",
+    "Warner-Lambert Company. US Patent 6,254,373: Gum processing and packaging system; US Patent 5,334,397 (Bubble gum formulation); US Patent 7,022,352 (Encapsulated flavors and chewing gum using same); US Patent 9,737,082 B2 (Chewing gum composition comprising encapsulated acid); EP 1,919,462 B1; EP 0,176,237 A2; US Patent 4,954,353 A.",
+    "Mathews, J. P., & Schultz, G. P. (2009). Chicle: The Chewing Gum of the Americas, from the Ancient Maya to William Wrigley. University of Arizona Press; Redclift, M. (2004). Chewing Gum: The Fortunes of Taste. Routledge.",
+    "The New York Times / Los Angeles Times (Jan 1998). Walter E. Diemer obituaries (\"W.E. Diemer, Bubble Gum Inventor, Dies at 93\").",
+    "Baker Perkins Historical Society (bphs.net): Forgrove Type 22B and Type 42 confectionery wrapping machinery archives; Package Machinery Company Model K historical records (packagemachinery.com).",
+    "Coperion / Gabler Confectionery Systems (coperion.com): Twin-screw ZSK and Gabler chewing/bubble gum extrusion and cooling specifications.",
+    "Theegarten-Pactec (theegarten-pactec.de) & Syntegon/Bosch Packaging Technology (syntegon.com): WHD2/WHF2/U1-DCW and BVK 2000S high-speed cut-and-wrap specifications.",
+    "Peer-reviewed studies in PMC/NIH (pmc.ncbi.nlm.nih.gov) and MDPI Foods (mdpi.com) on polyol/LNCS chewing gum profiles and spray-dried flavor/active microencapsulation."
+  ],
+  "findings": [
+    {
+      "claim": "Classic sugar bubblegum gum base proportion",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Chewing gum generally uses 20-30% base (standard ~25%); high-elasticity bubble gum can range from 15-30% up to 30-40% in some confectionery references depending on polymer/elastomer load (higher MW polyvinyl acetate and rubber elastomers for bubble film strength).",
+      "sources": [
+        "Hartel, von Elbe & Hofberger (2018), Confectionery Science and Technology Ch. 14",
+        "Kirk-Othmer / Sugar Confectionery Manufacture",
+        "US Patent disclosures for PVA bubble gum bases"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "15-35 (typically 18-30)"
+    },
+    {
+      "claim": "Classic sugar bubblegum powdered sucrose proportion",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Finely milled/powdered sucrose (to avoid grittiness); representative patent formulations cite ~50.8% to ~57.5%, with textbooks citing 50-60% or up to 65%.",
+      "sources": [
+        "Hartel, von Elbe & Hofberger (2018), Ch. 14",
+        "Fritz (2008), Formulation and Production of Chewing and Bubble Gum",
+        "US/EP bubble gum patent literature"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "50-65 (typically 50-60)"
+    },
+    {
+      "claim": "Classic sugar bubblegum corn syrup / glucose syrup proportion",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Acts as plasticizer, humectant, and crystallization inhibitor; bubble gum typically uses a higher syrup-to-sugar ratio than stick chewing gum for stretchiness (representative patents ~17-22.5%).",
+      "sources": [
+        "Hartel, von Elbe & Hofberger (2018), Ch. 14",
+        "Fritz (2008)",
+        "Kirk-Othmer / Sugar Confectionery Manufacture"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "10-25 (typically 15-22.5)"
+    },
+    {
+      "claim": "Classic sugar bubblegum glycerin and lecithin softeners/emulsifiers",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Glycerin keeps the matrix pliable (~0.5-5.0%, typically 1-2% in classic formulas; patent examples 0.05-1.4%); soy lecithin homogenizes lipophilic gum base with hydrophilic sugars (0.2-1.0%, ~0.4-0.5% in examples). Total softeners/plasticizers (including fats/waxes) can reach 1-3% or up to ~5-10% across broad confectionery specs.",
+      "sources": [
+        "Fritz (2008)",
+        "Kirk-Othmer / Sugar Confectionery Manufacture",
+        "US/EP bubble gum patent literature"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "Glycerin 0.5-5.0 (typically 1-2); Lecithin 0.2-1.0"
+    },
+    {
+      "claim": "Classic and modern bubblegum flavor, color, and organic acid (citric/malic) proportions",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Flavors and certified food colors typically 0.5-2.5% (1-2% standard; up to 10-15% in specialty/liquid-filled gums). Citric and/or malic acid in fruit/sour bubble gums spans 0.1-2.0% (preferred 0.25-1.5%, typically 0.5-1.0%). Note calcium carbonate fillers can react with fruit acids, requiring calcium sulfate or encapsulated acids.",
+      "sources": [
+        "Fritz (2008)",
+        "US Patent 9,737,082 B2 & EP 2,701,532 A1",
+        "US Patent bubble gum disclosures"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "Flavor/color 0.5-2.5; Citric/malic acid 0.1-2.0 (typically 0.5-1.5)"
+    },
+    {
+      "claim": "Modern sugar-free bubblegum gum base and total bulk polyol proportions",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Broader patent claims span 5-95% for base or polyols, but commercial sugar-free formulations concentrate gum base at 20-35% (slightly higher than classic sugar gum) and bulk polyols at 40-75% (typically 50-60%).",
+      "sources": [
+        "Hartel, von Elbe & Hofberger (2018), Ch. 14",
+        "Sugar Confectionery Manufacture / Kirk-Othmer",
+        "PMC/NIH & ScienceDirect-indexed sugar-free gum studies"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "Gum base 20-35; Bulk polyols 40-75 (typically 50-60)"
+    },
+    {
+      "claim": "Sugar-free bubblegum individual polyol ranges: sorbitol, xylitol, mannitol, maltitol",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Sorbitol (powder/syrup) is the primary economical bulk replacement (40-60%, or 40-50% in blends). Xylitol is typically 5-30% in sorbitol blends (10-25% common for cooling and dental benefits), though specialty xylitol-only gums use xylitol for up to 100% of the sweetener phase. Mannitol is kept low (2-10%) as a low-solubility anti-tacking/moisture modifier. Maltitol (syrup or powder) ranges 10-50% (often 10-30%) for moisture retention or pellet coating.",
+      "sources": [
+        "Hartel, von Elbe & Hofberger (2018), Ch. 14",
+        "PMC/NIH sweetener profile studies",
+        "Patent literature (US 5,334,397 & polyol gum patents)"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "Sorbitol 40-60; Xylitol 5-30 (up to ~100% of sweetener phase in specialty); Mannitol 2-10; Maltitol 10-50 (often 10-30)"
+    },
+    {
+      "claim": "Sugar-free bubblegum high-intensity sweeteners: aspartame, acesulfame-K, sucralose",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "FDA 21 CFR 172.800 (Ace-K), 172.804 (Aspartame), 172.831 (Sucralose) regulate food use; label decks group them in the '<2%' tail. Often blended (e.g. 1:1 or 2:1 aspartame:Ace-K) to mask aftertaste and offset aspartame degradation. Broad patent bounds for total intense sweeteners span 0.01-3.0%, commercial levels typically 0.05-0.5%.",
+      "sources": [
+        "21 CFR 172.800, 172.804, 172.831 (ecfr.gov)",
+        "PMC/NIH LNCS chewing gum composition analyses",
+        "US/international chewing gum patent literature"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "Total 0.05-1.0 (Aspartame 0.1-0.7, typ. 0.2-0.5; Ace-K 0.02-0.3, typ. 0.05-0.2; Sucralose 0.01-0.2, typ. 0.01-0.15)"
+    },
+    {
+      "claim": "Sugar-free bubblegum softeners/humectants and emulsifiers",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "Glycerin and liquid polyol syrups/HSH (5-10% combined, glycerin 1-6%) replace corn syrup's plasticizing and moisture-binding roles; lecithin/antioxidants (BHT/BHA/tocopherols) remain 0.1-1.0%.",
+      "sources": [
+        "Sugar Confectionery Manufacture / Kirk-Othmer",
+        "Hartel, von Elbe & Hofberger (2018), Ch. 14",
+        "Patent literature"
+      ],
+      "unit": "% w/w",
+      "value_or_range": "Glycerin/polyol syrups 1-10 (glycerin 1-6); Lecithin/antioxidants 0.1-1.0"
+    },
+    {
+      "claim": "1928 Dubble Bubble invention and initial batch processing at Frank H. Fleer Corp.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Exact 1928 recipe percentages remain proprietary/undisclosed. Secondary accounts disagree on whether the initial Philadelphia store test batch was 5 lb (~100 pieces) or a 300-lb commercial batch mixed in Dec 1928; LOW CONFIDENCE on exact batch weight of the first store test.",
+      "sources": [
+        "The New York Times & Los Angeles Times obituaries of Walter E. Diemer (Jan 1998)",
+        "Mathews & Schultz (2009), Chicle; Redclift (2004), Chewing Gum"
+      ],
+      "unit": "historical record",
+      "value_or_range": "1928 (23-yr-old accountant Walter Diemer); natural rubber latex base, sucrose/corn syrup, wintergreen/vanilla aromatics, pink (only available dye); first pieces cut/wrapped on saltwater taffy machine, sold Dec 26, 1928 at 1 cent/piece"
+    },
+    {
+      "claim": "Historical 1920s-1930s batch kettle mixing temperatures and times",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Steam/water-jacketed double-blade sigma (Z-blade) kneader mixers melted/softened gum base first (70-100 °C pre-melt), then mixed syrups/powders/flavors sequentially at ~40-60 °C (some heated kettle protocols 65-82 °C / 150-180 °F). Mixing stages run ~5-20 min per phase. Open sigma mixers suffer volatile flavor flash-off at elevated temperatures.",
+      "sources": [
+        "Fritz (2008)",
+        "Hartel, von Elbe & Hofberger (2018), Ch. 14",
+        "Sigma mixer & chewing gum patent literature"
+      ],
+      "unit": "°C / minutes",
+      "value_or_range": "Pre-melt 70-100 °C; dough mixing 40-60 °C (up to 65-82 °C); 5-20 min per stage"
+    },
+    {
+      "claim": "Historical rolling, dusting, scoring, and 24-48 h conditioning parameters",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Warm dough was flattened through heavy calendar rollers into 2-6 mm sheets, dusted on both sides with powdered sugar, cornstarch, calcium carbonate, or talc (regulated under 21 CFR 172.615; modern plants avoid external talc dust), scored with rotary knives, and aged/conditioned 24-48 h at ~19-21 °C (66-70 °F) and 47-55% RH before breaking and wrapping.",
+      "sources": [
+        "US Patent 4,954,353 A & EP 0,176,237 A2",
+        "21 CFR 172.615 (ecfr.gov)",
+        "Confectionery Production / Encyclopedic manufacturing references"
+      ],
+      "unit": "mm / hours / °C / % RH",
+      "value_or_range": "2-6 mm sheet; 24-48 h conditioning at 19-21 °C (66-70 °F), 47-55% RH"
+    },
+    {
+      "claim": "1920s-1930s cut-and-wrap speeds (Package Machinery Model K & Forgrove Type 22B)",
+      "confidence": "LOW CONFIDENCE",
+      "disagreements_or_caveats": "Forgrove Type 22B (developed starting 1931) and Package Machinery Model K (ca. 1925) handled chewy candy/taffy/gum twist-wraps at ~110-130 ppm (up to 170-230 ppm in later/modified variants). Higher-speed Forgrove Type 42 / Super 42 cut-and-wrap machines reached up to 500-600 ppm largely in the post-1930s/post-WWII era; exact 1928-1935 Fleer plant line speed is undocumented in open primary archives.",
+      "sources": [
+        "Baker Perkins Historical Society (bphs.net)",
+        "Package Machinery Company historical archives & restored Model K specs"
+      ],
+      "unit": "pieces/minute (ppm)",
+      "value_or_range": "110-230 (1920s-1930s Model K / Forgrove 22B); up to 500-600 (Forgrove 42 series, largely post-1930s)"
+    },
+    {
+      "claim": "Modern continuous twin-screw extrusion parameters and throughput",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Co-rotating or counter-rotating twin-screw extruders (e.g., Coperion ZSK / Gabler, Wrigley US 5,543,160) use zoned heating/cooling barrels: upstream melt zones (70-120 °C, discharge up to 50-130 °C in molten-base systems) and cooled downstream mixing zones (40-60 °C; must stay >=40 °C to avoid viscosity spike/clogging). Continuous line throughput reaches up to 5,000 kg/h depending on scale.",
+      "sources": [
+        "Coperion / Gabler technical specifications (coperion.com)",
+        "US Patent 5,543,160 (Song & Townsend, Wrigley) & related extrusion patents"
+      ],
+      "unit": "°C / kg/h",
+      "value_or_range": "Upstream melt 70-120 °C; cooled mixing/exit 40-60 °C; throughput up to 5,000 kg/h"
+    },
+    {
+      "claim": "Modern multi-tier cooling tunnel temperatures and residence time",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Extruded ropes/slabs pass through refrigerated multi-tier cooling tunnels (air 5-15 °C, commonly 5-10 °C, targeting ~20 °C exit) for ~3-15 min (with rapid surface-setting in seconds), replacing the 24-48 h batch conditioning bottleneck and preventing dew-point condensation/polyol bloom.",
+      "sources": [
+        "Coperion / Gabler & Confectionery Production specs",
+        "US Patent 6,254,373 (Warner-Lambert) & cooling tunnel patents"
+      ],
+      "unit": "°C / minutes",
+      "value_or_range": "5-15 °C (typically 5-10 °C air, ~20 °C product exit); 3-15 min residence"
+    },
+    {
+      "claim": "Modern high-speed cut-and-wrap machinery output speeds",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Standard single-lane industrial lines run 600-1,200 ppm; Syntegon (Bosch) BVK 2000S reaches up to 1,600 ppm; Theegarten-Pactec WHD2/WHF2 reach up to 1,800 ppm and twin-lane/combined U1-DCW / WHF2+F3 reach up to 2,000 single products/min (multi-tier dragee/pellet formats up to 4,000 ppm). Represents roughly an 8x-15x speedup over 1930s mechanical wrappers.",
+      "sources": [
+        "Theegarten-Pactec specifications (theegarten-pactec.de)",
+        "Syntegon BVK 2000S specifications (syntegon.com)"
+      ],
+      "unit": "pieces/minute (ppm)",
+      "value_or_range": "1,000-2,000 (standard lines 600-1,200; Syntegon BVK 2000S up to 1,600; Theegarten-Pactec WHF2/U1-DCW up to 1,800-2,000)"
+    },
+    {
+      "claim": "Spray-dried and melt-extruded encapsulated flavor addition in modern lines",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Volatile fruit esters and mint oils are spray-dried onto gum arabic, maltodextrin, or modified starch carriers, and/or melt-extruded into glassy carbohydrate or polyvinyl acetate matrices (processed at 70-100+ °C, e.g., ~90 °C for PVA in EP 1,919,462 B1) prior to gum dosing. In continuous twin-screw gum lines, flavors are injected/fed into cooled downstream barrel zones to prevent thermal flashing and stop lipophilic flavor migration into the gum base, yielding mastication-triggered extended release.",
+      "sources": [
+        "MDPI Foods / PMC microencapsulation reviews",
+        "US Patent 7,022,352; EP 1,919,462 B1; US Patent 5,334,397"
+      ],
+      "unit": "mechanism / °C",
+      "value_or_range": "Spray-dried (gum arabic/maltodextrin/starch) or melt-extruded glassy matrix (70-100+ °C pre-encapsulation) dosed downstream in cooled twin-screw zones"
+    }
+  ],
+  "id": "sweeteners_and_manufacturing_now",
+  "myths_checked": [
+    "Myth: Walter Diemer invented the very first bubble gum in 1928. Verdict: FALSE — Frank H. Fleer formulated \"Blibber-Blubber\" in 1906, which failed commercially because it was brittle and excessively sticky; Diemer's 1928 Dubble Bubble was the first commercially viable bubble gum.",
+    "Myth: Dubble Bubble was intentionally dyed pink for marketing appeal. Verdict: FALSE — According to Diemer's accounts and obituaries (NYT/LA Times 1998), the raw batch was drab/colorless and pink (diluted red dye) was simply the only food coloring available in the Fleer factory at the time.",
+    "Myth: Sugar-free bubblegum replaces sugar 1:1 with intense sweeteners like aspartame or sucralose. Verdict: FALSE — High-intensity sweeteners (aspartame, acesulfame-K, sucralose) total only ~0.05-0.7% (under 2% on labels); 40-75% of the mass must still be bulk polyols (sorbitol, xylitol, mannitol, maltitol) to provide chew body, sweetness bulk, and mouthfeel.",
+    "Myth: Continuous twin-screw extruders cook the entire bubblegum mass at >100 °C, burning off flavor. Verdict: FALSE — Twin-screw extruders use zoned barrels: hot upstream zones melt the gum base (70-120 °C), while chilled downstream zones cool the mass (~40-60 °C) where volatile, spray-dried, or melt-encapsulated flavors are added late in the barrel, preserving more volatiles than open sigma-blade batch kettles."
+  ]
+}

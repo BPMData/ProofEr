@@ -1,0 +1,32 @@
+[
+  {
+    "id": "flavor_chemistry",
+    "angle": "Ester & essential oil chemistry of classic vs modern bubblegum flavor",
+    "prompt": "Investigate what chemical compounds (esters, aldehydes, phenols, terpenes, essential oils) create classic American pink bubblegum flavor, and how classic vs. modern flavor formulations compare. Verify roles and ranges of methyl salicylate (wintergreen), isoamyl acetate (banana), ethyl butyrate / ethyl acetate (fruity/pineapple), cinnamaldehyde (cinnamon), eugenol (clove), benzaldehyde (cherry/almond), vanillin, citrus oils, and berry notes (ethyl methylphenylglycidate / furaneol). Check Fenaroli's Handbook, Arctander, ACS/IFT/GC-MS studies, and patents. Note any disagreements on the 'core' bubblegum accord and check flavor encapsulation methods."
+  },
+  {
+    "id": "invention_history",
+    "angle": "Frank Fleer, Walter Diemer, Dubble Bubble 1928, and why pink",
+    "prompt": "Trace the verified invention history of bubblegum using primary and authoritative historical sources (Hagley Museum, Smithsonian, ACS, NYT 1998 Walter Diemer obituary, patents, Pennsylvania historical records). Verify: Frank H. Fleer's 1906 'Blibber-Blubber' and why it failed; Walter E. Diemer's 1928 invention at Frank H. Fleer Corp in Philadelphia (role as accountant, exact date/month, batch size e.g. 5 lbs, 1-cent price, first-day sellout, first-year sales e.g. $1.5M—cross-check exact figures and record disagreements); whether pink was truly the only dye on hand; and post-1928 milestones (Topps Bazooka 1947, Wrigley Hubba Bubba 1979)."
+  },
+  {
+    "id": "then_vs_now_gum_base",
+    "angle": "Natural chicle & latex (1900s-1930s) vs modern FDA 21 CFR 172.615 synthetic gum base",
+    "prompt": "Compare chewing/bubble gum base ingredients from the 1900s-1930s against modern industrial bubblegum base. For the early era: Manilkara zapota chicle harvesting in Mexico/Central America, jelutong, sorva, gutta-percha, natural resins/waxes, and WWII supply shifts. For the modern era: US FDA 21 CFR 172.615 permitted elastomers (polyisobutylene, butyl rubber, styrene-butadiene rubber), polyvinyl acetate (PVA), glycerol ester of wood rosin, waxes, fillers (calcium carbonate/talc), and emulsifiers. Specifically determine how bubblegum base differs from regular chewing gum base (molecular weight, elastomer/PVA ratios for film stretch) with weight-percent ranges from food-science textbooks, patents, and FDA regs."
+  },
+  {
+    "id": "sweeteners_and_manufacturing_now",
+    "angle": "Sweeteners, batch percentages, and kettle-rolling then vs continuous extrusion now",
+    "prompt": "Compare non-base ingredients and manufacturing processes in 1920s-1930s bubblegum vs modern factories. Gather typical formulation weight-percent ranges (% gum base, % powdered sucrose, % corn syrup/glucose, % glycerin/lecithin softeners, % flavor/color/acids) for classic sugar bubblegum vs modern sugar-free bubblegum (sorbitol, xylitol, mannitol, maltitol, aspartame, acesulfame-K, sucralose). Detail historical batch mixing (steam-jacketed kettles, rolling/scoring, Forgrove cut-and-wrap) vs modern continuous twin-screw extrusion, cooling tunnels, high-speed cut-and-wrap speeds (pieces/minute), temperatures, and spray-dried/encapsulated flavor addition."
+  },
+  {
+    "id": "bubble_physics_and_mechanics",
+    "angle": "Polymer rheology, flavor/sugar release curve, and bubble film mechanics",
+    "prompt": "Investigate the polymer physics and food engineering of chewing gum and blowing a bubble using peer-reviewed rheology and sensory papers. Cover: why hydrophobic gum base does not dissolve in saliva; chewing kinetics over minutes 0-10+ (sugar dissolution vs hydrophilic/lipophilic flavor release, saliva hydration, glass transition temperature Tg and softening near 37 C); and the rheological properties enabling bubble inflation (biaxial extensional viscosity, strain hardening, tensile elongation at break, film thickness in micrometers before rupture). Also verify Guinness/authoritative world-record bubble diameter measurements (inches and cm)."
+  },
+  {
+    "id": "myths_and_etymology",
+    "angle": "Fact-checking 7-year digestion, spider eggs, car tires, and pink food dyes",
+    "prompt": "Fact-check major bubblegum myths and dye regulations using medical, archival, and regulatory sources: (1) 7-year stomach digestion myth (Mayo Clinic, pediatric GI transit time, rare bezoar exceptions); (2) 1970s Bubble Yum 'spider eggs' urban legend (exact year, Life Savers response, contemporary NYT/AP reports); (3) 'Made of car tires' claim (exact overlap/differences between industrial tire butyl/SBR rubber vs FDA 21 CFR 172.615 food-grade elastomers); (4) Pink bubblegum dyes (FD&C Red No. 3 / erythrosine vs Red No. 40 / Allura Red, carmine, and exact dates/details of the US FDA Red No. 3 ban/revocation)."
+  }
+]

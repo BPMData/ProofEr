@@ -1,0 +1,135 @@
+{
+  "angle": "Medical, archival, polymer-regulatory, and color-additive fact-checking of four major bubblegum myths and pink dye regulations using primary government, clinical, peer-reviewed, and folklore scholarship sources.",
+  "bibliography": [
+    "Mayo Clinic. \"Swallowing gum: Is it harmful?\" mayoclinic.org.",
+    "Milov DE, Andres JM, Erhart NA, Bailey DJ. \"Chewing gum bezoars of the gastrointestinal tract.\" Pediatrics. 1998 Aug;102(2):e22 (aap.org / pubmed.ncbi.nlm.nih.gov).",
+    "Wagener S, Shankar KR, Turnock RR, Lamont GL, Baillie CT. Pediatric colonic transit time normative data (2004), cited in NASPGHAN clinical resources (naspghan.org).",
+    "Gutierrez C, Marco A, Nogales A, Tebar R. Total and segmental colonic transit time in healthy children and chronic idiopathic constipation (2002), pubmed.ncbi.nlm.nih.gov.",
+    "Electromagnetic 3D-Transit / healthy pediatric whole-gut transit studies, pubmed.ncbi.nlm.nih.gov.",
+    "McGill Office for Science and Society (mcgill.ca); Yale Scientific Magazine (yalescientific.org); Ohio State University (osu.edu).",
+    "Brunvand, Jan Harold. Too Good to Be True: The Colossal Book of Urban Legends (New York: W.W. Norton, 1999), pp. 193-194; Encyclopedia of Urban Legends (\"Spider Eggs in Bubble Yum\"), pp. 603-604.",
+    "The New York Times (March 29, 1977 Life Savers rebuttal advertisement and contemporary 1977 press coverage; archival citations via secondary historical summaries).",
+    "U.S. Food and Drug Administration / Electronic Code of Federal Regulations (ecfr.gov / govinfo.gov / cornell.edu): 21 CFR 172.615 (Chewing gum base) and 21 CFR 177.1420.",
+    "American Chemical Society (acs.org); MDPI Polymers / Journal of Food Science / NIH PMC reviews on chewing gum base composition; ResearchGate / Continental Tires technical literature on tire vulcanization and carbon black.",
+    "U.S. FDA / Federal Register: 55 FR 3516 & 55 FR 3520 (Feb 1, 1990, FD&C Red No. 3 external/cosmetic denial and termination).",
+    "U.S. FDA / Federal Register: 90 FR 4628 (signed Jan 15, 2025; published Jan 16, 2025; Docket FDA-2022-C-2874, FD&C Red No. 3 revocation of 21 CFR 74.303 and 74.1303).",
+    "U.S. FDA / Federal Register: 91 FR 50475 (Aug 5, 2026, \"Micro-Tracers, Inc.; Response to Objections and Requests for a Public Hearing\" lifting Feb 18, 2025 stay and confirming Jan 15, 2027 / Jan 18, 2028 deadlines).",
+    "U.S. HHS & FDA Press Announcements (April 22, 2025, national initiative to phase out six petroleum-based synthetic food dyes including FD&C Red No. 40, hhs.gov / fda.gov); 21 CFR 74.340 & 74.1340 (ecfr.gov / fda.gov).",
+    "U.S. FDA / Federal Register: 21 CFR 73.100 & 74 FR 207 (published Jan 5, 2009; compliance Jan 5, 2011, cochineal extract and carmine declaration and 1.25% chewing gum limit).",
+    "State of California Legislation: AB 418 (California Food Safety Act) and AB 2316 (California School Food Safety Act, Sept 2024, reported in Los Angeles Times)."
+  ],
+  "findings": [
+    {
+      "claim": "Swallowed chewing gum is indigestible (synthetic gum base resists enzymatic breakdown), but does not remain in the stomach for 7 years; normal peristalsis excretes an occasional piece in stool within a few days (typically under 1 week).",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Mayo Clinic states 'days' without a rigid hour count; McGill OSS and Yale Scientific note transit within days to under a week. The '7-year' figure has no clinical or scientific origin and is documented as folklore/parental deterrence.",
+      "sources": [
+        "Mayo Clinic (mayoclinic.org)",
+        "McGill Office for Science and Society (mcgill.ca)",
+        "Yale Scientific Magazine (yalescientific.org)"
+      ],
+      "unit": "days (vs. 7-year myth)",
+      "value_or_range": "~1.5–4 days (typically < 7 days)"
+    },
+    {
+      "claim": "Normal pediatric whole-gut and total colonic transit times in healthy children span roughly 1.4 to 3.5 days, far shorter than 7 years.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Normative cutoffs vary by measurement method and protocol (e.g., Gutierrez et al. 2002 upper reference limit 45.7 h vs. Wagener et al. 2004 Abrahamsson method 95th percentile 84 h). Ages > 3 years show no significant differences by age or sex.",
+      "sources": [
+        "Wagener et al. (2004) via NASPGHAN (naspghan.org)",
+        "Gutierrez et al. (2002) via PubMed (nih.gov)",
+        "Electromagnetic 3D-Transit pediatric studies via PubMed (nih.gov)"
+      ],
+      "unit": "hours",
+      "value_or_range": "Median WGTT 33.6–37.7 h (gastric emptying median 1.9 h, small bowel median 4.9 h); total CTT median/mean 33–40 h, upper limit of normal 45.7–84 h"
+    },
+    {
+      "claim": "Rare gastrointestinal and esophageal gum bezoars occur almost exclusively in young children (< 5 years) who habitually swallow multiple pieces of gum daily or co-ingest foreign objects.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Milov et al. (1998) documented 3 pediatric cases (4.5-year-old boy and 4.25-year-old girl with chronic constipation/encopresis and rectal gum masses showing the 'taffy-pull sign'; 18-month-old infant with 4 coins wrapped in chewing gum lodged in the proximal esophagus). Authors warn against giving gum to children under 5 who cannot understand not to swallow it.",
+      "sources": [
+        "Milov et al., Pediatrics 1998;102(2):e22 (aap.org / nih.gov)",
+        "Mayo Clinic (mayoclinic.org)",
+        "Ohio State University / UAMS Health (osu.edu / uamshealth.com)"
+      ],
+      "unit": "cases and patient ages",
+      "value_or_range": "3 documented cases (ages 1.5, 4.25, and 4.5 years; risk concentrated under age 5)"
+    },
+    {
+      "claim": "The Bubble Yum 'spider eggs' urban legend erupted in spring 1977 shortly after Life Savers' national launch of soft bubble gum (1975–1976), prompting Life Savers to run full-page rebuttal advertisements in major U.S. newspapers including The New York Times.",
+      "confidence": "MEDIUM",
+      "disagreements_or_caveats": "The year 1977 and Life Savers' full-page newspaper rebuttal campaign in The New York Times are corroborated by folklorist Jan Harold Brunvand (Too Good to Be True, 1999, pp. 193–194; Encyclopedia of Urban Legends, pp. 603–604 — notably absent from his 1981 The Vanishing Hitchhiker). Specific archival details—the exact NYT date (March 29, 1977), ad spend (~$100,000 across ~30–50 newspapers), and verbatim headline variations ('Somebody is Telling Very Bad Lies About a Very Good Product' vs. 'Someone is telling your kids very bad lies about a very good gum')—were observed only in secondary summaries rather than directly inspected primary 1977 NYT/AP clippings and are therefore LOW CONFIDENCE.",
+      "sources": [
+        "Jan Harold Brunvand, Too Good to Be True (1999, pp. 193–194) & Encyclopedia of Urban Legends (pp. 603–604)",
+        "Archival references to The New York Times (March 29, 1977) via secondary historical summaries [LOW CONFIDENCE for exact ad spend, newspaper count, and verbatim headline]"
+      ],
+      "unit": "year (and estimated campaign scale)",
+      "value_or_range": "1977 (reported ~$100,000 across ~30–50 newspapers [LOW CONFIDENCE])"
+    },
+    {
+      "claim": "Chemical overlap: FDA 21 CFR 172.615 explicitly authorizes synthetic elastomers sharing polymer families with industrial tire rubber—butadiene-styrene rubber (SBR) and isobutylene-isoprene copolymer (butyl rubber), as well as polyisobutylene (minimum Flory MW 37,000)—as chewing gum base ingredients.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Under 21 CFR 172.615, butadiene-styrene rubber and butyl rubber carry the specification 'Basic polymer' (uncompounded base copolymer) and must be used under GMP limits ('amounts not to exceed those required to produce the intended physical or other technical effect'). By contrast, indirect food-contact polyisobutylene under 21 CFR 177.1420 specifies Flory MW >= 750,000.",
+      "sources": [
+        "U.S. FDA / eCFR 21 CFR 172.615 (ecfr.gov / govinfo.gov / cornell.edu)",
+        "U.S. FDA 21 CFR 177.1420 (govinfo.gov)"
+      ],
+      "unit": "molecular weight (Flory) and CFR specification",
+      "value_or_range": "PIB >= 37,000 Flory MW; SBR & butyl rubber specified as 'Basic polymer' under GMP"
+    },
+    {
+      "claim": "Material & processing differences from car tires: chewing gum base comprises ~15–30% of finished gum (with elastomers ~10–45% of gum base) and uses unvulcanized, food-grade purified linear polymers, whereas automotive tires use sulfur/peroxide-vulcanized cross-linked thermosets reinforced with ~20–30% carbon black and industrial processing oils.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Chewing gum is never made from recycled or vulcanized tires; food-grade elastomers undergo monomer/heavy-metal purification and are blended with food-grade resins, waxes, and softeners (e.g., glycerol esters of rosins, calcium carbonate, BHT). Percentage ranges reflect formulation differences between standard chewing gum and elastic bubble gum.",
+      "sources": [
+        "American Chemical Society (acs.org)",
+        "MDPI / Journal of Food Science / NIH PMC polymer reviews (nih.gov / mdpi.com)",
+        "Rubber/tire compounding references (researchgate.net / continental-tires.com)"
+      ],
+      "unit": "percent by weight",
+      "value_or_range": "Gum base 15–30% of finished gum; elastomers 10–45% of gum base (vs. 20–30% carbon black in tire compounds)"
+    },
+    {
+      "claim": "FD&C Red No. 3 (erythrosine) history and 2025–2026 U.S. FDA revocation: banned in cosmetics/externally applied drugs on Feb 1, 1990 (55 FR 3516 / 3520); revoked in food, dietary supplements, and ingested drugs by final order signed Jan 15, 2025 (published Jan 16, 2025 at 90 FR 4628) under the Delaney Clause.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "FDA stated that high-dose male rat thyroid tumors occur via a rat-specific hormonal mechanism not relevant to humans at typical exposure levels, but the 1960 Delaney Clause provides no risk-based exception. Micro-Tracers, Inc. objections triggered an automatic stay on Feb 18, 2025; on Aug 5, 2026 (91 FR 50475), FDA denied a hearing, lifted the stay, and reaffirmed the Jan 15, 2027 (food/supplements) and Jan 18, 2028 (ingested drugs) compliance deadlines. California AB 418 bans Red No. 3 statewide starting Jan 1, 2027.",
+      "sources": [
+        "Federal Register 90 FR 4628 (Jan 16, 2025) & Docket FDA-2022-C-2874 (federalregister.gov / fda.gov)",
+        "Federal Register 91 FR 50475 (Aug 5, 2026, federalregister.gov / fda.gov)",
+        "Federal Register 55 FR 3516 & 55 FR 3520 (Feb 1, 1990, fda.gov)"
+      ],
+      "unit": "regulatory dates",
+      "value_or_range": "1990-02-01 (external/cosmetics); 2025-01-15/16 (revocation order); 2027-01-15 (food deadline); 2028-01-18 (ingested drug deadline); 2026-08-05 (stay lifted)"
+    },
+    {
+      "claim": "FD&C Red No. 40 (Allura Red AC) remains federally authorized in the U.S. under 21 CFR 74.340 (food/lakes) and 74.1340 (drugs) with mandatory batch certification; HHS/FDA launched a voluntary phase-out initiative on April 22, 2025 rather than a legal ban.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "Red No. 40 aluminum lake is widely used in low-moisture chewing gum to prevent color bleeding. While HHS/FDA initially targeted end of 2026 for voluntary elimination of six certified synthetic dyes (Red 40, Yellow 5, Yellow 6, Blue 1, Blue 2, Green 3), later tracking shifted toward end of 2027. California AB 2316 bans Red 40 in CA public/charter schools effective Dec 31, 2027 (not a general retail ban).",
+      "sources": [
+        "U.S. FDA / eCFR 21 CFR 74.340 & 74.1340 (fda.gov / ecfr.gov)",
+        "U.S. HHS & FDA April 22, 2025 Announcement (hhs.gov / fda.gov)",
+        "California AB 2316 / Los Angeles Times (latimes.com)"
+      ],
+      "unit": "regulatory status & target dates",
+      "value_or_range": "Authorized (batch-certified); voluntary federal phase-out target 2026–2027; CA school ban Dec 31, 2027"
+    },
+    {
+      "claim": "Carmine and cochineal extract (derived from female Dactylopius coccus costa insects) are regulated under 21 CFR 73.100, exempt from batch certification, permitted in chewing gum up to 1.25% by weight, and require explicit ingredient declaration.",
+      "confidence": "HIGH",
+      "disagreements_or_caveats": "FDA's Jan 5, 2009 final rule (74 FR 207, effective Jan 5, 2011) amended 21 CFR 73.100 and 101.22 to mandate explicit labeling as 'carmine' or 'cochineal extract' (rather than generic 'color added') due to severe allergic reactions including anaphylaxis.",
+      "sources": [
+        "U.S. FDA / eCFR 21 CFR 73.100 (ecfr.gov / fda.gov)",
+        "Federal Register 74 FR 207 (Jan 5, 2009, federalregister.gov)"
+      ],
+      "unit": "percent by weight and rule dates",
+      "value_or_range": "<= 1.25% by weight in chewing gum; explicit labeling rule published Jan 5, 2009, effective Jan 5, 2011"
+    }
+  ],
+  "id": "myths_and_etymology",
+  "myths_checked": [
+    "Swallowed chewing gum remains in the stomach for 7 years (FALSE — indigestible gum base passes via normal GI peristalsis within ~1.5–4 days / under a week; rare bezoars occur only in young children under age 5 who habitually swallow large amounts of gum or co-ingest foreign objects).",
+    "1977 Bubble Yum is soft because it contains spider eggs (FALSE — 1977 schoolyard urban legend documented by folklorist Jan Harold Brunvand and debunked by Life Savers' 1977 full-page newspaper rebuttal campaign in The New York Times).",
+    "Bubblegum is made out of car tires (PARTIALLY TRUE POLYMER LINEAGE, FALSE IN FACT — FDA 21 CFR 172.615 permits food-grade, purified, unvulcanized butyl rubber, SBR, and polyisobutylene, which share monomer chemistry with industrial tire rubbers but lack vulcanization, carbon black, and industrial oils).",
+    "Pink bubblegum dyes like Red No. 3 and Red No. 40 are identically banned in the U.S. (FALSE — FD&C Red No. 3 was revoked under the Delaney Clause on Jan 15/16, 2025 with deadlines of Jan 15, 2027 for food and Jan 18, 2028 for ingested drugs, confirmed Aug 5, 2026; FD&C Red No. 40 remains federally legal under 21 CFR 74.340 with only a voluntary HHS/FDA phase-out initiative and state school bans like CA AB 2316)."
+  ]
+}

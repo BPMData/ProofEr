@@ -1,0 +1,1 @@
+{"ts": 1796403043.469364, "sha256": "38fa8331ead4718f3d73b6520488d6a46a7a808be32a4c9462ce2064a3de0f7e", "cmd": "python3 tools/check_offline.py && npx prettier --check index.html"}

@@ -1,0 +1,45 @@
+{
+  "proj/columbian-foodways/stills/concept-a-expedition-atlas.png": 1796230381.2173078,
+  "proj/columbian-foodways/stills/concept-b-botanical-herbarium.png": 1796230402.814924,
+  "proj/columbian-foodways/stills/concept-c-port-dispatch.png": 1796230403.005068,
+  "proj/columbian-foodways/stills/still-thailand-dense.png": 1796230381.556854,
+  "proj/columbian-foodways/qa/hero_desktop.png": 1796242510.260355,
+  "_sha256_pngs": {
+    "5faa344e93f08d662a0c4250cebcd75e20f6370803a86328ff7cc57273abd2ea": [
+      "proj/columbian-foodways/qa/hero_desktop.png",
+      "proj/columbian-foodways/qa/desktop.png",
+      "proj/columbian-foodways/qa/phone.png",
+      "proj/columbian-foodways/qa/print_check.png"
+    ],
+    "b4ccafed524f9811745bd141b7e0077d42c94ff68426403a985fed58b375d5f7": [
+      "proj/columbian-foodways/qa/hero_desktop.png",
+      "proj/columbian-foodways/qa/desktop.png",
+      "proj/columbian-foodways/qa/phone.png",
+      "proj/columbian-foodways/qa/print_check.png"
+    ],
+    "5be62510ba82532b02a515ea351cee82c5e451de086aae2f6e581da7220dcaff": [
+      "proj/columbian-foodways/qa/hero_desktop.png",
+      "proj/columbian-foodways/qa/desktop.png",
+      "proj/columbian-foodways/qa/phone.png",
+      "proj/columbian-foodways/qa/print_check.png"
+    ],
+    "9b153e61132884ecce3eda54f806e9c8404b96032d0aeda4ac999a775ebdc56d": [
+      "proj/columbian-foodways/qa/hero_desktop.png",
+      "proj/columbian-foodways/qa/desktop.png",
+      "proj/columbian-foodways/qa/phone.png",
+      "proj/columbian-foodways/qa/print_check.png",
+      "proj/columbian-foodways/qa/atlas_check.png"
+    ],
+    "38fa8331ead4718f3d73b6520488d6a46a7a808be32a4c9462ce2064a3de0f7e": [
+      "proj/columbian-foodways/qa/hero_desktop.png",
+      "proj/columbian-foodways/qa/flyover_cape_check.png",
+      "proj/columbian-foodways/qa/desktop.png",
+      "proj/columbian-foodways/qa/phone.png"
+    ]
+  },
+  "proj/columbian-foodways/qa/desktop.png": 1796242512.776835,
+  "proj/columbian-foodways/qa/phone.png": 1796242514.221173,
+  "proj/columbian-foodways/qa/print_check.png": 1796239462.859833,
+  "proj/columbian-foodways/qa/atlas_check.png": 1796239496.70735,
+  "proj/columbian-foodways/qa/flyover_cape_check.png": 1796242510.9183822
+}
