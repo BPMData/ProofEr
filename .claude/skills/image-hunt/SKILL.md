@@ -44,14 +44,18 @@ description: >-
 4. **Honest rights & cautious skips:** Modern photographs are **not** PD by default; verify `PD-USGov` or `CC BY` attribution lines explicitly. Flag unpublished/posthumous nuances (`17 U.S.C. § 303`, etc.) cleanly in `rights.md`. If a `[PD ARCHIVAL ONLY]` item has no valid open file, **skip it and record why**—never fake it with AI.
 
 ## Step 3 — Bespoke AI Splash Fallback (Strict Boundary)
-Use AI generation (`image-generator` subagent in Antigravity) **only after** searching PD archives and **only** on rows tagged `[AI SPLASH FALLBACK OK]`:
-- **Allowed:** Detailed editorial splash art—hero/chapter scenes, visual metaphors, vintage engraving/poster-style industrial or culinary vignettes (e.g., an old-timey confectioner churning a vat of bubblegum) styled cleanly to the piece's palette and typography (in the house / BET-E editorial splash tradition).
+Use Antigravity's native `image-generator` subagent **only after** searching PD archives and **only** on rows tagged `[AI SPLASH FALLBACK OK]`:
+- **Allowed:** Editorial splash illustrations—conceptual openers, visual metaphors, or period industrial/culinary vignettes (e.g., an old-timey confectioner churning a vat of bubblegum)—rendered in a flat-ink editorial illustration style rather than fake historical photography.
+  - **Editorial illustration prompt rules (drawn from sibling repo `BET-E`'s `midcentury-illustrated` style):**
+    - Lock to 3–4 flat gouache / screenprint / ink-crosshatch colours matching the piece's palette on warm matte cream paper (`NOT photorealistic, NOT a photograph, NOT 3D, NOT modern digital vector clipart`).
+    - Ask for `full-bleed edge-to-edge` art with `no text, no captions, no labels, no book pages, no borders` (never say `"scanned from a book page"` or `"vintage magazine page"`, which causes baked-in gutters and gibberish type).
+    - Generate one splash at a time through a single `image-generator` subagent, visually inspect the output (`Read`), and regenerate if you spot garbled text, extra limbs/hands, or unintended borders. Never invoke external OpenRouter keys unless explicitly authorized.
 - **Strictly Forbidden (zero exceptions):**
   - Never use AI to recreate, approximate, or "replace" a real painting, artwork, sculpture, famous monument, landmark, map, manuscript, newspaper clipping, historical photograph, or named historical person.
   - Never use AI for human-trauma, famine, war, atrocity, or documentary victim imagery (`CRAFT.md` §8).
   - Never use AI to upscale, sharpen, extend, or colourise an existing archival image.
-- **Transparency & provenance:** Save the chosen generated image untouched into `proj/<name>/img/src/<slug>.png` (or `.jpg`), log it in `rights.md` with Holding Institution = `Generated locally (Antigravity image-generator)` and Licence = `AI-generated editorial splash (not archival)`, and never present or caption it as historical documentation.
-- If running in a harness without `image-generator` (or if visual direction is ambiguous), describe the exact splash brief and let the user confirm or generate locally in Antigravity.
+- **Transparency & provenance:** Copy the exact chosen file untouched into `proj/<name>/img/src/<slug>.png` (or `.jpg`), log it in `rights.md` with Holding Institution = `Generated locally (Antigravity image-generator)` and Licence = `AI-generated editorial splash (not archival)`, and never present or caption it as historical documentation.
+- If running in a harness without native `image-generator` (or if visual direction is ambiguous), describe the exact splash brief and let the user confirm or generate locally in Antigravity.
 
 ## Step 4 — Store Originals & Record `proj/<name>/img/rights.md`
 1. Save raw untouched files (both PD downloads and any permitted splash images) to `proj/<name>/img/src/<slug>.<ext>`.
